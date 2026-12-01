@@ -909,5 +909,94 @@
     "priceDate": "2026-11-27"
    }
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "names": [
+   {
+    "symbol": "DLO",
+    "class": "strict",
+    "rank": 1,
+    "price": 12.81,
+    "priceDate": "2026-11-30"
+   },
+   {
+    "symbol": "STRL",
+    "class": "strict",
+    "rank": 2,
+    "price": 281.88,
+    "priceDate": "2026-11-30"
+   },
+   {
+    "symbol": "B",
+    "class": "strict",
+    "rank": 3,
+    "price": 35.71,
+    "priceDate": "2026-11-30"
+   },
+   {
+    "symbol": "FIX",
+    "class": "strict",
+    "rank": 4,
+    "price": 1153.02,
+    "priceDate": "2026-11-30"
+   },
+   {
+    "symbol": "IESC",
+    "class": "strict",
+    "rank": 5,
+    "price": 191.25,
+    "priceDate": "2026-11-30"
+   },
+   {
+    "symbol": "EXEL",
+    "class": "strict",
+    "rank": 6,
+    "price": 67.38,
+    "priceDate": "2026-11-30"
+   },
+   {
+    "symbol": "DAVE",
+    "class": "approaching",
+    "rank": 7,
+    "price": 244.19,
+    "priceDate": "2026-11-30"
+   },
+   {
+    "symbol": "EME",
+    "class": "approaching",
+    "rank": 8,
+    "price": 651.15,
+    "priceDate": "2026-11-30"
+   },
+   {
+    "symbol": "ADMA",
+    "class": "approaching",
+    "rank": 9,
+    "price": 13.67,
+    "priceDate": "2026-11-30"
+   },
+   {
+    "symbol": "HCC",
+    "class": "approaching",
+    "rank": 10,
+    "price": 85.74,
+    "priceDate": "2026-11-30"
+   },
+   {
+    "symbol": "NVDA",
+    "class": "approaching",
+    "rank": 11,
+    "price": 152.55,
+    "priceDate": "2026-11-30"
+   },
+   {
+    "symbol": "RDDT",
+    "class": "approaching",
+    "rank": 12,
+    "price": 95.6,
+    "priceDate": "2026-11-30"
+   }
+  ]
  }
 ]
