@@ -601,7 +601,7 @@
     "note": "company type STANDARD; G uses next-year growth only (2-3 year consensus not in the data); Nov 15 valuation rules applied"
    },
    "entry": "RSI(14) 49.3 (neutral); price below the 50-day average and below the 200-day average; 35.65% above the 52-week low; volume 0.8x the 30-day average; next earnings 2027-01-29 (53 days)",
-   "upgrade": "Nothing required under the rules: all gates pass, no blocker fails, and the price is at or below the buy price. Gates 1, 2 and the estimates check are UNVERIFIED (1 analyst; 90-day history missing from the data feed): check them before acting.",
+   "upgrade": "No failed gate and no failed blocker, and the price is at or below the buy price. Gates 1 and 2 and the estimates check are UNVERIFIED (1 analyst; 90-day history missing from the data feed): check them before acting.",
    "tech": {
     "rsi": 49.3,
     "rsiWeekly": null,
@@ -1303,7 +1303,7 @@
     "note": "company type STANDARD; G uses next-year growth only (2-3 year consensus not in the data); Nov 15 valuation rules applied | Capped at Approaching by an open rule gap (CEO reinstated, red flag 7)."
    },
    "entry": "RSI(14) 34.6 (neutral); price below the 50-day average and below the 200-day average; 11.67% above the 52-week low; volume 0.9x the 30-day average; next earnings 2027-02-24 (79 days)",
-   "upgrade": "Gate 4: margin-adjusted P/S about 3.21 vs 3.0 (price would need to fall to about $130); red flag 7 kept literally (CEO resigned Nov 12, no permanent successor named; reports say Huang was reinstated Nov 23): RULE GAP, capped at Approaching until Seth rules",
+   "upgrade": "Gate 4: margin-adjusted P/S about 3.21 vs 3.0 (price would need to fall to about $130); red flag 1: the 10-Q due Dec 4 must be filed (reported late); red flag 7 kept literally (CEO resigned Nov 12, no permanent successor named; reports say Huang was reinstated Nov 23): RULE GAP, capped at Approaching until Seth rules",
    "tech": {
     "rsi": 34.6,
     "rsiWeekly": null,
