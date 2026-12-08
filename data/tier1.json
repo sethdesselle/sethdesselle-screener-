@@ -351,7 +351,7 @@
     "note": "company type CYCLICAL; G uses next-year growth only (2-3 year consensus not in the data); Nov 15 valuation rules applied; stock pay verified from filings ($263M trailing 12 months, stockanalysis.com), which enables the FCF and DCF methods"
    },
    "entry": "RSI(14) 48.9 (neutral); price below the 50-day average and below the 200-day average; 17.15% above the 52-week low; volume 1.38x the 30-day average; next earnings 2027-02-04 (58 days)",
-   "upgrade": "Nothing required under the rules: no failed gate, no failed blocker, and the price is at or below the buy price. The estimates check is within 0.4 points of failing.",
+   "upgrade": "Nothing required under the rules: no failed gate, no failed blocker, and the price is at or below the buy price. The estimates check is within 0.6 points of failing.",
    "tech": {
     "rsi": 48.9,
     "rsiWeekly": null,
