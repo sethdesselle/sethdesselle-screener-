@@ -16,6 +16,7 @@ stocks.txt ──► GitHub Action (scripts/fetch_data.py, Yahoo Finance) ──
 
 The Action **Update stock data** runs:
 - every hour while the US market is open (weekdays), hourly before the open (from about 4am Central) and after the close (until about 8pm Central),
+  GitHub often skips scheduled runs when it's busy, so each scheduled run that does start keeps refreshing every hour for up to about 5 hours,
 - right after you change `stocks.txt`,
 - any time you start it by hand: **Actions** tab → **Update stock data** → **Run workflow**.
 

@@ -23,14 +23,17 @@ on:
 permissions:
   contents: write
 
+# Scheduled runs wait their turn behind each other. A run you start by hand, or one started by
+# editing stocks.txt, goes right away instead of waiting behind an hours-long scheduled run.
 concurrency:
-  group: update-data
+  group: update-data-${{ github.event_name == 'schedule' && 'schedule' || github.run_id }}
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # A scheduled run keeps refreshing hourly for up to about 5 hours (see the last step).
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
 
@@ -42,19 +45,61 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Fetch stock data
-        run: python scripts/fetch_data.py
-
-      - name: Save data to the repository
+      - name: Fetch stock data and save it to the repository
+        # GitHub often skips or delays scheduled runs when it is busy, so a scheduled run that does
+        # start keeps going: it refreshes, waits an hour, and refreshes again, for up to 6 updates
+        # (about 5 hours), as long as the next update falls inside 4am-8pm New York time on a weekday.
+        # Runs you start by hand, or by editing stocks.txt, refresh once.
+        env:
+          EVENT: ${{ github.event_name }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898499+github-actions[bot]@users.noreply.github.com"
-          git add data
-          if git diff --cached --quiet; then
-            echo "No changes"
-            exit 0
-          fi
-          git commit -m "Update stock data"
-          # If another update landed in the meantime, keep this run's newer data files instead of failing.
-          git pull --rebase -X theirs
-          git push
+          failed=0
+          for i in 0 1 2 3 4 5; do
+            start=$SECONDS
+            # Start from the newest files (stock list, saved company info, Tier 1 updates).
+            if ! git pull --rebase -q; then
+              echo "::warning::Could not pull the latest files; starting over from GitHub's copy"
+              git rebase --abort 2>/dev/null || true
+              git fetch -q && git reset -q --hard @{u} || true
+            fi
+            echo "== Update $((i + 1)) at $(TZ=America/New_York date '+%a %H:%M') New York =="
+            if python scripts/fetch_data.py; then
+              git add data
+              if git diff --cached --quiet; then
+                echo "No changes"
+              else
+                git commit -m "Update stock data"
+                # If another update landed in the meantime, keep this run's newer data files instead of failing.
+                pushed=0
+                for try in 1 2 3; do
+                  if git pull --rebase -X theirs -q && git push -q; then pushed=1; break; fi
+                  sleep 10
+                done
+                if [ $pushed != 1 ]; then
+                  echo "::warning::Push failed"
+                  failed=1
+                  git rebase --abort 2>/dev/null || true
+                  git fetch -q && git reset -q --hard @{u} || true
+                fi
+              fi
+            else
+              echo "::warning::Data fetch failed on update $((i + 1))"
+              failed=1
+              git reset -q --hard
+            fi
+            [ "$EVENT" = schedule ] || break
+            [ $i -lt 5 ] || break
+            # Only go on if the next update (one hour after this one started) is on a weekday, 4am-8pm New York.
+            next=$(( $(date +%s) + 3600 - (SECONDS - start) ))
+            hour=$(TZ=America/New_York date -d @$next +%-H)
+            day=$(TZ=America/New_York date -d @$next +%u)
+            if [ $day -gt 5 ] || [ $hour -lt 4 ] || [ $hour -ge 20 ]; then
+              echo "Next hour is outside 4am-8pm New York on a weekday; stopping."
+              break
+            fi
+            wait=$(( 3600 - (SECONDS - start) ))
+            [ $wait -gt 0 ] && sleep $wait
+          done
+          exit $failed
