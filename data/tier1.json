@@ -3,14 +3,139 @@
  "asOf": "2026-12-17",
  "summary": {
   "screened": 174,
-  "strict": 4,
-  "approaching": 8,
-  "note": "Dec 17 closes (S&P 500 +3.19%, Nasdaq +4.14%; chips led, Nvidia +11.8%). 4 Strict (DLO, STRL (analysis only), IESC, EXEL) and 8 Approaching. ADMA, EME, HCC and RDDT rose above their buy prices; FIX and NVDA now fail Gate 4 after the rally. Fair values and buy prices are carried from Nov 17-18 and are stale; IESC estimate history missing (unverified); NVDA's late 10-Q and red flag 7 rule gap stand."
+  "strict": 5,
+  "approaching": 7,
+  "note": "Dec 17 closes (S&P 500 +3.19%). 5 Strict (NVDA, DLO, STRL (analysis only), IESC, EXEL) and 7 Approaching. NVDA moved to Strict after Seth's Dec 18 rulings (CEO reinstatement clears red flag 7; late 10-Q no longer stands once filed) and a Gate 4 recheck (about 2.51, pass). ADMA, EME, HCC and RDDT are above their buy prices; FIX fails Gate 4. Fair values and buy prices are carried from Nov 17-18 and are stale; IESC estimate history missing (unverified)."
  },
  "names": [
   {
-   "symbol": "DLO",
+   "symbol": "NVDA",
    "rank": 1,
+   "class": "strict",
+   "price": 137.77,
+   "priceDate": "2026-12-17",
+   "gates": {
+    "revenueGrowth": {
+     "result": "pass",
+     "detail": "revenue 67% next yr, 57 analysts"
+    },
+    "earnings": {
+     "result": "pass",
+     "detail": "EPS 70% vs revenue 67% next yr"
+    },
+    "balanceSheet": {
+     "result": "pass",
+     "detail": "net cash"
+    },
+    "marginPs": {
+     "result": "pass",
+     "detail": "Dec 17 close $137.77: market value about $3.30T (Twelve Data price x shares). Repo trailing four quarters: revenue $303.0B, operating income $197.6B = 65.2% margin; P/S about 10.9, margin-adjusted about 2.51, limit 3.0. The repo's trailing figures stop one quarter before the Q3 fiscal 2027 report (news: revenue about $115.8B); with that quarter included, Yahoo's P/S of 9.13 at a 66.1% margin gives about 2.07. Both bases pass; the stricter 2.51 is shown. The earlier carried figure (about 3.18 after rescaling) was stale and is replaced. Q3 revenue not verified from the filing (EDGAR unreadable here)."
+    },
+    "estimates": {
+     "result": "pass",
+     "detail": "next-year EPS up 6.5% in 90 days ($15.61 to $16.62)"
+    },
+    "redFlags": {
+     "result": "pass",
+     "detail": "Seth's rulings of Dec 18: (1) a reinstated CEO clears red flag 7 (news reports Huang reinstated as President and CEO; not verified from an 8-K); (2) a late 10-Q no longer stands for 12 months once it is filed (10-Q due Dec 4 reported filed Dec 9). Not red flags under the rules as written: material weaknesses in internal control disclosed in the 10-Q (no restatement), a December 2025 DOJ grand jury subpoena about Megaspeed and reported SEC/DOJ/Commerce investigations of export compliance (not stated as accounting investigations), private securities class actions. Check these before acting."
+    }
+   },
+   "reason": "AI and graphics chips. revenue 67% next yr, 57 analysts; P/S 12.4 at 65.2% margin = 2.9. Red flag 7 (CEO resigned Nov 12) is kept literally, because the rule asks for a named successor; news reports of Nov 23 say the board reinstated Jensen Huang effective immediately, which the rule does not cover. RULE GAP: capped at Approaching until Seth rules. Closed $137.77 on Dec 17 (+11.8% on the day, +3.4% the day before, after a Dec 15 52-week low of $118.25). Strict under Seth's Dec 18 rulings, with caveats: reinstatement of the CEO and the filing date of the late 10-Q come from news reports; Q3 revenue not verified from the filing; fair value and buy price carried from Nov 17-18 (stale).",
+   "revGrowth": 105.9,
+   "fwdPE": 9.86,
+   "fcfYield": 3.4,
+   "roic": null,
+   "fairValue": 375.57,
+   "buyBelow": 233.08,
+   "discountPct": 63.3,
+   "rewardRisk": null,
+   "impliedReturnPct": 39.7,
+   "spreadPct": 104,
+   "strictChecks": {
+    "allMethods": true
+   },
+   "fairValueDetail": {
+    "methods": [
+     {
+      "name": "FCF yield",
+      "assumption": "4.0% yield on forward SBC-adj FCF $8.24/sh (F 67%)",
+      "value": 206.11,
+      "weight": 0,
+      "trimmed": true
+     },
+     {
+      "name": "DCF",
+      "assumption": "DCF yr1 $8.24 grown 25%/yr, 10% disc, 3% term",
+      "value": 233.08,
+      "weight": 27.3,
+      "trimmed": false
+     },
+     {
+      "name": "PEG",
+      "assumption": "20.0x (0.5 x G of 70, floor 10 cap 20) on EPS $15.84",
+      "value": 316.78,
+      "weight": 9.1,
+      "trimmed": false
+     },
+     {
+      "name": "Forward P/S",
+      "assumption": "13.04x (3 x 65.2% margin / 15) on next-yr revenue $28.35/sh",
+      "value": 369.69,
+      "weight": 18.2,
+      "trimmed": false
+     },
+     {
+      "name": "Forward P/E",
+      "assumption": "30.0x on EPS $15.84 (G 70)",
+      "value": 475.17,
+      "weight": 45.5,
+      "trimmed": false
+     },
+     {
+      "name": "EV/EBITDA",
+      "assumption": "34.75x (industry: NYU Stern Jan 2026 \"Semiconductor\"; own 5-yr median not verified) on forward EBITDA $336.46B",
+      "value": 482.42,
+      "weight": 0,
+      "trimmed": true
+     }
+    ],
+    "composite": 375.57,
+    "spreadPct": 104,
+    "low": 206.11,
+    "high": 482.42,
+    "bear": null,
+    "bull": null,
+    "note": "company type STANDARD; G uses next-year growth only (2-3 year consensus not in the data); Nov 15 valuation rules applied | Capped at Approaching by an open rule gap (CEO reinstated, red flag 7)."
+   },
+   "entry": "RSI(14, Dec 17 data) 43.9 (neutral); price below the 50-day average and below the 200-day average; 16.51% above the 52-week low; volume 1.18x the 30-day average; next earnings 2027-02-24 (70 days)",
+   "upgrade": "Nothing required under the rules: no failed gate, no failed blocker, and the price is at or below the buy price. Caveats: the CEO reinstatement, the Dec 9 filing date and Q3 revenue are not verified from filings; material weaknesses, the Megaspeed DOJ subpoena and export-compliance investigations are disclosed but are not red flags as written; fair value is stale.",
+   "tech": {
+    "rsi": 43.9,
+    "rsiWeekly": null,
+    "macd": null,
+    "atrPct": null,
+    "fromLowPct": 16.51,
+    "volVsAvg": 1.18,
+    "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
+   },
+   "sources": [
+    {
+     "title": "NVIDIA names Colette Kress interim CEO after Huang resignation (Unite.AI)",
+     "url": "https://www.unite.ai/?p=515159"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang resigns (DatacenterDynamics)",
+     "url": "https://datacenterdynamics.com/en/news/nvidia-ceo-jensen-huang-resigns-after-multiple-affairs"
+    },
+    {
+     "title": "Yahoo Finance data saved on this site (prices, statements, estimates); Nov 16 closes checked against Twelve Data",
+     "url": "https://sethdesselle.github.io/sethdesselle-screener-/"
+    }
+   ]
+  },
+  {
+   "symbol": "DLO",
+   "rank": 2,
    "class": "strict",
    "price": 13.07,
    "priceDate": "2026-12-17",
@@ -132,7 +257,7 @@
   },
   {
    "symbol": "STRL",
-   "rank": 2,
+   "rank": 3,
    "class": "strict",
    "price": 318.27,
    "priceDate": "2026-12-17",
@@ -253,7 +378,7 @@
   },
   {
    "symbol": "IESC",
-   "rank": 3,
+   "rank": 4,
    "class": "strict",
    "price": 183.33,
    "priceDate": "2026-12-17",
@@ -374,7 +499,7 @@
   },
   {
    "symbol": "EXEL",
-   "rank": 4,
+   "rank": 5,
    "class": "strict",
    "price": 68.0,
    "priceDate": "2026-12-17",
@@ -495,7 +620,7 @@
   },
   {
    "symbol": "ADMA",
-   "rank": 5,
+   "rank": 6,
    "class": "approaching",
    "price": 12.83,
    "priceDate": "2026-12-17",
@@ -616,7 +741,7 @@
   },
   {
    "symbol": "HCC",
-   "rank": 6,
+   "rank": 7,
    "class": "approaching",
    "price": 80.64,
    "priceDate": "2026-12-17",
@@ -738,7 +863,7 @@
   },
   {
    "symbol": "EME",
-   "rank": 7,
+   "rank": 8,
    "class": "approaching",
    "price": 681.35,
    "priceDate": "2026-12-17",
@@ -859,7 +984,7 @@
   },
   {
    "symbol": "DAVE",
-   "rank": 8,
+   "rank": 9,
    "class": "approaching",
    "price": 240.56,
    "priceDate": "2026-12-17",
@@ -955,7 +1080,7 @@
   },
   {
    "symbol": "B",
-   "rank": 9,
+   "rank": 10,
    "class": "approaching",
    "price": 34.4,
    "priceDate": "2026-12-17",
@@ -1084,7 +1209,7 @@
   },
   {
    "symbol": "FIX",
-   "rank": 10,
+   "rank": 11,
    "class": "approaching",
    "price": 1209.93,
    "priceDate": "2026-12-17",
@@ -1205,7 +1330,7 @@
   },
   {
    "symbol": "RDDT",
-   "rank": 11,
+   "rank": 12,
    "class": "approaching",
    "price": 100.53,
    "priceDate": "2026-12-17",
@@ -1325,131 +1450,6 @@
     {
      "title": "UK ICO fines Reddit GBP 14.47M (The Register)",
      "url": "https://www.theregister.com/2026/02/24/ico_fines_reddit"
-    },
-    {
-     "title": "Yahoo Finance data saved on this site (prices, statements, estimates); Nov 16 closes checked against Twelve Data",
-     "url": "https://sethdesselle.github.io/sethdesselle-screener-/"
-    }
-   ]
-  },
-  {
-   "symbol": "NVDA",
-   "rank": 12,
-   "class": "approaching",
-   "price": 137.77,
-   "priceDate": "2026-12-17",
-   "gates": {
-    "revenueGrowth": {
-     "result": "pass",
-     "detail": "revenue 67% next yr, 57 analysts"
-    },
-    "earnings": {
-     "result": "pass",
-     "detail": "EPS 70% vs revenue 67% next yr"
-    },
-    "balanceSheet": {
-     "result": "pass",
-     "detail": "net cash"
-    },
-    "marginPs": {
-     "result": "fail",
-     "detail": "P/S 12.4 at 65.2% margin = 2.9; RESCALED to the Dec 17 close $137.77 (was $125.53 at the Nov 20 close): about 3.18, limit 3.0 (TTM revenue and margin carried)"
-    },
-    "estimates": {
-     "result": "pass",
-     "detail": "next-year EPS up 6.5% in 90 days ($15.61 to $16.62)"
-    },
-    "redFlags": {
-     "result": "fail",
-     "detail": "RED FLAG 1: the 10-Q due Dec 4 was not filed on time (NT 10-Q Dec 4; secondary press and newsletters report it was filed Dec 9, five days late, with no restatement but material weaknesses in internal control; the filing itself could not be read on EDGAR); press reports (Yahoo Finance, stockanalysis.com) say an NT 10-Q was filed Dec 4, extending the date to about Dec 9, and that Nvidia said its prior internal-control sign-off should no longer be relied upon (Huang investigation). The notice itself could not be read on EDGAR from this session. LATE 10-Q. RULE GAP and red flag 7 (kept literally): Huang resigned Nov 12 (8-K); news reports of Nov 23 (CNN, Yahoo Finance, Motley Fool) say the board reinstated him as CEO and president effective immediately; no company filing was read and no permanent successor was named. Not counted under the rules: the board investigation, the private shareholder class action, the reported Justice Department inquiry into the distributor Megaspeed, and reported SEC/California AG scrutiny (no filed suit; unconfirmed). Quarterly operating margin 66.2% vs 60.8% a year ago; Q4 outlook not lowered."
-    }
-   },
-   "reason": "AI and graphics chips. revenue 67% next yr, 57 analysts; P/S 12.4 at 65.2% margin = 2.9. Red flag 7 (CEO resigned Nov 12) is kept literally, because the rule asks for a named successor; news reports of Nov 23 say the board reinstated Jensen Huang effective immediately, which the rule does not cover. RULE GAP: capped at Approaching until Seth rules. Shares fell 7.8% on Dec 4, 5.7% on Dec 7 and 0.8% on Dec 8, rose 2.3% on Dec 9 and fell 5.5% on Dec 10, then rose 1.6% on Dec 11 fell 3.1% on Dec 14 and 3.6% on Dec 15 to $119.22, a new 52-week low after the late 10-Q (NT 10-Q filed Dec 4, per press reports). Q3 fiscal 2027 (Nov 17): revenue about $115.8B (+103%), Q4 outlook $130B plus or minus 3% (not lowered). Then +3.4% on Dec 16 and +11.8% on Dec 17 to $137.77 (reports link the move to the chip rally and comments on China chip sales). Gate 4 now fails on the carried figures (about 3.18).",
-   "revGrowth": 105.9,
-   "fwdPE": 9.86,
-   "fcfYield": 3.4,
-   "roic": null,
-   "fairValue": 375.57,
-   "buyBelow": 233.08,
-   "discountPct": 63.3,
-   "rewardRisk": null,
-   "impliedReturnPct": 39.7,
-   "spreadPct": 104,
-   "strictChecks": {
-    "allMethods": true
-   },
-   "fairValueDetail": {
-    "methods": [
-     {
-      "name": "FCF yield",
-      "assumption": "4.0% yield on forward SBC-adj FCF $8.24/sh (F 67%)",
-      "value": 206.11,
-      "weight": 0,
-      "trimmed": true
-     },
-     {
-      "name": "DCF",
-      "assumption": "DCF yr1 $8.24 grown 25%/yr, 10% disc, 3% term",
-      "value": 233.08,
-      "weight": 27.3,
-      "trimmed": false
-     },
-     {
-      "name": "PEG",
-      "assumption": "20.0x (0.5 x G of 70, floor 10 cap 20) on EPS $15.84",
-      "value": 316.78,
-      "weight": 9.1,
-      "trimmed": false
-     },
-     {
-      "name": "Forward P/S",
-      "assumption": "13.04x (3 x 65.2% margin / 15) on next-yr revenue $28.35/sh",
-      "value": 369.69,
-      "weight": 18.2,
-      "trimmed": false
-     },
-     {
-      "name": "Forward P/E",
-      "assumption": "30.0x on EPS $15.84 (G 70)",
-      "value": 475.17,
-      "weight": 45.5,
-      "trimmed": false
-     },
-     {
-      "name": "EV/EBITDA",
-      "assumption": "34.75x (industry: NYU Stern Jan 2026 \"Semiconductor\"; own 5-yr median not verified) on forward EBITDA $336.46B",
-      "value": 482.42,
-      "weight": 0,
-      "trimmed": true
-     }
-    ],
-    "composite": 375.57,
-    "spreadPct": 104,
-    "low": 206.11,
-    "high": 482.42,
-    "bear": null,
-    "bull": null,
-    "note": "company type STANDARD; G uses next-year growth only (2-3 year consensus not in the data); Nov 15 valuation rules applied | Capped at Approaching by an open rule gap (CEO reinstated, red flag 7)."
-   },
-   "entry": "RSI(14, Dec 17 data) 43.9 (neutral); price below the 50-day average and below the 200-day average; 16.51% above the 52-week low; volume 1.18x the 30-day average; next earnings 2027-02-24 (70 days)",
-   "upgrade": "Gate 4 now fails on the carried figures: margin-adjusted P/S about 3.18 vs 3.0 (price must fall to about $129.9); red flag 1: the 10-Q due Dec 4 was filed late (reported filed Dec 9, five days late), which stays until Dec 2027 as written; red flag 7 kept literally (CEO resigned Nov 11-12; reports say Huang was reinstated): RULE GAP, capped at Approaching until Seth rules. The Gate 4 revenue basis is also unverified: the repo's Yahoo-based P/S of 8.67 at a 66.1% margin would give about 2.1 at today's price",
-   "tech": {
-    "rsi": 43.9,
-    "rsiWeekly": null,
-    "macd": null,
-    "atrPct": null,
-    "fromLowPct": 16.51,
-    "volVsAvg": 1.18,
-    "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
-   },
-   "sources": [
-    {
-     "title": "NVIDIA names Colette Kress interim CEO after Huang resignation (Unite.AI)",
-     "url": "https://www.unite.ai/?p=515159"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang resigns (DatacenterDynamics)",
-     "url": "https://datacenterdynamics.com/en/news/nvidia-ceo-jensen-huang-resigns-after-multiple-affairs"
     },
     {
      "title": "Yahoo Finance data saved on this site (prices, statements, estimates); Nov 16 closes checked against Twelve Data",
