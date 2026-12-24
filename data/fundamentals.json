@@ -1,6 +1,6 @@
 {
 "AA": {
-"_fetched": 1798043786.5946858,
+"_fetched": 1798129753.6362345,
 "_gate": {
 "bookValue": 31.235,
 "capexHist": [
@@ -76,7 +76,7 @@ null
 "methodology": null
 }
 },
-"ev": 9945952256.0,
+"ev": 9935393792.0,
 "fcf": 918625024.0,
 "fcfHist": [
 567000000.0,
@@ -214,14 +214,14 @@ null
 "earningsDate": "2027-01-21",
 "eps": 5.68,
 "exchange": "NYQ",
-"forwardPe": 7.51,
+"forwardPe": 7.53,
 "industry": "Aluminum",
-"marketCap": 9443522560,
+"marketCap": 9463319552,
 "name": "Alcoa Corporation",
 "netMargin": 10.7,
 "opMargin": 15.3,
-"pe": 6.3,
-"ps": 0.6598,
+"pe": 6.31,
+"ps": 0.6612,
 "rating": "buy",
 "revGrowth": 23.7,
 "sector": "Basic Materials",
@@ -229,7 +229,7 @@ null
 "type": "EQUITY"
 },
 "AAON": {
-"_fetched": 1798043787.9432356,
+"_fetched": 1798129755.087538,
 "_gate": {
 "bookValue": 13.155,
 "capexHist": [
@@ -305,7 +305,7 @@ null
 "methodology": null
 }
 },
-"ev": 7627113472.0,
+"ev": 7695557632.0,
 "fcf": -122433000.0,
 "fcfHist": [
 -204358000.0,
@@ -441,16 +441,16 @@ null
 "currency": "USD",
 "dividendRate": 0.4,
 "earningsDate": "2027-03-01",
-"eps": 2.39,
+"eps": 2.44,
 "exchange": "NMS",
-"forwardPe": 22.28,
+"forwardPe": 22.62,
 "industry": "Building Products & Equipment",
-"marketCap": 7198979584,
+"marketCap": 7307830272,
 "name": "AAON, Inc.",
 "netMargin": 9.0,
 "opMargin": 12.3,
-"pe": 36.53,
-"ps": 3.18,
+"pe": 36.32,
+"ps": 3.22,
 "rating": "buy",
 "revGrowth": 84.1,
 "sector": "Industrials",
@@ -458,7 +458,7 @@ null
 "type": "EQUITY"
 },
 "AAPL": {
-"_fetched": 1798043766.0804806,
+"_fetched": 1798129733.233357,
 "_gate": {
 "bookValue": 7.713,
 "capexHist": [
@@ -534,7 +534,7 @@ null
 "methodology": null
 }
 },
-"ev": 5001078374400.0,
+"ev": 5014012035072.0,
 "fcf": 105658376192.0,
 "fcfHist": [
 136056000000.0,
@@ -665,16 +665,16 @@ null
 "currency": "USD",
 "dividendRate": 1.08,
 "earningsDate": "2027-01-28",
-"eps": 8.97,
+"eps": 8.98,
 "exchange": "NMS",
-"forwardPe": 32.27,
+"forwardPe": 32.62,
 "industry": "Consumer Electronics",
-"marketCap": 4957655269376,
+"marketCap": 5012222115840,
 "name": "Apple Inc.",
 "netMargin": 27.6,
 "opMargin": 33.0,
-"pe": 38.03,
-"ps": 10.35,
+"pe": 38.41,
+"ps": 10.47,
 "rating": "buy",
 "revGrowth": 11.7,
 "sector": "Technology",
@@ -682,7 +682,7 @@ null
 "type": "EQUITY"
 },
 "ABNB": {
-"_fetched": 1798043789.4287076,
+"_fetched": 1798129756.663132,
 "_gate": {
 "bookValue": 15.81,
 "capexHist": [
@@ -757,7 +757,7 @@ null
 "methodology": null
 }
 },
-"ev": 98391162880.0,
+"ev": 97797750784.0,
 "fcf": 3249999872.0,
 "fcfHist": [
 4646000000.0,
@@ -895,14 +895,14 @@ null
 "earningsDate": "2027-02-11",
 "eps": 5.31,
 "exchange": "NMS",
-"forwardPe": 28.89,
+"forwardPe": 29.22,
 "industry": "Travel Services",
-"marketCap": 109296320512,
+"marketCap": 110534557696,
 "name": "Airbnb, Inc.",
 "netMargin": 23.0,
 "opMargin": 22.5,
-"pe": 34.49,
-"ps": 7.84,
+"pe": 34.88,
+"ps": 7.93,
 "rating": "buy",
 "revGrowth": 18.9,
 "sector": "Consumer Cyclical",
@@ -910,7 +910,7 @@ null
 "type": "EQUITY"
 },
 "ACCV": {
-"_fetched": 1798043790.8326216,
+"_fetched": 1798129758.0711417,
 "_gate": {
 "bookValue": null,
 "capexHist": [
@@ -977,7 +977,7 @@ null
 "methodology": null
 }
 },
-"ev": 2258758144.0,
+"ev": 2315168768.0,
 "fcf": null,
 "fcfHist": [
 -16385000.0,
@@ -1091,14 +1091,14 @@ null,
 "earningsDate": "2027-03-18",
 "eps": -0.09,
 "exchange": "NMS",
-"forwardPe": 11.93,
+"forwardPe": 12.36,
 "industry": "Electrical Equipment & Parts",
-"marketCap": 3174749952,
+"marketCap": 3289499904,
 "name": "Accelevation Holdings Corp.",
 "netMargin": 4.8,
 "opMargin": 12.2,
 "pe": null,
-"ps": 3.93,
+"ps": 4.08,
 "rating": "strong_buy",
 "revGrowth": 65.9,
 "sector": "Industrials",
@@ -1106,7 +1106,7 @@ null,
 "type": "EQUITY"
 },
 "ACTG": {
-"_fetched": 1798043792.425059,
+"_fetched": 1798129759.6249225,
 "_gate": {
 "bookValue": 5.346,
 "capexHist": [
@@ -1182,7 +1182,7 @@ null
 "methodology": null
 }
 },
-"ev": 182752560.0,
+"ev": 176896944.0,
 "fcf": 2019125.0,
 "fcfHist": [
 58548000.0,
@@ -1320,9 +1320,9 @@ null
 "earningsDate": "2027-03-10",
 "eps": -0.19,
 "exchange": "NMS",
-"forwardPe": -19.14,
+"forwardPe": -19.27,
 "industry": "Business Equipment & Supplies",
-"marketCap": 392326944,
+"marketCap": 395020512,
 "name": "Acacia Research Corporation",
 "netMargin": -6.5,
 "opMargin": -6.0,
@@ -1335,7 +1335,7 @@ null
 "type": "EQUITY"
 },
 "ADMA": {
-"_fetched": 1798044031.117173,
+"_fetched": 1798130002.7162938,
 "_gate": {
 "bookValue": 1.968,
 "capexHist": [
@@ -1409,7 +1409,7 @@ null
 "methodology": null
 }
 },
-"ev": 2949044736.0,
+"ev": 3093250048.0,
 "fcf": 90261624.0,
 "fcfHist": [
 27505000.0,
@@ -1542,14 +1542,14 @@ null
 "earningsDate": "2027-02-24",
 "eps": 0.77,
 "exchange": "NGM",
-"forwardPe": 14.03,
+"forwardPe": 14.37,
 "industry": "Biotechnology",
-"marketCap": 2916275968,
+"marketCap": 2986160128,
 "name": "ADMA Biologics Inc",
 "netMargin": 35.1,
 "opMargin": 44.9,
-"pe": 17.07,
-"ps": 5.62,
+"pe": 17.48,
+"ps": 5.75,
 "rating": "none",
 "revGrowth": 5.1,
 "sector": "Healthcare",
@@ -1557,7 +1557,7 @@ null
 "type": "EQUITY"
 },
 "AEP": {
-"_fetched": 1798043794.190335,
+"_fetched": 1798129761.2575133,
 "_gate": {
 "bookValue": 60.192,
 "capexHist": [
@@ -1633,7 +1633,7 @@ null
 "methodology": null
 }
 },
-"ev": 123685330944.0,
+"ev": 124039274496.0,
 "fcf": -7771250176.0,
 "fcfHist": [
 -5092000000.0,
@@ -1764,14 +1764,14 @@ null
 "earningsDate": "2027-02-25",
 "eps": 6.12,
 "exchange": "NMS",
-"forwardPe": 18.1,
+"forwardPe": 18.28,
 "industry": "Utilities - Regulated Electric",
-"marketCap": 68060344320,
+"marketCap": 68708331520,
 "name": "American Electric Power Company",
 "netMargin": 14.2,
 "opMargin": 24.3,
-"pe": 20.42,
-"ps": 2.88,
+"pe": 20.62,
+"ps": 2.91,
 "rating": "buy",
 "revGrowth": 13.7,
 "sector": "Utilities",
@@ -1779,7 +1779,7 @@ null
 "type": "EQUITY"
 },
 "AGX": {
-"_fetched": 1798043795.8259985,
+"_fetched": 1798129762.8872802,
 "_gate": {
 "bookValue": 37.648,
 "capexHist": [
@@ -1855,7 +1855,7 @@ null
 "methodology": null
 }
 },
-"ev": 3884907008.0,
+"ev": 4085452544.0,
 "fcf": 503800512.0,
 "fcfHist": [
 410841000.0,
@@ -1985,16 +1985,16 @@ null
 "currency": "USD",
 "dividendRate": 2.8,
 "earningsDate": "2027-03-25",
-"eps": 14.26,
+"eps": 14.82,
 "exchange": "NYQ",
-"forwardPe": 23.54,
+"forwardPe": 24.17,
 "industry": "Engineering & Construction",
-"marketCap": 5174488064,
+"marketCap": 5313071616,
 "name": "Argan, Inc.",
 "netMargin": 15.6,
 "opMargin": 15.9,
-"pe": 26.24,
-"ps": 3.83,
+"pe": 25.92,
+"ps": 3.94,
 "rating": "buy",
 "revGrowth": 64.4,
 "sector": "Industrials",
@@ -2002,7 +2002,7 @@ null
 "type": "EQUITY"
 },
 "ALL": {
-"_fetched": 1798043797.3761196,
+"_fetched": 1798129764.5993237,
 "_gate": {
 "bookValue": 121.727,
 "capexHist": [
@@ -2072,7 +2072,7 @@ null
 "methodology": null
 }
 },
-"ev": 67343822848.0,
+"ev": 67707572224.0,
 "fcf": 8845750272.0,
 "fcfHist": [
 9882000000.0,
@@ -2082,7 +2082,7 @@ null
 null
 ],
 "fcfTtm": 12734000000.0,
-"forwardEps": 28.6363,
+"forwardEps": 28.8896,
 "grossMargin": 0.3487,
 "interest": [
 399000000.0,
@@ -2188,16 +2188,16 @@ null
 "currency": "USD",
 "dividendRate": 4.32,
 "earningsDate": "2027-02-03",
-"eps": 43.9,
+"eps": 43.84,
 "exchange": "NYQ",
-"forwardPe": 9.14,
+"forwardPe": 9.12,
 "industry": "Insurance - Property & Casualty",
-"marketCap": 64736497664,
+"marketCap": 65163350016,
 "name": "Allstate Corporation (The)",
 "netMargin": 16.6,
 "opMargin": 21.7,
-"pe": 5.96,
-"ps": 0.9218,
+"pe": 6.01,
+"ps": 0.9279,
 "rating": "buy",
 "revGrowth": 0.5,
 "sector": "Financial Services",
@@ -2205,7 +2205,7 @@ null
 "type": "EQUITY"
 },
 "ALM": {
-"_fetched": 1798043798.8438396,
+"_fetched": 1798129766.0880022,
 "_gate": {
 "bookValue": 1.3957,
 "capexHist": [
@@ -2281,7 +2281,7 @@ null
 "methodology": null
 }
 },
-"ev": 2041757952.0,
+"ev": 2286831104.0,
 "fcf": -20076500.0,
 "fcfHist": [
 -79985000.0,
@@ -2419,22 +2419,22 @@ null
 "earningsDate": "2027-03-31",
 "eps": 0.17,
 "exchange": "NCM",
-"forwardPe": 12.99,
+"forwardPe": 12.47,
 "industry": "Other Industrial Metals & Mining",
-"marketCap": 2748148224,
+"marketCap": 2638165248,
 "name": "Almonty Industries Inc.",
 "netMargin": 104.6,
 "opMargin": 18.4,
-"pe": 56.59,
-"ps": 23.09,
+"pe": 54.32,
+"ps": 22.17,
 "rating": "strong_buy",
 "revGrowth": 381.8,
 "sector": "Basic Materials",
-"targetPrice": 20.46,
+"targetPrice": 20.51,
 "type": "EQUITY"
 },
 "AMD": {
-"_fetched": 1798043778.6771805,
+"_fetched": 1798129745.7881556,
 "_gate": {
 "bookValue": 41.701,
 "capexHist": [
@@ -2510,7 +2510,7 @@ null
 "methodology": null
 }
 },
-"ev": 773526126592.0,
+"ev": 793174343680.0,
 "fcf": 7357125120.0,
 "fcfHist": [
 6735000000.0,
@@ -2643,14 +2643,14 @@ null
 "earningsDate": "2027-02-02",
 "eps": 4.68,
 "exchange": "NMS",
-"forwardPe": 27.03,
+"forwardPe": 27.72,
 "industry": "Semiconductors",
-"marketCap": 787702808576,
+"marketCap": 807721631744,
 "name": "Advanced Micro Devices, Inc.",
 "netMargin": 16.8,
 "opMargin": 17.8,
-"pe": 101.7,
-"ps": 17.34,
+"pe": 104.28,
+"ps": 17.78,
 "rating": "strong_buy",
 "revGrowth": 44.7,
 "sector": "Technology",
@@ -2658,7 +2658,7 @@ null
 "type": "EQUITY"
 },
 "AMZN": {
-"_fetched": 1798043770.92302,
+"_fetched": 1798129738.1541858,
 "_gate": {
 "bookValue": 56.757,
 "capexHist": [
@@ -2732,7 +2732,7 @@ null
 "methodology": null
 }
 },
-"ev": 3140763516928.0,
+"ev": 3145196896256.0,
 "fcf": -34731749376.0,
 "fcfHist": [
 7695000000.0,
@@ -2863,16 +2863,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-04",
-"eps": 12.37,
+"eps": 12.35,
 "exchange": "NMS",
-"forwardPe": 24.76,
+"forwardPe": 25.08,
 "industry": "Internet Retail",
-"marketCap": 2927224422400,
+"marketCap": 2964097335296,
 "name": "Amazon.com, Inc.",
 "netMargin": 16.9,
 "opMargin": 13.1,
-"pe": 21.88,
-"ps": 3.67,
+"pe": 22.2,
+"ps": 3.72,
 "rating": "strong_buy",
 "revGrowth": 12.1,
 "sector": "Consumer Cyclical",
@@ -2880,7 +2880,7 @@ null
 "type": "EQUITY"
 },
 "APP": {
-"_fetched": 1798043800.4320796,
+"_fetched": 1798129767.6431754,
 "_gate": {
 "bookValue": 9.956,
 "capexHist": [
@@ -2955,7 +2955,7 @@ null
 "methodology": null
 }
 },
-"ev": 165208227840.0,
+"ev": 164840472576.0,
 "fcf": 3718514688.0,
 "fcfHist": [
 3942776000.0,
@@ -3090,16 +3090,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-10",
-"eps": 14.89,
+"eps": 14.85,
 "exchange": "NMS",
-"forwardPe": 22.94,
+"forwardPe": 23.49,
 "industry": "Advertising Agencies",
-"marketCap": 164428513280,
+"marketCap": 168344748032,
 "name": "Applovin Corporation",
 "netMargin": 65.9,
 "opMargin": 77.8,
-"pe": 33.33,
-"ps": 21.61,
+"pe": 34.22,
+"ps": 22.12,
 "rating": "strong_buy",
 "revGrowth": 55.5,
 "sector": "Communication Services",
@@ -3107,7 +3107,7 @@ null
 "type": "EQUITY"
 },
 "ARM": {
-"_fetched": 1798043802.0157998,
+"_fetched": 1798129769.1801562,
 "_gate": {
 "bookValue": 8.493,
 "capexHist": [
@@ -3183,7 +3183,7 @@ null
 "methodology": null
 }
 },
-"ev": 197108105216.0,
+"ev": 197610995712.0,
 "fcf": 1137250048.0,
 "fcfHist": [
 949000000.0,
@@ -3310,14 +3310,14 @@ null
 "earningsDate": "2027-02-03",
 "eps": 0.87,
 "exchange": "NMS",
-"forwardPe": 59.61,
+"forwardPe": 59.86,
 "industry": "Semiconductors",
-"marketCap": 197350801408,
+"marketCap": 198185402368,
 "name": "Arm Holdings plc",
 "netMargin": 17.1,
 "opMargin": 17.0,
-"pe": 212.0,
-"ps": 36.12,
+"pe": 212.9,
+"ps": 36.27,
 "rating": "buy",
 "revGrowth": 27.1,
 "sector": "Technology",
@@ -3325,7 +3325,7 @@ null
 "type": "EQUITY"
 },
 "AVAV": {
-"_fetched": 1798043803.5598593,
+"_fetched": 1798129770.7126567,
 "_gate": {
 "bookValue": 87.283,
 "capexHist": [
@@ -3401,7 +3401,7 @@ null
 "methodology": null
 }
 },
-"ev": 7412039680.0,
+"ev": 7314831360.0,
 "fcf": -112086000.0,
 "fcfHist": [
 -164622000.0,
@@ -3539,14 +3539,14 @@ null
 "earningsDate": "2027-03-02",
 "eps": -3.55,
 "exchange": "NMS",
-"forwardPe": 30.12,
+"forwardPe": 29.49,
 "industry": "Aerospace & Defense",
-"marketCap": 7083223040,
+"marketCap": 6935090176,
 "name": "AeroVironment, Inc.",
 "netMargin": -8.3,
 "opMargin": 0.1,
 "pe": null,
-"ps": 3.41,
+"ps": 3.33,
 "rating": "buy",
 "revGrowth": 16.3,
 "sector": "Industrials",
@@ -3554,7 +3554,7 @@ null
 "type": "EQUITY"
 },
 "AVEX": {
-"_fetched": 1798043804.9546783,
+"_fetched": 1798129772.166175,
 "_gate": {
 "bookValue": 0.094,
 "capexHist": [
@@ -3621,7 +3621,7 @@ null
 "methodology": null
 }
 },
-"ev": 2448864512.0,
+"ev": 2338148352.0,
 "fcf": null,
 "fcfHist": [
 -106106000.0,
@@ -3730,22 +3730,22 @@ null
 "earningsDate": "2027-03-03",
 "eps": -0.43,
 "exchange": "NYQ",
-"forwardPe": 32.18,
+"forwardPe": 31.72,
 "industry": "Aerospace & Defense",
-"marketCap": 1373351040,
+"marketCap": 1353505152,
 "name": "AEVEX Corp.",
 "netMargin": 1.5,
 "opMargin": 12.1,
 "pe": null,
-"ps": 1.79,
-"rating": "strong_buy",
+"ps": 1.77,
+"rating": "none",
 "revGrowth": 56.5,
 "sector": "Industrials",
 "targetPrice": 23.1,
 "type": "EQUITY"
 },
 "AVGO": {
-"_fetched": 1798043773.9715006,
+"_fetched": 1798129741.413302,
 "_gate": {
 "bookValue": 23.513,
 "capexHist": [
@@ -3820,7 +3820,7 @@ null
 "methodology": null
 }
 },
-"ev": 1889453735936.0,
+"ev": 1940690173952.0,
 "fcf": 33230999552.0,
 "fcfHist": [
 26914000000.0,
@@ -3955,14 +3955,14 @@ null
 "earningsDate": "2027-03-03",
 "eps": 9.31,
 "exchange": "NMS",
-"forwardPe": 12.83,
+"forwardPe": 12.95,
 "industry": "Semiconductors",
-"marketCap": 1891416801280,
+"marketCap": 1909380612096,
 "name": "Broadcom Inc.",
 "netMargin": 42.7,
 "opMargin": 51.7,
-"pe": 42.47,
-"ps": 17.76,
+"pe": 42.87,
+"ps": 17.92,
 "rating": "strong_buy",
 "revGrowth": 96.7,
 "sector": "Technology",
@@ -3970,7 +3970,7 @@ null
 "type": "EQUITY"
 },
 "AXON": {
-"_fetched": 1798043806.5932374,
+"_fetched": 1798129773.7832825,
 "_gate": {
 "bookValue": 46.221,
 "capexHist": [
@@ -4046,7 +4046,7 @@ null
 "methodology": null
 }
 },
-"ev": 36511080448.0,
+"ev": 35854733312.0,
 "fcf": 66092000.0,
 "fcfHist": [
 75081000.0,
@@ -4179,14 +4179,14 @@ null
 "earningsDate": "2027-02-24",
 "eps": 3.01,
 "exchange": "NMS",
-"forwardPe": 45.49,
+"forwardPe": 48.03,
 "industry": "Aerospace & Defense",
-"marketCap": 34565742592,
+"marketCap": 36494069760,
 "name": "Axon Enterprise, Inc.",
 "netMargin": 7.6,
 "opMargin": 1.5,
-"pe": 141.02,
-"ps": 10.12,
+"pe": 148.89,
+"ps": 10.68,
 "rating": "buy",
 "revGrowth": 27.9,
 "sector": "Industrials",
@@ -4194,7 +4194,7 @@ null
 "type": "EQUITY"
 },
 "B": {
-"_fetched": 1798043808.4019027,
+"_fetched": 1798129775.3288295,
 "_gate": {
 "bookValue": 16.931,
 "capexHist": [
@@ -4270,7 +4270,7 @@ null
 "methodology": null
 }
 },
-"ev": 65731854336.0,
+"ev": 66562457600.0,
 "fcf": 5373749760.0,
 "fcfHist": [
 3868000000.0,
@@ -4405,24 +4405,24 @@ null
 "currency": "USD",
 "dividendRate": 0.7,
 "earningsDate": "2027-02-04",
-"eps": 3.9,
+"eps": 3.91,
 "exchange": "NYQ",
-"forwardPe": 8.56,
+"forwardPe": 8.69,
 "industry": "Gold",
-"marketCap": 57393029120,
+"marketCap": 58264346624,
 "name": "Barrick Mining Corporation",
 "netMargin": 30.3,
 "opMargin": 52.0,
-"pe": 9.04,
-"ps": 2.66,
-"rating": "buy",
+"pe": 9.15,
+"ps": 2.7,
+"rating": "none",
 "revGrowth": 22.3,
 "sector": "Basic Materials",
 "targetPrice": 48.46,
 "type": "EQUITY"
 },
 "BAC": {
-"_fetched": 1798043784.7117877,
+"_fetched": 1798129752.208055,
 "_gate": {
 "bookValue": 39.255,
 "capexHist": null,
@@ -4485,7 +4485,7 @@ null
 "methodology": null
 }
 },
-"ev": 284590735360.0,
+"ev": 287074811904.0,
 "fcf": null,
 "fcfHist": [
 12613000000.0,
@@ -4495,7 +4495,7 @@ null
 null
 ],
 "fcfTtm": 59200000000.0,
-"forwardEps": 5.1597,
+"forwardEps": 5.1512,
 "grossMargin": 0.0,
 "interest": [
 78470000000.0,
@@ -4608,16 +4608,16 @@ null
 "currency": "USD",
 "dividendRate": 1.28,
 "earningsDate": "2027-01-15",
-"eps": 4.23,
+"eps": 4.16,
 "exchange": "NYQ",
-"forwardPe": 9.04,
+"forwardPe": 9.21,
 "industry": "Banks - Diversified",
-"marketCap": 321998258176,
+"marketCap": 327484604416,
 "name": "Bank of America Corporation",
 "netMargin": 28.1,
 "opMargin": 35.3,
-"pe": 11.03,
-"ps": 2.8,
+"pe": 11.41,
+"ps": 2.85,
 "rating": "buy",
 "revGrowth": 3.4,
 "sector": "Financial Services",
@@ -4625,7 +4625,7 @@ null
 "type": "EQUITY"
 },
 "BE": {
-"_fetched": 1798043810.0398402,
+"_fetched": 1798129776.9866433,
 "_gate": {
 "bookValue": 6.54,
 "capexHist": [
@@ -4701,7 +4701,7 @@ null
 "methodology": null
 }
 },
-"ev": 61534015488.0,
+"ev": 64638410752.0,
 "fcf": -1706500.0,
 "fcfHist": [
 57190000.0,
@@ -4785,12 +4785,12 @@ null
 ],
 "revEst": {
 "+1y": {
-"avg": 7231333830.0,
+"avg": 7258561320.0,
 "currency": null,
-"growth": 0.5978,
+"growth": 0.6038,
 "high": 8861646060.0,
 "low": 5820101990.0,
-"numberOfAnalysts": 27.0,
+"numberOfAnalysts": 26.0,
 "yearAgoRevenue": 4525938780.0
 },
 "0y": {
@@ -4832,29 +4832,29 @@ null
 "2021-12-31"
 ]
 },
-"analysts": 26,
+"analysts": 25,
 "beta": 3.62,
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-04",
 "eps": 1.62,
 "exchange": "NYQ",
-"forwardPe": 39.12,
+"forwardPe": 40.21,
 "industry": "Electrical Equipment & Parts",
-"marketCap": 62277128192,
+"marketCap": 64009674752,
 "name": "Bloom Energy Corporation",
 "netMargin": 13.5,
 "opMargin": 14.3,
-"pe": 130.02,
-"ps": 16.26,
+"pe": 133.64,
+"ps": 16.71,
 "rating": "buy",
 "revGrowth": 138.1,
 "sector": "Industrials",
-"targetPrice": 278.73,
+"targetPrice": 274.68,
 "type": "EQUITY"
 },
 "BKR": {
-"_fetched": 1798043811.5434184,
+"_fetched": 1798129778.4328172,
 "_gate": {
 "bookValue": 20.281,
 "capexHist": [
@@ -4890,19 +4890,19 @@ null
 ],
 "epsEst": {
 "+1y": {
-"avg": 2.8241,
+"avg": 2.8097,
 "currency": null,
-"growth": 0.1224,
+"growth": 0.117,
 "high": 3.13,
-"low": 2.5168,
+"low": 2.3872,
 "methodology": null,
 "numberOfAnalysts": 9.0,
-"yearAgoEps": 2.5161
+"yearAgoEps": 2.5154
 },
 "0y": {
-"avg": 2.5161,
+"avg": 2.5154,
 "currency": null,
-"growth": -0.0323,
+"growth": -0.0326,
 "high": 2.66,
 "low": 2.19,
 "methodology": null,
@@ -4917,7 +4917,7 @@ null
 "7daysAgo": 2.8052,
 "90daysAgo": 3.1109,
 "currency": null,
-"current": 2.8241,
+"current": 2.8097,
 "methodology": null
 },
 "0y": {
@@ -4926,11 +4926,11 @@ null
 "7daysAgo": 2.505,
 "90daysAgo": 2.5761,
 "currency": null,
-"current": 2.5161,
+"current": 2.5154,
 "methodology": null
 }
 },
-"ev": 60733497344.0,
+"ev": 61259829248.0,
 "fcf": 5079750144.0,
 "fcfHist": [
 2537000000.0,
@@ -5014,9 +5014,9 @@ null
 ],
 "revEst": {
 "+1y": {
-"avg": 32880867980.0,
+"avg": 32844230180.0,
 "currency": null,
-"growth": 0.1084,
+"growth": 0.1072,
 "high": 34255000000.0,
 "low": 32338372670.0,
 "numberOfAnalysts": 10.0,
@@ -5068,22 +5068,22 @@ null
 "earningsDate": "2027-01-25",
 "eps": 3.0,
 "exchange": "NMS",
-"forwardPe": 16.85,
+"forwardPe": 17.22,
 "industry": "Oil & Gas Equipment & Services",
-"marketCap": 47508873216,
+"marketCap": 48531742720,
 "name": "Baker Hughes Company",
 "netMargin": 10.1,
 "opMargin": 12.2,
-"pe": 15.95,
-"ps": 1.65,
+"pe": 16.29,
+"ps": 1.69,
 "rating": "strong_buy",
 "revGrowth": 14.5,
 "sector": "Energy",
-"targetPrice": 68.61,
+"targetPrice": 68.35,
 "type": "EQUITY"
 },
 "BLBD": {
-"_fetched": 1798043812.9965975,
+"_fetched": 1798129780.0704863,
 "_gate": {
 "bookValue": 21.788,
 "capexHist": [
@@ -5158,7 +5158,7 @@ null
 "methodology": null
 }
 },
-"ev": 1114920704.0,
+"ev": 1149999872.0,
 "fcf": -1083375.0,
 "fcfHist": [
 153342000.0,
@@ -5291,16 +5291,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-10",
-"eps": 8.71,
+"eps": 8.67,
 "exchange": "NGM",
-"forwardPe": 8.06,
+"forwardPe": 8.29,
 "industry": "Farm & Heavy Construction Machinery",
-"marketCap": 1261057152,
+"marketCap": 1295760384,
 "name": "Blue Bird Corporation",
 "netMargin": 16.3,
 "opMargin": 11.5,
-"pe": 4.26,
-"ps": 0.6983,
+"pe": 4.39,
+"ps": 0.7175,
 "rating": "strong_buy",
 "revGrowth": 47.3,
 "sector": "Industrials",
@@ -5308,7 +5308,7 @@ null
 "type": "EQUITY"
 },
 "BN": {
-"_fetched": 1798043814.4495354,
+"_fetched": 1798129781.671391,
 "_gate": {
 "bookValue": 19.299,
 "capexHist": [
@@ -5515,14 +5515,14 @@ null
 "earningsDate": "2027-02-11",
 "eps": 1.0,
 "exchange": "NYQ",
-"forwardPe": 12.55,
+"forwardPe": 12.8,
 "industry": "Asset Management",
-"marketCap": 92988407808,
+"marketCap": 94847066112,
 "name": "Brookfield Corporation Ltd.",
 "netMargin": 3.0,
 "opMargin": 27.5,
-"pe": 41.77,
-"ps": 1.12,
+"pe": 42.61,
+"ps": 1.14,
 "rating": "buy",
 "revGrowth": 13.1,
 "sector": "Financial Services",
@@ -5530,7 +5530,7 @@ null
 "type": "EQUITY"
 },
 "BRK-B": {
-"_fetched": 1798043775.4985614,
+"_fetched": 1798129742.8794663,
 "_gate": {
 "bookValue": 536413.0,
 "capexHist": [
@@ -5600,7 +5600,7 @@ null
 "methodology": null
 }
 },
-"ev": -243564609536.0,
+"ev": -243562840064.0,
 "fcf": 52474249216.0,
 "fcfHist": [
 25042000000.0,
@@ -5716,16 +5716,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-03-01",
-"eps": 36.13,
+"eps": 35.73,
 "exchange": "NYQ",
-"forwardPe": 25.78,
+"forwardPe": 25.71,
 "industry": "Insurance - Diversified",
-"marketCap": 1249631666176,
+"marketCap": 1246041210880,
 "name": "Berkshire Hathaway Inc. New",
 "netMargin": 19.5,
 "opMargin": 26.6,
-"pe": 16.28,
-"ps": 3.16,
+"pe": 16.41,
+"ps": 3.15,
 "rating": "none",
 "revGrowth": 11.2,
 "sector": "Financial Services",
@@ -5733,7 +5733,7 @@ null
 "type": "EQUITY"
 },
 "BTC-USD": {
-"_fetched": 1798043757.10147,
+"_fetched": 1798129724.5436838,
 "_gate": {},
 "analysts": null,
 "beta": null,
@@ -5744,7 +5744,7 @@ null
 "exchange": "CCC",
 "forwardPe": null,
 "industry": null,
-"marketCap": 941743538176,
+"marketCap": 999996719104,
 "name": "Bitcoin USD",
 "netMargin": null,
 "opMargin": null,
@@ -5757,7 +5757,7 @@ null
 "type": "CRYPTOCURRENCY"
 },
 "BTSG": {
-"_fetched": 1798043816.0281513,
+"_fetched": 1798129783.420154,
 "_gate": {
 "bookValue": 10.514,
 "capexHist": [
@@ -5833,7 +5833,7 @@ null
 "methodology": null
 }
 },
-"ev": 15667173376.0,
+"ev": 16012900352.0,
 "fcf": 1108556288.0,
 "fcfHist": [
 394685000.0,
@@ -5971,14 +5971,14 @@ null
 "earningsDate": "2027-02-26",
 "eps": 1.43,
 "exchange": "NMS",
-"forwardPe": 28.42,
+"forwardPe": 28.52,
 "industry": "Health Information Services",
-"marketCap": 13739887616,
+"marketCap": 13787643904,
 "name": "BrightSpring Health Services, I",
 "netMargin": 2.7,
 "opMargin": 3.5,
-"pe": 48.29,
-"ps": 0.9009,
+"pe": 48.45,
+"ps": 0.9052,
 "rating": "strong_buy",
 "revGrowth": 26.4,
 "sector": "Healthcare",
@@ -5986,7 +5986,7 @@ null
 "type": "EQUITY"
 },
 "BWXT": {
-"_fetched": 1798043817.6387126,
+"_fetched": 1798129785.176791,
 "_gate": {
 "bookValue": 15.48,
 "capexHist": [
@@ -6045,7 +6045,7 @@ null
 "30daysAgo": 5.2056,
 "60daysAgo": 5.2302,
 "7daysAgo": 5.2135,
-"90daysAgo": 5.2644,
+"90daysAgo": 5.2494,
 "currency": null,
 "current": 5.2135,
 "methodology": null
@@ -6060,7 +6060,7 @@ null
 "methodology": null
 }
 },
-"ev": 14055427072.0,
+"ev": 14399937536.0,
 "fcf": 289066624.0,
 "fcfHist": [
 295291000.0,
@@ -6186,16 +6186,16 @@ null
 "currency": "USD",
 "dividendRate": 1.08,
 "earningsDate": "2027-02-22",
-"eps": 4.05,
+"eps": 4.07,
 "exchange": "NYQ",
-"forwardPe": 26.76,
+"forwardPe": 27.16,
 "industry": "Aerospace & Defense",
-"marketCap": 12782630912,
+"marketCap": 12975044608,
 "name": "BWX Technologies, Inc.",
 "netMargin": 10.4,
 "opMargin": 10.4,
-"pe": 34.45,
-"ps": 3.55,
+"pe": 34.79,
+"ps": 3.6,
 "rating": "buy",
 "revGrowth": 10.0,
 "sector": "Industrials",
@@ -6203,7 +6203,7 @@ null
 "type": "EQUITY"
 },
 "CAAP": {
-"_fetched": 1798043819.1725295,
+"_fetched": 1798129786.6620371,
 "_gate": {
 "bookValue": 11.272,
 "capexHist": [
@@ -6279,7 +6279,7 @@ null
 "methodology": null
 }
 },
-"ev": 4296383488.0,
+"ev": 4337224704.0,
 "fcf": 616310272.0,
 "fcfHist": [
 446505000.0,
@@ -6415,16 +6415,16 @@ null
 "currency": "USD",
 "dividendRate": 0.91,
 "earningsDate": "2027-03-16",
-"eps": 1.91,
+"eps": 1.95,
 "exchange": "NYQ",
-"forwardPe": 10.63,
+"forwardPe": 10.68,
 "industry": "Airports & Air Services",
-"marketCap": 3966472704,
+"marketCap": 3984442368,
 "name": "Corporacion America Airports SA",
 "netMargin": 14.1,
 "opMargin": 23.0,
-"pe": 12.71,
-"ps": 1.75,
+"pe": 12.51,
+"ps": 1.76,
 "rating": "buy",
 "revGrowth": 16.6,
 "sector": "Industrials",
@@ -6432,7 +6432,7 @@ null
 "type": "EQUITY"
 },
 "CALX": {
-"_fetched": 1798043820.8877254,
+"_fetched": 1798129788.1135967,
 "_gate": {
 "bookValue": 11.289,
 "capexHist": [
@@ -6508,7 +6508,7 @@ null
 "methodology": null
 }
 },
-"ev": 2105005440.0,
+"ev": 2170515712.0,
 "fcf": 44674624.0,
 "fcfHist": [
 115518000.0,
@@ -6518,7 +6518,7 @@ null
 null
 ],
 "fcfTtm": 62157000.0,
-"forwardEps": 2.4434,
+"forwardEps": 2.442,
 "grossMargin": 0.5556,
 "interest": [
 null,
@@ -6639,16 +6639,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-01-25",
-"eps": 0.69,
+"eps": 0.67,
 "exchange": "NYQ",
-"forwardPe": 15.06,
+"forwardPe": 15.19,
 "industry": "Software - Infrastructure",
-"marketCap": 2273704704,
+"marketCap": 2293172224,
 "name": "Calix, Inc",
 "netMargin": 4.0,
 "opMargin": 5.3,
-"pe": 53.32,
-"ps": 1.98,
+"pe": 55.38,
+"ps": 2.0,
 "rating": "buy",
 "revGrowth": 13.7,
 "sector": "Technology",
@@ -6656,7 +6656,7 @@ null
 "type": "EQUITY"
 },
 "CARR": {
-"_fetched": 1798043822.657487,
+"_fetched": 1798129789.6203017,
 "_gate": {
 "bookValue": 12.281,
 "capexHist": [
@@ -6732,7 +6732,7 @@ null
 "methodology": null
 }
 },
-"ev": 51690647552.0,
+"ev": 52255178752.0,
 "fcf": 1944125056.0,
 "fcfHist": [
 2121000000.0,
@@ -6868,16 +6868,16 @@ null
 "currency": "USD",
 "dividendRate": 1.0,
 "earningsDate": "2027-02-04",
-"eps": -2.23,
+"eps": -2.21,
 "exchange": "NYQ",
-"forwardPe": 15.84,
+"forwardPe": 16.2,
 "industry": "Building Products & Equipment",
-"marketCap": 40826277888,
+"marketCap": 41767075840,
 "name": "Carrier Global Corporation",
 "netMargin": -7.9,
 "opMargin": 8.6,
 "pe": null,
-"ps": 1.79,
+"ps": 1.83,
 "rating": "buy",
 "revGrowth": 12.3,
 "sector": "Industrials",
@@ -6885,7 +6885,7 @@ null
 "type": "EQUITY"
 },
 "CCI": {
-"_fetched": 1798043824.3050542,
+"_fetched": 1798129791.271575,
 "_gate": {
 "bookValue": -8.038,
 "capexHist": [
@@ -6961,7 +6961,7 @@ null
 "methodology": null
 }
 },
-"ev": 61239734272.0,
+"ev": 61299302400.0,
 "fcf": 981000000.0,
 "fcfHist": [
 2875000000.0,
@@ -7097,16 +7097,16 @@ null
 "currency": "USD",
 "dividendRate": 4.25,
 "earningsDate": "2027-02-03",
-"eps": 2.5,
+"eps": 2.49,
 "exchange": "NYQ",
-"forwardPe": 30.83,
+"forwardPe": 30.91,
 "industry": "REIT - Specialty",
-"marketCap": 38650707968,
+"marketCap": 38744313856,
 "name": "Crown Castle Inc.",
 "netMargin": 20.1,
 "opMargin": 47.8,
-"pe": 36.34,
-"ps": 9.46,
+"pe": 36.57,
+"ps": 9.49,
 "rating": "buy",
 "revGrowth": -7.2,
 "sector": "Real Estate",
@@ -7114,7 +7114,7 @@ null
 "type": "EQUITY"
 },
 "CCJ": {
-"_fetched": 1798043826.0028858,
+"_fetched": 1798129792.7461815,
 "_gate": {
 "bookValue": 11.8269,
 "capexHist": [
@@ -7190,7 +7190,7 @@ null
 "methodology": null
 }
 },
-"ev": 29194948608.0,
+"ev": 29634838528.0,
 "fcf": 197079248.0,
 "fcfHist": [
 1075407000.0,
@@ -7321,24 +7321,24 @@ null
 "currency": "USD",
 "dividendRate": 0.17,
 "earningsDate": "2027-02-12",
-"eps": 0.65,
+"eps": 0.66,
 "exchange": "NYQ",
-"forwardPe": 40.44,
+"forwardPe": 40.35,
 "industry": "Uranium",
-"marketCap": 29522606080,
+"marketCap": 29459451904,
 "name": "Cameco Corporation",
 "netMargin": 11.4,
 "opMargin": 12.9,
-"pe": 104.28,
-"ps": 8.49,
+"pe": 102.48,
+"ps": 8.47,
 "rating": "buy",
 "revGrowth": 0.7,
 "sector": "Energy",
-"targetPrice": 113.98,
+"targetPrice": 114.24,
 "type": "EQUITY"
 },
 "CCL": {
-"_fetched": 1798043827.541904,
+"_fetched": 1798129794.5284646,
 "_gate": {
 "bookValue": 10.278,
 "capexHist": [
@@ -7371,13 +7371,13 @@ null
 ],
 "epsEst": {
 "+1y": {
-"avg": 3.0689,
+"avg": 3.0701,
 "currency": null,
-"growth": 0.1905,
+"growth": 0.1909,
 "high": 3.37,
 "low": 2.87,
 "methodology": null,
-"numberOfAnalysts": 26.0,
+"numberOfAnalysts": 27.0,
 "yearAgoEps": 2.5779
 },
 "0y": {
@@ -7395,23 +7395,23 @@ null
 "+1y": {
 "30daysAgo": 3.0648,
 "60daysAgo": 3.0598,
-"7daysAgo": 3.0442,
-"90daysAgo": 3.0693,
+"7daysAgo": 3.0415,
+"90daysAgo": 3.0534,
 "currency": null,
-"current": 3.0689,
+"current": 3.0701,
 "methodology": null
 },
 "0y": {
 "30daysAgo": 2.5788,
 "60daysAgo": 2.5747,
-"7daysAgo": 2.5598,
-"90daysAgo": 2.6047,
+"7daysAgo": 2.5612,
+"90daysAgo": 2.5863,
 "currency": null,
 "current": 2.5779,
 "methodology": null
 }
 },
-"ev": 64267898880.0,
+"ev": 64080998400.0,
 "fcf": null,
 "fcfHist": [
 2607000000.0,
@@ -7420,7 +7420,7 @@ null
 -6610000000.0
 ],
 "fcfTtm": 3176000000.0,
-"forwardEps": 3.0637,
+"forwardEps": 3.0701,
 "grossMargin": 0.5377,
 "interest": [
 1349000000.0,
@@ -7539,16 +7539,16 @@ null
 "currency": "USD",
 "dividendRate": 0.6,
 "earningsDate": "2027-03-29",
-"eps": 2.42,
+"eps": 2.12,
 "exchange": "NYQ",
-"forwardPe": 9.9,
+"forwardPe": 10.03,
 "industry": "Travel Services",
-"marketCap": 40497225728,
+"marketCap": 41097977856,
 "name": "Carnival Corporation Ltd.",
 "netMargin": 10.7,
 "opMargin": 15.1,
-"pe": 12.54,
-"ps": 1.46,
+"pe": 14.52,
+"ps": 1.48,
 "rating": "buy",
 "revGrowth": 2.1,
 "sector": "Consumer Cyclical",
@@ -7556,7 +7556,7 @@ null
 "type": "EQUITY"
 },
 "CDE": {
-"_fetched": 1798043829.0890315,
+"_fetched": 1798129796.1598926,
 "_gate": {
 "bookValue": 10.187,
 "capexHist": [
@@ -7632,7 +7632,7 @@ null
 "methodology": null
 }
 },
-"ev": 12024244224.0,
+"ev": 12259281920.0,
 "fcf": 836206720.0,
 "fcfHist": [
 665717000.0,
@@ -7770,14 +7770,14 @@ null
 "earningsDate": "2027-02-17",
 "eps": 0.86,
 "exchange": "NYQ",
-"forwardPe": 8.22,
+"forwardPe": 8.48,
 "industry": "Gold",
-"marketCap": 12409893888,
+"marketCap": 12809560064,
 "name": "Coeur Mining, Inc.",
 "netMargin": 19.2,
 "opMargin": 30.2,
-"pe": 14.12,
-"ps": 3.45,
+"pe": 14.58,
+"ps": 3.56,
 "rating": "buy",
 "revGrowth": 77.4,
 "sector": "Basic Materials",
@@ -7785,7 +7785,7 @@ null
 "type": "EQUITY"
 },
 "CHKP": {
-"_fetched": 1798044036.1228817,
+"_fetched": 1798130007.264588,
 "_gate": {
 "bookValue": 26.017,
 "capexHist": [
@@ -7861,7 +7861,7 @@ null
 "methodology": null
 }
 },
-"ev": 17960833024.0,
+"ev": 18587484160.0,
 "fcf": 716437504.0,
 "fcfHist": [
 1172800000.0,
@@ -7994,14 +7994,14 @@ null
 "earningsDate": "2027-02-18",
 "eps": 8.31,
 "exchange": "NMS",
-"forwardPe": 16.62,
+"forwardPe": 16.93,
 "industry": "Software - Infrastructure",
-"marketCap": 18718619648,
+"marketCap": 19073419264,
 "name": "Check Point Software Technologi",
 "netMargin": 31.7,
 "opMargin": 28.3,
-"pe": 22.06,
-"ps": 6.79,
+"pe": 22.48,
+"ps": 6.92,
 "rating": "buy",
 "revGrowth": -1.1,
 "sector": "Technology",
@@ -8009,7 +8009,7 @@ null
 "type": "EQUITY"
 },
 "CIEN": {
-"_fetched": 1798043830.586599,
+"_fetched": 1798129797.9020572,
 "_gate": {
 "bookValue": 22.113,
 "capexHist": [
@@ -8084,7 +8084,7 @@ null
 "methodology": null
 }
 },
-"ev": 39522267136.0,
+"ev": 39865303040.0,
 "fcf": 350984128.0,
 "fcfHist": [
 665292000.0,
@@ -8219,13 +8219,13 @@ null
 "earningsDate": "2027-03-11",
 "eps": 5.81,
 "exchange": "NYQ",
-"forwardPe": 14.73,
+"forwardPe": 14.71,
 "industry": "Communication Equipment",
-"marketCap": 38367776768,
+"marketCap": 38325960704,
 "name": "Ciena Corporation",
 "netMargin": 13.1,
 "opMargin": 15.2,
-"pe": 46.59,
+"pe": 46.54,
 "ps": 5.93,
 "rating": "buy",
 "revGrowth": 33.0,
@@ -8234,7 +8234,7 @@ null
 "type": "EQUITY"
 },
 "CLF": {
-"_fetched": 1798043832.1137278,
+"_fetched": 1798129799.4379756,
 "_gate": {
 "bookValue": 9.967,
 "capexHist": [
@@ -8310,7 +8310,7 @@ null
 "methodology": null
 }
 },
-"ev": 15237957632.0,
+"ev": 15563191296.0,
 "fcf": 220250000.0,
 "fcfHist": [
 -1023000000.0,
@@ -8439,16 +8439,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-08",
-"eps": -0.86,
+"eps": -0.83,
 "exchange": "NYQ",
-"forwardPe": 5.4,
+"forwardPe": 5.59,
 "industry": "Steel",
-"marketCap": 7468500480,
+"marketCap": 7734279168,
 "name": "Cleveland-Cliffs Inc.",
 "netMargin": -2.4,
 "opMargin": -0.2,
 "pe": null,
-"ps": 0.3721,
+"ps": 0.3853,
 "rating": "buy",
 "revGrowth": 18.5,
 "sector": "Basic Materials",
@@ -8456,7 +8456,7 @@ null
 "type": "EQUITY"
 },
 "CLS": {
-"_fetched": 1798043833.7521894,
+"_fetched": 1798129801.196197,
 "_gate": {
 "bookValue": 49.278,
 "capexHist": [
@@ -8532,7 +8532,7 @@ null
 "methodology": null
 }
 },
-"ev": 25637369856.0,
+"ev": 25787441152.0,
 "fcf": 802750016.0,
 "fcfHist": [
 458300000.0,
@@ -8670,14 +8670,14 @@ null
 "earningsDate": "2027-01-27",
 "eps": 10.6,
 "exchange": "NYQ",
-"forwardPe": 10.03,
+"forwardPe": 10.33,
 "industry": "Electronic Components",
-"marketCap": 28218148864,
+"marketCap": 29059942400,
 "name": "Celestica, Inc.",
 "netMargin": 6.8,
 "opMargin": 8.3,
-"pe": 21.11,
-"ps": 1.55,
+"pe": 21.74,
+"ps": 1.59,
 "rating": "strong_buy",
 "revGrowth": 82.5,
 "sector": "Technology",
@@ -8685,7 +8685,7 @@ null
 "type": "EQUITY"
 },
 "CNC": {
-"_fetched": 1798043835.4263213,
+"_fetched": 1798129802.890568,
 "_gate": {
 "bookValue": 44.865,
 "capexHist": [
@@ -8761,7 +8761,7 @@ null
 "methodology": null
 }
 },
-"ev": 23641337856.0,
+"ev": 23705696256.0,
 "fcf": 3082749952.0,
 "fcfHist": [
 4321000000.0,
@@ -8899,14 +8899,14 @@ null
 "earningsDate": "2027-02-09",
 "eps": 2.91,
 "exchange": "NYQ",
-"forwardPe": 11.48,
+"forwardPe": 11.62,
 "industry": "Healthcare Plans",
-"marketCap": 31649697792,
+"marketCap": 32048226304,
 "name": "Centene Corporation",
 "netMargin": 0.8,
 "opMargin": 1.9,
-"pe": 21.97,
-"ps": 0.1754,
+"pe": 22.25,
+"ps": 0.1776,
 "rating": "none",
 "revGrowth": 0.2,
 "sector": "Healthcare",
@@ -8914,7 +8914,7 @@ null
 "type": "EQUITY"
 },
 "COHR": {
-"_fetched": 1798043836.895259,
+"_fetched": 1798129805.0282001,
 "_gate": {
 "bookValue": 57.533,
 "capexHist": [
@@ -8988,7 +8988,7 @@ null
 "methodology": null
 }
 },
-"ev": 51893600256.0,
+"ev": 54473760768.0,
 "fcf": -1684611840.0,
 "fcfHist": [
 -1030569000.0,
@@ -9119,16 +9119,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-03",
-"eps": 4.22,
+"eps": 4.83,
 "exchange": "NYQ",
-"forwardPe": 16.1,
+"forwardPe": 16.5,
 "industry": "Scientific & Technical Instruments",
-"marketCap": 50072801280,
+"marketCap": 51315613696,
 "name": "Coherent Corp.",
 "netMargin": 12.2,
 "opMargin": 14.1,
-"pe": 60.24,
-"ps": 6.33,
+"pe": 53.94,
+"ps": 6.49,
 "rating": "strong_buy",
 "revGrowth": 49.9,
 "sector": "Technology",
@@ -9136,7 +9136,7 @@ null
 "type": "EQUITY"
 },
 "CRDO": {
-"_fetched": 1798043838.6687117,
+"_fetched": 1798129806.6124072,
 "_gate": {
 "bookValue": 15.778,
 "capexHist": [
@@ -9212,7 +9212,7 @@ null
 "methodology": null
 }
 },
-"ev": 16796589056.0,
+"ev": 17492447232.0,
 "fcf": 341525632.0,
 "fcfHist": [
 406996000.0,
@@ -9342,16 +9342,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-03-03",
-"eps": 2.94,
+"eps": 3.18,
 "exchange": "NMS",
-"forwardPe": 9.45,
+"forwardPe": 9.65,
 "industry": "Semiconductors",
-"marketCap": 17642280960,
+"marketCap": 18018574336,
 "name": "Credo Technology Group Holding ",
 "netMargin": 32.9,
 "opMargin": 30.6,
-"pe": 31.73,
-"ps": 9.47,
+"pe": 29.97,
+"ps": 9.67,
 "rating": "strong_buy",
 "revGrowth": 101.5,
 "sector": "Technology",
@@ -9359,7 +9359,7 @@ null
 "type": "EQUITY"
 },
 "CRS": {
-"_fetched": 1798044034.6399074,
+"_fetched": 1798130005.686542,
 "_gate": {
 "bookValue": 44.069,
 "capexHist": [
@@ -9435,7 +9435,7 @@ null
 "methodology": null
 }
 },
-"ev": 16178819072.0,
+"ev": 16558300160.0,
 "fcf": 211687504.0,
 "fcfHist": [
 362300000.0,
@@ -9573,22 +9573,22 @@ null
 "earningsDate": "2027-01-28",
 "eps": 11.22,
 "exchange": "NYQ",
-"forwardPe": 19.96,
+"forwardPe": 20.73,
 "industry": "Aerospace & Defense",
-"marketCap": 15797549056,
+"marketCap": 16405908480,
 "name": "Carpenter Technology Corporatio",
 "netMargin": 17.9,
 "opMargin": 23.2,
-"pe": 28.42,
-"ps": 4.95,
-"rating": "buy",
+"pe": 29.52,
+"ps": 5.15,
+"rating": "none",
 "revGrowth": 8.8,
 "sector": "Industrials",
 "targetPrice": 438.0,
 "type": "EQUITY"
 },
 "CRWV": {
-"_fetched": 1798043840.1959984,
+"_fetched": 1798129808.2811465,
 "_gate": {
 "bookValue": 7.265,
 "capexHist": [
@@ -9661,7 +9661,7 @@ null
 "methodology": null
 }
 },
-"ev": 91061690368.0,
+"ev": 92991447040.0,
 "fcf": -19649423360.0,
 "fcfHist": [
 -7251000000.0,
@@ -9789,16 +9789,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-25",
-"eps": -4.52,
+"eps": -4.74,
 "exchange": "NMS",
-"forwardPe": -33.03,
+"forwardPe": -35.42,
 "industry": "Software - Infrastructure",
-"marketCap": 30197614592,
+"marketCap": 32380065792,
 "name": "CoreWeave, Inc.",
 "netMargin": -25.6,
 "opMargin": -0.5,
 "pe": null,
-"ps": 3.05,
+"ps": 3.28,
 "rating": "buy",
 "revGrowth": 168.2,
 "sector": "Technology",
@@ -9806,7 +9806,7 @@ null
 "type": "EQUITY"
 },
 "CSTM": {
-"_fetched": 1798043841.7155051,
+"_fetched": 1798129809.9657574,
 "_gate": {
 "bookValue": 9.916,
 "capexHist": [
@@ -9882,7 +9882,7 @@ null
 "methodology": null
 }
 },
-"ev": 4546428928.0,
+"ev": 4573336064.0,
 "fcf": 78875000.0,
 "fcfHist": [
 159000000.0,
@@ -10013,14 +10013,14 @@ null
 "earningsDate": "2027-02-17",
 "eps": 4.1,
 "exchange": "NYQ",
-"forwardPe": 7.35,
+"forwardPe": 7.24,
 "industry": "Aluminum",
-"marketCap": 2884464896,
+"marketCap": 2842758400,
 "name": "Constellium SE",
 "netMargin": 5.7,
 "opMargin": 8.6,
-"pe": 5.23,
-"ps": 0.287,
+"pe": 5.15,
+"ps": 0.2829,
 "rating": "strong_buy",
 "revGrowth": 21.8,
 "sector": "Basic Materials",
@@ -10028,7 +10028,7 @@ null
 "type": "EQUITY"
 },
 "CTRE": {
-"_fetched": 1798043843.3897126,
+"_fetched": 1798129811.893676,
 "_gate": {
 "bookValue": 20.702,
 "capexHist": [
@@ -10104,7 +10104,7 @@ null
 "methodology": null
 }
 },
-"ev": 11743308800.0,
+"ev": 11841218560.0,
 "fcf": -787906112.0,
 "fcfHist": [
 379037000.0,
@@ -10240,16 +10240,16 @@ null
 "currency": "USD",
 "dividendRate": 1.56,
 "earningsDate": "2027-02-18",
-"eps": 1.59,
+"eps": 1.61,
 "exchange": "NYQ",
-"forwardPe": 20.48,
+"forwardPe": 20.62,
 "industry": "REIT - Healthcare Facilities",
-"marketCap": 10156875776,
+"marketCap": 10229020672,
 "name": "CareTrust REIT, Inc.",
 "netMargin": 59.2,
 "opMargin": 66.2,
-"pe": 24.79,
-"ps": 16.51,
+"pe": 24.66,
+"ps": 16.62,
 "rating": "buy",
 "revGrowth": 33.2,
 "sector": "Real Estate",
@@ -10257,7 +10257,7 @@ null
 "type": "EQUITY"
 },
 "CVLT": {
-"_fetched": 1798043844.9729154,
+"_fetched": 1798129813.7523036,
 "_gate": {
 "bookValue": 0.307,
 "capexHist": [
@@ -10333,7 +10333,7 @@ null
 "methodology": null
 }
 },
-"ev": 7388385280.0,
+"ev": 7472665088.0,
 "fcf": 321926240.0,
 "fcfHist": [
 237151000.0,
@@ -10471,14 +10471,14 @@ null
 "earningsDate": "2027-01-26",
 "eps": 1.93,
 "exchange": "NMS",
-"forwardPe": 28.99,
+"forwardPe": 29.28,
 "industry": "Software - Application",
-"marketCap": 7488436224,
+"marketCap": 7563306496,
 "name": "Commvault Systems, Inc.",
 "netMargin": 6.6,
 "opMargin": 10.3,
-"pe": 94.84,
-"ps": 5.98,
+"pe": 95.78,
+"ps": 6.04,
 "rating": "buy",
 "revGrowth": 13.1,
 "sector": "Technology",
@@ -10486,7 +10486,7 @@ null
 "type": "EQUITY"
 },
 "CVSA": {
-"_fetched": 1798043846.6696115,
+"_fetched": 1798129815.2196205,
 "_gate": {
 "bookValue": 42.35,
 "capexHist": [
@@ -10562,7 +10562,7 @@ null
 "methodology": null
 }
 },
-"ev": 4452491264.0,
+"ev": 4396290048.0,
 "fcf": 329952864.0,
 "fcfHist": [
 392726000.0,
@@ -10698,16 +10698,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-01-28",
-"eps": 7.97,
+"eps": 7.92,
 "exchange": "NYQ",
-"forwardPe": 11.55,
+"forwardPe": 11.41,
 "industry": "Education & Training Services",
-"marketCap": 3882050560,
+"marketCap": 3833996544,
 "name": "Covista Inc.",
 "netMargin": 12.8,
 "opMargin": 20.1,
-"pe": 14.65,
-"ps": 1.94,
+"pe": 14.56,
+"ps": 1.91,
 "rating": "none",
 "revGrowth": 10.7,
 "sector": "Consumer Defensive",
@@ -10715,7 +10715,7 @@ null
 "type": "EQUITY"
 },
 "CW": {
-"_fetched": 1798043848.1471534,
+"_fetched": 1798129816.849753,
 "_gate": {
 "bookValue": 70.302,
 "capexHist": [
@@ -10791,7 +10791,7 @@ null
 "methodology": null
 }
 },
-"ev": 19172337664.0,
+"ev": 19251048448.0,
 "fcf": 503076736.0,
 "fcfHist": [
 553710000.0,
@@ -10924,14 +10924,14 @@ null
 "earningsDate": "2027-02-10",
 "eps": 14.84,
 "exchange": "NYQ",
-"forwardPe": 28.78,
+"forwardPe": 29.1,
 "industry": "Aerospace & Defense",
-"marketCap": 18302257152,
+"marketCap": 18511548416,
 "name": "Curtiss-Wright Corporation",
 "netMargin": 14.9,
 "opMargin": 20.0,
-"pe": 34.0,
-"ps": 4.9,
+"pe": 34.39,
+"ps": 4.95,
 "rating": "buy",
 "revGrowth": 9.6,
 "sector": "Industrials",
@@ -10939,7 +10939,7 @@ null
 "type": "EQUITY"
 },
 "DASH": {
-"_fetched": 1798043849.535055,
+"_fetched": 1798129818.2764885,
 "_gate": {
 "bookValue": 24.583,
 "capexHist": [
@@ -11015,7 +11015,7 @@ null
 "methodology": null
 }
 },
-"ev": 73573900288.0,
+"ev": 73421307904.0,
 "fcf": 6371375104.0,
 "fcfHist": [
 1826000000.0,
@@ -11151,16 +11151,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-17",
-"eps": 2.4,
+"eps": 2.41,
 "exchange": "NMS",
-"forwardPe": 22.9,
+"forwardPe": 23.21,
 "industry": "Internet Retail",
-"marketCap": 76152070144,
+"marketCap": 77176619008,
 "name": "DoorDash, Inc.",
 "netMargin": 6.2,
 "opMargin": 6.2,
-"pe": 72.78,
-"ps": 4.46,
+"pe": 73.45,
+"ps": 4.52,
 "rating": "strong_buy",
 "revGrowth": 34.0,
 "sector": "Consumer Cyclical",
@@ -11168,7 +11168,7 @@ null
 "type": "EQUITY"
 },
 "DAVE": {
-"_fetched": 1798044027.935555,
+"_fetched": 1798129999.5894802,
 "_gate": {
 "bookValue": 21.399,
 "capexHist": [
@@ -11244,7 +11244,7 @@ null
 "methodology": null
 }
 },
-"ev": 2875908864.0,
+"ev": 2956633088.0,
 "fcf": 267481744.0,
 "fcfHist": [
 283249000.0,
@@ -11377,14 +11377,14 @@ null
 "earningsDate": "2027-03-02",
 "eps": 13.7,
 "exchange": "NGM",
-"forwardPe": 10.4,
+"forwardPe": 10.61,
 "industry": "Software - Application",
-"marketCap": 3001700864,
+"marketCap": 3063299584,
 "name": "Dave Inc.",
 "netMargin": 28.1,
 "opMargin": 34.1,
-"pe": 17.13,
-"ps": 4.35,
+"pe": 17.48,
+"ps": 4.44,
 "rating": "buy",
 "revGrowth": 31.2,
 "sector": "Technology",
@@ -11392,7 +11392,7 @@ null
 "type": "EQUITY"
 },
 "DECK": {
-"_fetched": 1798043851.045675,
+"_fetched": 1798129819.9524746,
 "_gate": {
 "bookValue": 17.368,
 "capexHist": [
@@ -11466,7 +11466,7 @@ null
 "methodology": null
 }
 },
-"ev": 9372831744.0,
+"ev": 9390184448.0,
 "fcf": 815705728.0,
 "fcfHist": [
 1097332000.0,
@@ -11594,14 +11594,14 @@ null
 "earningsDate": "2027-01-28",
 "eps": 7.68,
 "exchange": "NYQ",
-"forwardPe": 9.2,
+"forwardPe": 9.36,
 "industry": "Footwear & Accessories",
-"marketCap": 10032022528,
+"marketCap": 10201875456,
 "name": "Deckers Outdoor Corporation",
 "netMargin": 19.0,
 "opMargin": 23.6,
-"pe": 9.79,
-"ps": 1.8,
+"pe": 9.95,
+"ps": 1.83,
 "rating": "hold",
 "revGrowth": 3.5,
 "sector": "Consumer Cyclical",
@@ -11609,7 +11609,7 @@ null
 "type": "EQUITY"
 },
 "DLO": {
-"_fetched": 1798043756.4767296,
+"_fetched": 1798129724.015741,
 "_gate": {
 "bookValue": 2.006,
 "capexHist": [
@@ -11685,7 +11685,7 @@ null
 "methodology": null
 }
 },
-"ev": 2716379136.0,
+"ev": 2779613440.0,
 "fcf": 424456736.0,
 "fcfHist": [
 378672000.0,
@@ -11821,16 +11821,16 @@ null
 "currency": "USD",
 "dividendRate": 0.19,
 "earningsDate": "2027-03-17",
-"eps": 0.73,
+"eps": 0.74,
 "exchange": "NMS",
-"forwardPe": 11.47,
+"forwardPe": 11.68,
 "industry": "Software - Infrastructure",
-"marketCap": 3659653632,
+"marketCap": 3725541632,
 "name": "DLocal Limited",
 "netMargin": 14.9,
 "opMargin": 17.4,
-"pe": 17.5,
-"ps": 2.49,
+"pe": 17.57,
+"ps": 2.53,
 "rating": "none",
 "revGrowth": 40.9,
 "sector": "Technology",
@@ -11838,7 +11838,7 @@ null
 "type": "EQUITY"
 },
 "DRS": {
-"_fetched": 1798043852.5468173,
+"_fetched": 1798129821.5309174,
 "_gate": {
 "bookValue": 10.836,
 "capexHist": [
@@ -11912,7 +11912,7 @@ null
 "methodology": null
 }
 },
-"ev": 10008953856.0,
+"ev": 9952963584.0,
 "fcf": 313124992.0,
 "fcfHist": [
 227000000.0,
@@ -11922,7 +11922,7 @@ null
 null
 ],
 "fcfTtm": 344000000.0,
-"forwardEps": 1.5647,
+"forwardEps": 1.5665,
 "grossMargin": 0.2525,
 "interest": [
 8000000.0,
@@ -12045,9 +12045,9 @@ null
 "earningsDate": "2027-02-24",
 "eps": 1.36,
 "exchange": "NMS",
-"forwardPe": 24.11,
+"forwardPe": 24.09,
 "industry": "Aerospace & Defense",
-"marketCap": 10056947712,
+"marketCap": 10059613184,
 "name": "Leonardo DRS, Inc.",
 "netMargin": 9.4,
 "opMargin": 10.9,
@@ -12060,7 +12060,7 @@ null
 "type": "EQUITY"
 },
 "DXCM": {
-"_fetched": 1798043854.1787782,
+"_fetched": 1798129823.3123326,
 "_gate": {
 "bookValue": 6.797,
 "capexHist": [
@@ -12136,7 +12136,7 @@ null
 "methodology": null
 }
 },
-"ev": 29537878016.0,
+"ev": 29619927040.0,
 "fcf": 811900032.0,
 "fcfHist": [
 1077200000.0,
@@ -12269,14 +12269,14 @@ null
 "earningsDate": "2027-02-11",
 "eps": 2.54,
 "exchange": "NMS",
-"forwardPe": 25.48,
+"forwardPe": 26.02,
 "industry": "Medical Devices",
-"marketCap": 29843400704,
+"marketCap": 30481278976,
 "name": "DexCom, Inc.",
 "netMargin": 19.4,
 "opMargin": 24.0,
-"pe": 31.5,
-"ps": 5.85,
+"pe": 32.18,
+"ps": 5.97,
 "rating": "strong_buy",
 "revGrowth": 11.2,
 "sector": "Healthcare",
@@ -12284,7 +12284,7 @@ null
 "type": "EQUITY"
 },
 "DY": {
-"_fetched": 1798043855.856035,
+"_fetched": 1798129824.8780777,
 "_gate": {
 "bookValue": 69.32,
 "capexHist": [
@@ -12360,7 +12360,7 @@ null
 "methodology": null
 }
 },
-"ev": 8121498624.0,
+"ev": 8202015744.0,
 "fcf": 127756624.0,
 "fcfHist": [
 401712000.0,
@@ -12493,14 +12493,14 @@ null
 "earningsDate": "2027-03-03",
 "eps": 10.51,
 "exchange": "NYQ",
-"forwardPe": 8.75,
+"forwardPe": 8.93,
 "industry": "Engineering & Construction",
-"marketCap": 5267637760,
+"marketCap": 5372012544,
 "name": "Dycom Industries, Inc.",
 "netMargin": 4.3,
 "opMargin": 7.6,
-"pe": 16.81,
-"ps": 0.7038,
+"pe": 17.14,
+"ps": 0.7177,
 "rating": "strong_buy",
 "revGrowth": 41.6,
 "sector": "Industrials",
@@ -12508,7 +12508,7 @@ null
 "type": "EQUITY"
 },
 "EAT": {
-"_fetched": 1798043857.3986106,
+"_fetched": 1798129826.4226298,
 "_gate": {
 "bookValue": 9.544,
 "capexHist": [
@@ -12584,7 +12584,7 @@ null
 "methodology": null
 }
 },
-"ev": 10618242048.0,
+"ev": 10725006336.0,
 "fcf": 403587488.0,
 "fcfHist": [
 557500000.0,
@@ -12722,14 +12722,14 @@ null
 "earningsDate": "2027-01-27",
 "eps": 11.0,
 "exchange": "NYQ",
-"forwardPe": 14.32,
+"forwardPe": 14.82,
 "industry": "Restaurants",
-"marketCap": 8882452480,
+"marketCap": 9189660672,
 "name": "Brinker International, Inc.",
 "netMargin": 8.4,
 "opMargin": 11.1,
-"pe": 19.44,
-"ps": 1.5,
+"pe": 20.11,
+"ps": 1.55,
 "rating": "strong_buy",
 "revGrowth": 9.4,
 "sector": "Consumer Cyclical",
@@ -12737,7 +12737,7 @@ null
 "type": "EQUITY"
 },
 "ECO": {
-"_fetched": 1798043858.9882863,
+"_fetched": 1798129828.2160888,
 "_gate": {
 "bookValue": 24.897,
 "capexHist": [
@@ -12812,7 +12812,7 @@ null
 "methodology": null
 }
 },
-"ev": 4016778240.0,
+"ev": 4067145984.0,
 "fcf": -147982784.0,
 "fcfHist": [
 71107867.0,
@@ -12940,17 +12940,17 @@ null
 "beta": null,
 "currency": "USD",
 "dividendRate": 15.8,
-"earningsDate": "2027-02-17",
+"earningsDate": "2027-02-23",
 "eps": 17.75,
 "exchange": "NYQ",
-"forwardPe": 7.0,
+"forwardPe": 7.23,
 "industry": "Marine Shipping",
-"marketCap": 3427535360,
+"marketCap": 3541350144,
 "name": "Okeanis Eco Tankers Corp.",
 "netMargin": 60.6,
 "opMargin": 63.7,
-"pe": 4.95,
-"ps": 3.07,
+"pe": 5.11,
+"ps": 3.17,
 "rating": "none",
 "revGrowth": 453.5,
 "sector": "Industrials",
@@ -12958,7 +12958,7 @@ null
 "type": "EQUITY"
 },
 "EHC": {
-"_fetched": 1798043860.5316925,
+"_fetched": 1798129829.8326688,
 "_gate": {
 "bookValue": 27.276,
 "capexHist": [
@@ -13034,7 +13034,7 @@ null
 "methodology": null
 }
 },
-"ev": 16013949952.0,
+"ev": 16012967936.0,
 "fcf": 265812496.0,
 "fcfHist": [
 439200000.0,
@@ -13167,14 +13167,14 @@ null
 "earningsDate": "2027-02-04",
 "eps": 6.11,
 "exchange": "NYQ",
-"forwardPe": 18.53,
+"forwardPe": 18.36,
 "industry": "Medical Care Facilities",
-"marketCap": 12519591936,
+"marketCap": 12407731200,
 "name": "Encompass Health Corporation",
 "netMargin": 10.2,
 "opMargin": 18.4,
-"pe": 20.88,
-"ps": 1.98,
+"pe": 20.7,
+"ps": 1.96,
 "rating": "strong_buy",
 "revGrowth": 8.9,
 "sector": "Healthcare",
@@ -13182,7 +13182,7 @@ null
 "type": "EQUITY"
 },
 "EME": {
-"_fetched": 1798043862.1447742,
+"_fetched": 1798129831.3026643,
 "_gate": {
 "bookValue": 97.195,
 "capexHist": [
@@ -13258,7 +13258,7 @@ null
 "methodology": null
 }
 },
-"ev": 29454231552.0,
+"ev": 30087319552.0,
 "fcf": 1285164672.0,
 "fcfHist": [
 1189313000.0,
@@ -13396,14 +13396,14 @@ null
 "earningsDate": "2027-02-25",
 "eps": 34.89,
 "exchange": "NYQ",
-"forwardPe": 16.51,
+"forwardPe": 16.89,
 "industry": "Engineering & Construction",
-"marketCap": 29682667520,
+"marketCap": 30361944064,
 "name": "EMCOR Group, Inc.",
 "netMargin": 7.8,
 "opMargin": 9.9,
-"pe": 19.43,
-"ps": 1.5,
+"pe": 19.88,
+"ps": 1.53,
 "rating": "buy",
 "revGrowth": 28.8,
 "sector": "Industrials",
@@ -13411,7 +13411,7 @@ null
 "type": "EQUITY"
 },
 "ENSG": {
-"_fetched": 1798043863.7865329,
+"_fetched": 1798129833.02262,
 "_gate": {
 "bookValue": 44.235,
 "capexHist": [
@@ -13486,7 +13486,7 @@ null
 "methodology": null
 }
 },
-"ev": 13397843968.0,
+"ev": 13414620160.0,
 "fcf": 371996128.0,
 "fcfHist": [
 370713000.0,
@@ -13617,24 +13617,24 @@ null
 "currency": "USD",
 "dividendRate": 0.26,
 "earningsDate": "2027-02-04",
-"eps": 6.77,
+"eps": 6.72,
 "exchange": "NMS",
-"forwardPe": 23.0,
+"forwardPe": 22.94,
 "industry": "Medical Care Facilities",
-"marketCap": 11770228736,
+"marketCap": 11736974336,
 "name": "The Ensign Group, Inc.",
 "netMargin": 7.0,
 "opMargin": 8.8,
-"pe": 29.8,
+"pe": 29.94,
 "ps": 2.07,
-"rating": "buy",
+"rating": "none",
 "revGrowth": 14.5,
 "sector": "Healthcare",
 "targetPrice": 225.8,
 "type": "EQUITY"
 },
 "EQPT": {
-"_fetched": 1798043865.1824822,
+"_fetched": 1798129834.6977828,
 "_gate": {
 "bookValue": 4.921,
 "capexHist": [
@@ -13707,7 +13707,7 @@ null
 "methodology": null
 }
 },
-"ev": 9922290688.0,
+"ev": 10061847552.0,
 "fcf": -1269074944.0,
 "fcfHist": [
 -1803000000.0,
@@ -13832,14 +13832,14 @@ null
 "earningsDate": "2027-03-17",
 "eps": 0.14,
 "exchange": "NMS",
-"forwardPe": 20.05,
+"forwardPe": 20.54,
 "industry": "Rental & Leasing Services",
-"marketCap": 4577474048,
+"marketCap": 4690388480,
 "name": "EquipmentShare.com Inc",
 "netMargin": 0.7,
 "opMargin": 7.1,
-"pe": 128.86,
-"ps": 0.8359,
+"pe": 132.04,
+"ps": 0.8565,
 "rating": "buy",
 "revGrowth": 55.3,
 "sector": "Industrials",
@@ -13847,7 +13847,7 @@ null
 "type": "EQUITY"
 },
 "ETOR": {
-"_fetched": 1798043866.5312471,
+"_fetched": 1798129836.2939649,
 "_gate": {
 "bookValue": 17.002,
 "capexHist": [
@@ -13920,7 +13920,7 @@ null
 "methodology": null
 }
 },
-"ev": 574054144.0,
+"ev": 602534784.0,
 "fcf": null,
 "fcfHist": [
 312769000.0,
@@ -14043,16 +14043,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-16",
-"eps": 2.3,
+"eps": 2.31,
 "exchange": "NMS",
-"forwardPe": 7.21,
+"forwardPe": 7.65,
 "industry": "Capital Markets",
-"marketCap": 1395700352,
+"marketCap": 1481192064,
 "name": "eToro Group Ltd.",
 "netMargin": 2.3,
 "opMargin": 2.9,
-"pe": 7.63,
-"ps": 0.1493,
+"pe": 8.06,
+"ps": 0.1584,
 "rating": "buy",
 "revGrowth": -64.2,
 "sector": "Financial Services",
@@ -14060,7 +14060,7 @@ null
 "type": "EQUITY"
 },
 "ETR": {
-"_fetched": 1798043867.8449771,
+"_fetched": 1798129837.905291,
 "_gate": {
 "bookValue": 41.44,
 "capexHist": [
@@ -14136,7 +14136,7 @@ null
 "methodology": null
 }
 },
-"ev": 80782721024.0,
+"ev": 81284440064.0,
 "fcf": -5097647616.0,
 "fcfHist": [
 -2790700000.0,
@@ -14265,16 +14265,16 @@ null
 "currency": "USD",
 "dividendRate": 2.72,
 "earningsDate": "2027-02-11",
-"eps": 4.4,
+"eps": 4.37,
 "exchange": "NYQ",
-"forwardPe": 20.46,
+"forwardPe": 20.75,
 "industry": "Utilities - Regulated Electric",
-"marketCap": 49973551104,
+"marketCap": 50697457664,
 "name": "Entergy Corporation",
 "netMargin": 14.6,
 "opMargin": 25.0,
-"pe": 23.77,
-"ps": 3.56,
+"pe": 24.28,
+"ps": 3.61,
 "rating": "buy",
 "revGrowth": 14.5,
 "sector": "Utilities",
@@ -14282,7 +14282,7 @@ null
 "type": "EQUITY"
 },
 "EVER": {
-"_fetched": 1798043869.2817721,
+"_fetched": 1798129839.7253356,
 "_gate": {
 "bookValue": 7.918,
 "capexHist": [
@@ -14356,7 +14356,7 @@ null
 "methodology": null
 }
 },
-"ev": 762582208.0,
+"ev": 740944192.0,
 "fcf": 82744248.0,
 "fcfHist": [
 90324000.0,
@@ -14482,16 +14482,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-22",
-"eps": 2.98,
+"eps": 3.06,
 "exchange": "NGM",
-"forwardPe": 9.75,
+"forwardPe": 10.03,
 "industry": "Internet Content & Information",
-"marketCap": 977257216,
+"marketCap": 1005280256,
 "name": "EverQuote, Inc.",
 "netMargin": 14.2,
 "opMargin": 11.2,
-"pe": 9.24,
-"ps": 1.22,
+"pe": 9.26,
+"ps": 1.26,
 "rating": "buy",
 "revGrowth": 25.4,
 "sector": "Communication Services",
@@ -14499,7 +14499,7 @@ null
 "type": "EQUITY"
 },
 "EWBC": {
-"_fetched": 1798043870.7498112,
+"_fetched": 1798129841.154557,
 "_gate": {
 "bookValue": 65.974,
 "capexHist": [
@@ -14568,7 +14568,7 @@ null
 "methodology": null
 }
 },
-"ev": 14988601344.0,
+"ev": 15026971648.0,
 "fcf": null,
 "fcfHist": [
 1501700000.0,
@@ -14689,14 +14689,14 @@ null
 "earningsDate": "2027-01-21",
 "eps": 10.57,
 "exchange": "NMS",
-"forwardPe": 9.63,
+"forwardPe": 9.72,
 "industry": "Banks - Regional",
-"marketCap": 15591421952,
+"marketCap": 15738188800,
 "name": "East West Bancorp, Inc.",
 "netMargin": 50.1,
 "opMargin": 65.7,
-"pe": 10.76,
-"ps": 5.35,
+"pe": 10.87,
+"ps": 5.4,
 "rating": "strong_buy",
 "revGrowth": 3.8,
 "sector": "Financial Services",
@@ -14704,7 +14704,7 @@ null
 "type": "EQUITY"
 },
 "EXEL": {
-"_fetched": 1798044029.574774,
+"_fetched": 1798130001.1479316,
 "_gate": {
 "bookValue": 7.495,
 "capexHist": [
@@ -14778,7 +14778,7 @@ null
 "methodology": null
 }
 },
-"ev": 15689675776.0,
+"ev": 15650634752.0,
 "fcf": 759443008.0,
 "fcfHist": [
 844339000.0,
@@ -14906,14 +14906,14 @@ null
 "earningsDate": "2027-02-09",
 "eps": 3.34,
 "exchange": "NMS",
-"forwardPe": 15.64,
+"forwardPe": 15.81,
 "industry": "Biotechnology",
-"marketCap": 16380450816,
+"marketCap": 16556138496,
 "name": "Exelixis, Inc.",
 "netMargin": 35.4,
 "opMargin": 40.2,
-"pe": 20.1,
-"ps": 6.56,
+"pe": 20.31,
+"ps": 6.63,
 "rating": "buy",
 "revGrowth": 10.2,
 "sector": "Healthcare",
@@ -14921,7 +14921,7 @@ null
 "type": "EQUITY"
 },
 "EZPW": {
-"_fetched": 1798043872.5325449,
+"_fetched": 1798129842.6473384,
 "_gate": {
 "bookValue": 19.427,
 "capexHist": [
@@ -14997,7 +14997,7 @@ null
 "methodology": null
 }
 },
-"ev": 1906679040.0,
+"ev": 1902998144.0,
 "fcf": -19890624.0,
 "fcfHist": [
 140760000.0,
@@ -15133,16 +15133,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-09",
-"eps": 2.07,
+"eps": 2.08,
 "exchange": "NMS",
-"forwardPe": 8.91,
+"forwardPe": 9.18,
 "industry": "Credit Services",
-"marketCap": 1361325568,
+"marketCap": 1403036288,
 "name": "EZCORP, Inc.",
 "netMargin": 9.8,
 "opMargin": 14.3,
-"pe": 10.72,
-"ps": 0.8033,
+"pe": 11.0,
+"ps": 0.8279,
 "rating": "strong_buy",
 "revGrowth": 32.7,
 "sector": "Financial Services",
@@ -15150,7 +15150,7 @@ null
 "type": "EQUITY"
 },
 "FBGRX": {
-"_fetched": 1798043757.7121732,
+"_fetched": 1798129725.0977662,
 "_gate": {},
 "analysts": null,
 "beta": null,
@@ -15174,7 +15174,7 @@ null
 "type": "MUTUALFUND"
 },
 "FCX": {
-"_fetched": 1798043874.1186712,
+"_fetched": 1798129844.2346802,
 "_gate": {
 "bookValue": 14.621,
 "capexHist": [
@@ -15249,7 +15249,7 @@ null
 "methodology": null
 }
 },
-"ev": 91547754496.0,
+"ev": 92595257344.0,
 "fcf": 1867000064.0,
 "fcfHist": [
 1116000000.0,
@@ -15382,16 +15382,16 @@ null
 "currency": "USD",
 "dividendRate": 0.6,
 "earningsDate": "2027-01-21",
-"eps": 2.35,
+"eps": 2.38,
 "exchange": "NYQ",
-"forwardPe": 12.48,
+"forwardPe": 12.65,
 "industry": "Copper",
-"marketCap": 72801484800,
+"marketCap": 73792880640,
 "name": "Freeport-McMoRan, Inc.",
 "netMargin": 13.0,
 "opMargin": 28.6,
-"pe": 21.59,
-"ps": 2.75,
+"pe": 21.61,
+"ps": 2.79,
 "rating": "buy",
 "revGrowth": 8.2,
 "sector": "Basic Materials",
@@ -15399,12 +15399,12 @@ null
 "type": "EQUITY"
 },
 "FIDRX": {
-"_fetched": 1798043758.3734865,
+"_fetched": 1798129725.6473262,
 "_gate": {},
 "analysts": null,
 "beta": null,
 "currency": "USD",
-"dividendRate": 0.0,
+"dividendRate": 0.058,
 "earningsDate": null,
 "eps": null,
 "exchange": "NAS",
@@ -15423,7 +15423,7 @@ null
 "type": "MUTUALFUND"
 },
 "FIX": {
-"_fetched": 1798043875.6514099,
+"_fetched": 1798129845.8544888,
 "_gate": {
 "bookValue": 95.467,
 "capexHist": [
@@ -15497,7 +15497,7 @@ null
 "methodology": null
 }
 },
-"ev": 39124905984.0,
+"ev": 40339349504.0,
 "fcf": 2128619008.0,
 "fcfHist": [
 1031453000.0,
@@ -15625,14 +15625,14 @@ null
 "earningsDate": "2027-02-18",
 "eps": 46.3,
 "exchange": "NYQ",
-"forwardPe": 17.44,
+"forwardPe": 17.88,
 "industry": "Engineering & Construction",
-"marketCap": 41075724288,
+"marketCap": 42108157952,
 "name": "Comfort Systems USA, Inc.",
 "netMargin": 13.0,
 "opMargin": 16.8,
-"pe": 25.36,
-"ps": 3.27,
+"pe": 26.0,
+"ps": 3.36,
 "rating": "buy",
 "revGrowth": 53.7,
 "sector": "Industrials",
@@ -15640,7 +15640,7 @@ null
 "type": "EQUITY"
 },
 "FLEX": {
-"_fetched": 1798043877.1190476,
+"_fetched": 1798129847.6904874,
 "_gate": {
 "bookValue": 15.718,
 "capexHist": [
@@ -15716,7 +15716,7 @@ null
 "methodology": null
 }
 },
-"ev": 34130522112.0,
+"ev": 34403921920.0,
 "fcf": 620374976.0,
 "fcfHist": [
 1052000000.0,
@@ -15853,14 +15853,14 @@ null
 "earningsDate": "2027-01-27",
 "eps": 2.78,
 "exchange": "NMS",
-"forwardPe": 10.45,
+"forwardPe": 10.72,
 "industry": "Electronic Components",
-"marketCap": 30849939456,
+"marketCap": 31642468352,
 "name": "Flex Ltd.",
 "netMargin": 3.4,
 "opMargin": 5.3,
-"pe": 30.04,
-"ps": 0.9966,
+"pe": 30.81,
+"ps": 1.02,
 "rating": "strong_buy",
 "revGrowth": 24.8,
 "sector": "Technology",
@@ -15868,7 +15868,7 @@ null
 "type": "EQUITY"
 },
 "FLNG": {
-"_fetched": 1798043878.6431813,
+"_fetched": 1798129849.2795982,
 "_gate": {
 "bookValue": 13.029,
 "capexHist": [
@@ -15943,7 +15943,7 @@ null
 "methodology": null
 }
 },
-"ev": 2551403008.0,
+"ev": 2546534656.0,
 "fcf": 143862368.0,
 "fcfHist": [
 140736000.0,
@@ -16081,14 +16081,14 @@ null
 "earningsDate": "2027-02-26",
 "eps": 2.34,
 "exchange": "NYQ",
-"forwardPe": 11.02,
+"forwardPe": 11.14,
 "industry": "Oil & Gas Midstream",
-"marketCap": 1148922112,
+"marketCap": 1161363328,
 "name": "FLEX LNG Ltd.",
 "netMargin": 34.6,
 "opMargin": 50.7,
-"pe": 9.08,
-"ps": 3.09,
+"pe": 9.18,
+"ps": 3.12,
 "rating": "hold",
 "revGrowth": 13.7,
 "sector": "Energy",
@@ -16096,7 +16096,7 @@ null
 "type": "EQUITY"
 },
 "FN": {
-"_fetched": 1798043880.0384862,
+"_fetched": 1798129851.0848753,
 "_gate": {
 "bookValue": 70.216,
 "capexHist": [
@@ -16170,7 +16170,7 @@ null
 "methodology": null
 }
 },
-"ev": 11856914432.0,
+"ev": 11972639744.0,
 "fcf": -246700752.0,
 "fcfHist": [
 3041000.0,
@@ -16303,14 +16303,14 @@ null
 "earningsDate": "2027-02-01",
 "eps": 13.25,
 "exchange": "NYQ",
-"forwardPe": 14.41,
+"forwardPe": 14.69,
 "industry": "Electronic Components",
-"marketCap": 12350402560,
+"marketCap": 12590424064,
 "name": "Fabrinet",
 "netMargin": 9.4,
 "opMargin": 10.0,
-"pe": 26.1,
-"ps": 2.4,
+"pe": 26.6,
+"ps": 2.45,
 "rating": "none",
 "revGrowth": 50.7,
 "sector": "Technology",
@@ -16318,7 +16318,7 @@ null
 "type": "EQUITY"
 },
 "FORM": {
-"_fetched": 1798043881.6032352,
+"_fetched": 1798129852.5056763,
 "_gate": {
 "bookValue": 15.067,
 "capexHist": [
@@ -16392,7 +16392,7 @@ null
 "methodology": null
 }
 },
-"ev": 5518069760.0,
+"ev": 5573735936.0,
 "fcf": 160899872.0,
 "fcfHist": [
 11740000.0,
@@ -16525,14 +16525,14 @@ null
 "earningsDate": "2027-02-03",
 "eps": 2.18,
 "exchange": "NMS",
-"forwardPe": 17.37,
+"forwardPe": 17.42,
 "industry": "Semiconductor Equipment & Materials",
-"marketCap": 5822274048,
+"marketCap": 5839095296,
 "name": "FormFactor, Inc.",
 "netMargin": 17.7,
 "opMargin": 22.0,
-"pe": 34.14,
-"ps": 5.94,
+"pe": 34.24,
+"ps": 5.96,
 "rating": "buy",
 "revGrowth": 38.4,
 "sector": "Technology",
@@ -16540,7 +16540,7 @@ null
 "type": "EQUITY"
 },
 "FR": {
-"_fetched": 1798043883.120728,
+"_fetched": 1798129854.1791978,
 "_gate": {
 "bookValue": 20.94,
 "capexHist": null,
@@ -16609,7 +16609,7 @@ null
 "methodology": null
 }
 },
-"ev": 10142885888.0,
+"ev": 10290046976.0,
 "fcf": 338719008.0,
 "fcfHist": [
 461336000.0,
@@ -16740,14 +16740,14 @@ null
 "earningsDate": "2027-02-10",
 "eps": 2.7,
 "exchange": "NYQ",
-"forwardPe": 31.14,
+"forwardPe": 31.69,
 "industry": "REIT - Industrial",
-"marketCap": 7732252672,
+"marketCap": 7866535936,
 "name": "First Industrial Realty Trust, ",
 "netMargin": 46.1,
 "opMargin": 41.6,
-"pe": 20.9,
-"ps": 9.97,
+"pe": 21.26,
+"ps": 10.14,
 "rating": "buy",
 "revGrowth": 8.5,
 "sector": "Real Estate",
@@ -16755,12 +16755,12 @@ null
 "type": "EQUITY"
 },
 "FSPGX": {
-"_fetched": 1798043758.9817986,
+"_fetched": 1798129726.1909828,
 "_gate": {},
 "analysts": null,
 "beta": null,
 "currency": "USD",
-"dividendRate": 0.021,
+"dividendRate": 0.202,
 "earningsDate": null,
 "eps": null,
 "exchange": "NAS",
@@ -16779,7 +16779,7 @@ null
 "type": "MUTUALFUND"
 },
 "FTAI": {
-"_fetched": 1798043884.7226253,
+"_fetched": 1798129855.8418279,
 "_gate": {
 "bookValue": 4.23,
 "capexHist": [
@@ -16855,7 +16855,7 @@ null
 "methodology": null
 }
 },
-"ev": 22516021248.0,
+"ev": 23521251328.0,
 "fcf": -586256768.0,
 "fcfHist": [
 -997256000.0,
@@ -16991,16 +16991,16 @@ null
 "currency": "USD",
 "dividendRate": 2.0,
 "earningsDate": "2027-02-24",
-"eps": 4.82,
+"eps": 4.69,
 "exchange": "NMS",
-"forwardPe": 16.09,
+"forwardPe": 16.07,
 "industry": "Aerospace & Defense",
-"marketCap": 20537194496,
+"marketCap": 20511629312,
 "name": "FTAI Aviation Ltd.",
 "netMargin": 15.5,
 "opMargin": 23.4,
-"pe": 41.67,
-"ps": 6.0,
+"pe": 42.77,
+"ps": 5.99,
 "rating": "strong_buy",
 "revGrowth": 46.6,
 "sector": "Industrials",
@@ -17008,7 +17008,7 @@ null
 "type": "EQUITY"
 },
 "FTI": {
-"_fetched": 1798043886.2651155,
+"_fetched": 1798129857.5632067,
 "_gate": {
 "bookValue": 8.543,
 "capexHist": null,
@@ -17078,7 +17078,7 @@ null
 "methodology": null
 }
 },
-"ev": 24116213760.0,
+"ev": 24380620800.0,
 "fcf": 1484525056.0,
 "fcfHist": [
 1447400000.0,
@@ -17209,14 +17209,14 @@ null
 "earningsDate": "2027-02-25",
 "eps": 3.18,
 "exchange": "NYQ",
-"forwardPe": 16.21,
+"forwardPe": 16.44,
 "industry": "Oil & Gas Equipment & Services",
-"marketCap": 23975462912,
+"marketCap": 24319580160,
 "name": "TechnipFMC plc",
 "netMargin": 12.0,
 "opMargin": 15.6,
-"pe": 19.39,
-"ps": 2.25,
+"pe": 19.67,
+"ps": 2.28,
 "rating": "buy",
 "revGrowth": 9.4,
 "sector": "Energy",
@@ -17224,7 +17224,7 @@ null
 "type": "EQUITY"
 },
 "FTNT": {
-"_fetched": 1798043887.883734,
+"_fetched": 1798129858.9678977,
 "_gate": {
 "bookValue": 3.059,
 "capexHist": [
@@ -17300,7 +17300,7 @@ null
 "methodology": null
 }
 },
-"ev": 140300943360.0,
+"ev": 142269972480.0,
 "fcf": 2487812608.0,
 "fcfHist": [
 2225800000.0,
@@ -17433,14 +17433,14 @@ null
 "earningsDate": "2027-02-04",
 "eps": 3.06,
 "exchange": "NMS",
-"forwardPe": 51.34,
+"forwardPe": 51.91,
 "industry": "Software - Infrastructure",
-"marketCap": 147166035968,
+"marketCap": 148786069504,
 "name": "Fortinet, Inc.",
 "netMargin": 29.0,
 "opMargin": 32.9,
-"pe": 65.46,
-"ps": 18.67,
+"pe": 66.18,
+"ps": 18.88,
 "rating": "hold",
 "revGrowth": 20.5,
 "sector": "Technology",
@@ -17448,12 +17448,12 @@ null
 "type": "EQUITY"
 },
 "FXAIX": {
-"_fetched": 1798043759.5341256,
+"_fetched": 1798129726.7616365,
 "_gate": {},
 "analysts": null,
 "beta": null,
 "currency": "USD",
-"dividendRate": 2.08,
+"dividendRate": 2.92,
 "earningsDate": null,
 "eps": null,
 "exchange": "NAS",
@@ -17472,7 +17472,7 @@ null
 "type": "MUTUALFUND"
 },
 "GM": {
-"_fetched": 1798043889.5641499,
+"_fetched": 1798129860.5568197,
 "_gate": {
 "bookValue": 73.976,
 "capexHist": [
@@ -17546,7 +17546,7 @@ null
 "methodology": null
 }
 },
-"ev": 179943964672.0,
+"ev": 181049016320.0,
 "fcf": 28518250496.0,
 "fcfHist": [
 1771000000.0,
@@ -17672,14 +17672,14 @@ null
 "earningsDate": "2027-01-27",
 "eps": 4.57,
 "exchange": "NMS",
-"forwardPe": 6.13,
+"forwardPe": 6.24,
 "industry": "Auto Manufacturers",
-"marketCap": 76349661184,
+"marketCap": 77758390272,
 "name": "General Motors Company",
 "netMargin": 2.1,
 "opMargin": 6.8,
-"pe": 19.81,
-"ps": 0.4084,
+"pe": 20.17,
+"ps": 0.4159,
 "rating": "buy",
 "revGrowth": 2.9,
 "sector": "Consumer Cyclical",
@@ -17687,7 +17687,7 @@ null
 "type": "EQUITY"
 },
 "GMED": {
-"_fetched": 1798043891.088432,
+"_fetched": 1798129862.325775,
 "_gate": {
 "bookValue": 36.153,
 "capexHist": [
@@ -17763,7 +17763,7 @@ null
 "methodology": null
 }
 },
-"ev": 10077212672.0,
+"ev": 10252075008.0,
 "fcf": 509948128.0,
 "fcfHist": [
 579022000.0,
@@ -17890,14 +17890,14 @@ null
 "earningsDate": "2027-02-25",
 "eps": 4.06,
 "exchange": "NYQ",
-"forwardPe": 14.9,
+"forwardPe": 15.18,
 "industry": "Medical Devices",
-"marketCap": 10508980224,
+"marketCap": 10706362368,
 "name": "Globus Medical, Inc.",
 "netMargin": 17.8,
 "opMargin": 23.8,
-"pe": 19.54,
-"ps": 3.35,
+"pe": 19.91,
+"ps": 3.41,
 "rating": "buy",
 "revGrowth": -0.7,
 "sector": "Healthcare",
@@ -17905,7 +17905,7 @@ null
 "type": "EQUITY"
 },
 "GNRC": {
-"_fetched": 1798043892.7859545,
+"_fetched": 1798129863.7976267,
 "_gate": {
 "bookValue": 51.063,
 "capexHist": [
@@ -17981,7 +17981,7 @@ null
 "methodology": null
 }
 },
-"ev": 14092649472.0,
+"ev": 14304419840.0,
 "fcf": 335098368.0,
 "fcfHist": [
 268128000.0,
@@ -18119,14 +18119,14 @@ null
 "earningsDate": "2027-02-10",
 "eps": 5.18,
 "exchange": "NYQ",
-"forwardPe": 15.67,
+"forwardPe": 17.06,
 "industry": "Specialty Industrial Machinery",
-"marketCap": 13048953856,
+"marketCap": 14201008128,
 "name": "Generac Holdlings Inc.",
 "netMargin": 6.5,
 "opMargin": 8.6,
-"pe": 42.7,
-"ps": 2.82,
+"pe": 46.47,
+"ps": 3.07,
 "rating": "none",
 "revGrowth": 16.2,
 "sector": "Industrials",
@@ -18134,7 +18134,7 @@ null
 "type": "EQUITY"
 },
 "GOOG": {
-"_fetched": 1798043894.376889,
+"_fetched": 1798129865.3066766,
 "_gate": {
 "bookValue": 53.646,
 "capexHist": [
@@ -18208,7 +18208,7 @@ null
 "methodology": null
 }
 },
-"ev": 3419585904640.0,
+"ev": 3413192998912.0,
 "fcf": -1162499968.0,
 "fcfHist": [
 73266000000.0,
@@ -18341,14 +18341,14 @@ null
 "earningsDate": "2027-02-03",
 "eps": 19.38,
 "exchange": "NMS",
-"forwardPe": 18.46,
+"forwardPe": 18.77,
 "industry": "Internet Content & Information",
-"marketCap": 3495552876544,
+"marketCap": 3553826439168,
 "name": "Alphabet Inc.",
 "netMargin": 50.0,
 "opMargin": 33.3,
-"pe": 14.67,
-"ps": 7.42,
+"pe": 14.92,
+"ps": 7.54,
 "rating": "strong_buy",
 "revGrowth": 24.7,
 "sector": "Communication Services",
@@ -18356,7 +18356,7 @@ null
 "type": "EQUITY"
 },
 "HCC": {
-"_fetched": 1798043754.8659177,
+"_fetched": 1798129722.5051448,
 "_gate": {
 "bookValue": 44.291,
 "capexHist": [
@@ -18432,7 +18432,7 @@ null
 "methodology": null
 }
 },
-"ev": 4428000256.0,
+"ev": 4474994176.0,
 "fcf": 77626872.0,
 "fcfHist": [
 -100378000.0,
@@ -18565,22 +18565,22 @@ null
 "earningsDate": "2027-02-11",
 "eps": 4.39,
 "exchange": "NYQ",
-"forwardPe": 11.45,
+"forwardPe": 11.31,
 "industry": "Coking Coal",
-"marketCap": 4692521472,
+"marketCap": 4636551168,
 "name": "Warrior Met Coal, Inc.",
 "netMargin": 12.5,
 "opMargin": 13.9,
-"pe": 20.24,
-"ps": 2.52,
+"pe": 20.0,
+"ps": 2.49,
 "rating": "buy",
 "revGrowth": 55.0,
 "sector": "Basic Materials",
-"targetPrice": 105.33,
+"targetPrice": 100.0,
 "type": "EQUITY"
 },
 "HESM": {
-"_fetched": 1798043896.1411762,
+"_fetched": 1798129866.7103186,
 "_gate": {
 "bookValue": 3.995,
 "capexHist": [
@@ -18656,7 +18656,7 @@ null
 "methodology": null
 }
 },
-"ev": 7444290560.0,
+"ev": 7473811456.0,
 "fcf": 551587520.0,
 "fcfHist": [
 728200000.0,
@@ -18792,16 +18792,16 @@ null
 "currency": "USD",
 "dividendRate": 3.19,
 "earningsDate": "2027-02-01",
-"eps": 2.99,
+"eps": 2.92,
 "exchange": "NYQ",
-"forwardPe": 11.29,
+"forwardPe": 11.41,
 "industry": "Oil & Gas Midstream",
-"marketCap": 6365756928,
+"marketCap": 6434826752,
 "name": "Hess Midstream LP",
 "netMargin": 23.5,
 "opMargin": 62.7,
-"pe": 10.33,
-"ps": 3.97,
+"pe": 10.69,
+"ps": 4.01,
 "rating": "none",
 "revGrowth": -2.6,
 "sector": "Energy",
@@ -18809,7 +18809,7 @@ null
 "type": "EQUITY"
 },
 "HII": {
-"_fetched": 1798043897.6839228,
+"_fetched": 1798129868.2059288,
 "_gate": {
 "bookValue": 139.371,
 "capexHist": [
@@ -18885,7 +18885,7 @@ null
 "methodology": null
 }
 },
-"ev": 15053030400.0,
+"ev": 15045542912.0,
 "fcf": 193375008.0,
 "fcfHist": [
 794000000.0,
@@ -19021,16 +19021,16 @@ null
 "currency": "USD",
 "dividendRate": 5.64,
 "earningsDate": "2027-02-04",
-"eps": 18.54,
+"eps": 18.57,
 "exchange": "NYQ",
-"forwardPe": 15.57,
+"forwardPe": 15.62,
 "industry": "Aerospace & Defense",
-"marketCap": 12608756736,
+"marketCap": 12650921984,
 "name": "Huntington Ingalls Industries, ",
 "netMargin": 5.4,
 "opMargin": 6.8,
-"pe": 17.26,
-"ps": 0.9319,
+"pe": 17.29,
+"ps": 0.935,
 "rating": "buy",
 "revGrowth": 10.8,
 "sector": "Industrials",
@@ -19038,7 +19038,7 @@ null
 "type": "EQUITY"
 },
 "HIMS": {
-"_fetched": 1798043899.0858428,
+"_fetched": 1798129869.8287823,
 "_gate": {
 "bookValue": 1.516,
 "capexHist": [
@@ -19114,7 +19114,7 @@ null
 "methodology": null
 }
 },
-"ev": 3926370048.0,
+"ev": 3982629120.0,
 "fcf": 573203392.0,
 "fcfHist": [
 57415000.0,
@@ -19245,16 +19245,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-03-01",
-"eps": -0.81,
+"eps": -0.83,
 "exchange": "NYQ",
-"forwardPe": 43.45,
+"forwardPe": 44.52,
 "industry": "Drug Manufacturers - Specialty & Generic",
-"marketCap": 3055565824,
+"marketCap": 3130577664,
 "name": "Hims & Hers Health, Inc.",
 "netMargin": -6.7,
 "opMargin": -6.4,
 "pe": null,
-"ps": 1.06,
+"ps": 1.09,
 "rating": "hold",
 "revGrowth": 48.6,
 "sector": "Healthcare",
@@ -19262,7 +19262,7 @@ null
 "type": "EQUITY"
 },
 "HONA": {
-"_fetched": 1798043900.8398778,
+"_fetched": 1798129871.3943307,
 "_gate": {
 "bookValue": -8.113,
 "capexHist": [
@@ -19332,7 +19332,7 @@ null
 "methodology": null
 }
 },
-"ev": 68507471872.0,
+"ev": 69642444800.0,
 "fcf": null,
 "fcfHist": [
 3201000000.0,
@@ -19454,14 +19454,14 @@ null
 "earningsDate": "2027-02-24",
 "eps": 3.49,
 "exchange": "NMS",
-"forwardPe": 20.02,
+"forwardPe": 20.36,
 "industry": "Aerospace & Defense",
-"marketCap": 54637264896,
+"marketCap": 55572508672,
 "name": "Honeywell Aerospace Inc.",
 "netMargin": 11.2,
 "opMargin": 21.1,
-"pe": 49.38,
-"ps": 3.03,
+"pe": 50.23,
+"ps": 3.08,
 "rating": "hold",
 "revGrowth": 2.4,
 "sector": "Industrials",
@@ -19469,7 +19469,7 @@ null
 "type": "EQUITY"
 },
 "HOOD": {
-"_fetched": 1798043902.4455018,
+"_fetched": 1798129873.0544477,
 "_gate": {
 "bookValue": 11.1,
 "capexHist": [
@@ -19545,7 +19545,7 @@ null
 "methodology": null
 }
 },
-"ev": 65615998976.0,
+"ev": 66021220352.0,
 "fcf": null,
 "fcfHist": [
 1584000000.0,
@@ -19555,7 +19555,7 @@ null
 null
 ],
 "fcfTtm": 2970000000.0,
-"forwardEps": 3.2345,
+"forwardEps": 3.1621,
 "grossMargin": 0.9099,
 "interest": null,
 "netIncome": [
@@ -19675,16 +19675,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-10",
-"eps": 2.18,
+"eps": 2.17,
 "exchange": "NMS",
-"forwardPe": 23.36,
+"forwardPe": 24.23,
 "industry": "Capital Markets",
-"marketCap": 68041117696,
+"marketCap": 68995645440,
 "name": "Robinhood Markets, Inc.",
 "netMargin": 39.0,
 "opMargin": 45.7,
-"pe": 34.66,
-"ps": 13.39,
+"pe": 35.31,
+"ps": 13.58,
 "rating": "buy",
 "revGrowth": 11.8,
 "sector": "Financial Services",
@@ -19692,7 +19692,7 @@ null
 "type": "EQUITY"
 },
 "HPE": {
-"_fetched": 1798043904.008001,
+"_fetched": 1798129874.6914327,
 "_gate": {
 "bookValue": 20.939,
 "capexHist": [
@@ -19767,7 +19767,7 @@ null
 "methodology": null
 }
 },
-"ev": 78621884416.0,
+"ev": 80487161856.0,
 "fcf": 3741125120.0,
 "fcfHist": [
 627000000.0,
@@ -19902,14 +19902,14 @@ null
 "earningsDate": "2027-03-02",
 "eps": 3.07,
 "exchange": "NYQ",
-"forwardPe": 8.27,
+"forwardPe": 8.53,
 "industry": "Communication Equipment",
-"marketCap": 64890695680,
+"marketCap": 66979282944,
 "name": "Hewlett Packard Enterprise Comp",
 "netMargin": 9.5,
 "opMargin": 11.1,
-"pe": 16.09,
-"ps": 1.39,
+"pe": 16.61,
+"ps": 1.43,
 "rating": "buy",
 "revGrowth": 50.3,
 "sector": "Technology",
@@ -19917,7 +19917,7 @@ null
 "type": "EQUITY"
 },
 "ICHR": {
-"_fetched": 1798043905.7086754,
+"_fetched": 1798129876.3179924,
 "_gate": {
 "bookValue": 23.642,
 "capexHist": [
@@ -19991,7 +19991,7 @@ null
 "methodology": null
 }
 },
-"ev": 1022688192.0,
+"ev": 1019682112.0,
 "fcf": -52263376.0,
 "fcfHist": [
 -6283000.0,
@@ -20124,14 +20124,14 @@ null
 "earningsDate": "2027-02-08",
 "eps": 0.07,
 "exchange": "NMS",
-"forwardPe": 8.13,
+"forwardPe": 8.3,
 "industry": "Semiconductor Equipment & Materials",
-"marketCap": 1059276032,
+"marketCap": 1081821824,
 "name": "Ichor Holdings",
 "netMargin": 0.3,
 "opMargin": 4.4,
-"pe": 402.71,
-"ps": 0.9602,
+"pe": 411.29,
+"ps": 0.9807,
 "rating": "strong_buy",
 "revGrowth": 37.4,
 "sector": "Technology",
@@ -20139,7 +20139,7 @@ null
 "type": "EQUITY"
 },
 "IESC": {
-"_fetched": 1798043907.2564156,
+"_fetched": 1798129877.8461792,
 "_gate": {
 "bookValue": 35.385,
 "capexHist": [
@@ -20215,7 +20215,7 @@ null
 "methodology": null
 }
 },
-"ev": 6658966016.0,
+"ev": 6918792704.0,
 "fcf": 214648000.0,
 "fcfHist": [
 201435000.0,
@@ -20352,14 +20352,14 @@ null
 "earningsDate": "2027-01-29",
 "eps": 13.24,
 "exchange": "NGM",
-"forwardPe": 11.83,
+"forwardPe": 12.15,
 "industry": "Engineering & Construction",
-"marketCap": 6965829632,
+"marketCap": 7150222336,
 "name": "IES Holdings, Inc.",
 "netMargin": 12.0,
 "opMargin": 13.5,
-"pe": 13.18,
-"ps": 1.56,
+"pe": 13.53,
+"ps": 1.6,
 "rating": "none",
 "revGrowth": 54.8,
 "sector": "Industrials",
@@ -20367,7 +20367,7 @@ null
 "type": "EQUITY"
 },
 "INCY": {
-"_fetched": 1798043908.8193362,
+"_fetched": 1798129879.3070586,
 "_gate": {
 "bookValue": 27.661,
 "capexHist": [
@@ -20443,7 +20443,7 @@ null
 "methodology": null
 }
 },
-"ev": 19431974912.0,
+"ev": 19476817920.0,
 "fcf": 1286754432.0,
 "fcfHist": [
 1329631000.0,
@@ -20581,14 +20581,14 @@ null
 "earningsDate": "2027-02-09",
 "eps": 1.99,
 "exchange": "NMS",
-"forwardPe": 13.13,
+"forwardPe": 13.29,
 "industry": "Biotechnology",
-"marketCap": 23181871104,
+"marketCap": 23456024576,
 "name": "Incyte Corporation",
 "netMargin": 6.7,
 "opMargin": 32.2,
-"pe": 57.15,
-"ps": 3.86,
+"pe": 57.83,
+"ps": 3.9,
 "rating": "buy",
 "revGrowth": 14.0,
 "sector": "Healthcare",
@@ -20596,7 +20596,7 @@ null
 "type": "EQUITY"
 },
 "INTC": {
-"_fetched": 1798043780.1769211,
+"_fetched": 1798129747.4120586,
 "_gate": {
 "bookValue": 21.641,
 "capexHist": [
@@ -20672,7 +20672,7 @@ null
 "methodology": null
 }
 },
-"ev": 315035058176.0,
+"ev": 321041006592.0,
 "fcf": 806499968.0,
 "fcfHist": [
 -4949000000.0,
@@ -20810,14 +20810,14 @@ null
 "earningsDate": "2027-01-28",
 "eps": -2.36,
 "exchange": "NMS",
-"forwardPe": 31.51,
+"forwardPe": 32.23,
 "industry": "Semiconductors",
-"marketCap": 300471287808,
+"marketCap": 307286704128,
 "name": "Intel Corporation",
 "netMargin": -20.1,
 "opMargin": 10.3,
 "pe": null,
-"ps": 5.02,
+"ps": 5.13,
 "rating": "buy",
 "revGrowth": 20.9,
 "sector": "Technology",
@@ -20825,7 +20825,7 @@ null
 "type": "EQUITY"
 },
 "IOT": {
-"_fetched": 1798043910.5045707,
+"_fetched": 1798129880.8653889,
 "_gate": {
 "bookValue": 2.895,
 "capexHist": [
@@ -20901,7 +20901,7 @@ null
 "methodology": null
 }
 },
-"ev": 24703887360.0,
+"ev": 24410136576.0,
 "fcf": 274848992.0,
 "fcfHist": [
 207444000.0,
@@ -21039,14 +21039,14 @@ null
 "earningsDate": "2027-03-04",
 "eps": 0.22,
 "exchange": "NYQ",
-"forwardPe": 46.32,
+"forwardPe": 46.66,
 "industry": "Software - Infrastructure",
-"marketCap": 25253679104,
+"marketCap": 25438740480,
 "name": "Samsara Inc.",
 "netMargin": 6.9,
 "opMargin": 3.4,
-"pe": 195.39,
-"ps": 12.8,
+"pe": 196.82,
+"ps": 12.9,
 "rating": "buy",
 "revGrowth": 30.1,
 "sector": "Technology",
@@ -21054,7 +21054,7 @@ null
 "type": "EQUITY"
 },
 "IREN": {
-"_fetched": 1798043912.0971947,
+"_fetched": 1798129882.4419212,
 "_gate": {
 "bookValue": 12.574,
 "capexHist": [
@@ -21130,7 +21130,7 @@ null
 "methodology": null
 }
 },
-"ev": 11929570304.0,
+"ev": 12061120512.0,
 "fcf": -8780918784.0,
 "fcfHist": [
 -2350426000.0,
@@ -21268,14 +21268,14 @@ null
 "earningsDate": "2027-02-04",
 "eps": -4.08,
 "exchange": "NMS",
-"forwardPe": 27.24,
+"forwardPe": 30.42,
 "industry": "Capital Markets",
-"marketCap": 5202621440,
+"marketCap": 5809452544,
 "name": "IREN LIMITED",
 "netMargin": -194.3,
 "opMargin": -72.9,
 "pe": null,
-"ps": 7.48,
+"ps": 8.36,
 "rating": "buy",
 "revGrowth": -5.0,
 "sector": "Financial Services",
@@ -21283,7 +21283,7 @@ null
 "type": "EQUITY"
 },
 "JBL": {
-"_fetched": 1798043913.5879016,
+"_fetched": 1798129884.1050694,
 "_gate": {
 "bookValue": 12.459,
 "capexHist": [
@@ -21359,7 +21359,7 @@ null
 "methodology": null
 }
 },
-"ev": 33468182528.0,
+"ev": 33892745216.0,
 "fcf": 1470499968.0,
 "fcfHist": [
 1374000000.0,
@@ -21494,16 +21494,16 @@ null
 "currency": "USD",
 "dividendRate": 0.32,
 "earningsDate": "2027-03-17",
-"eps": 11.78,
+"eps": 12.29,
 "exchange": "NYQ",
-"forwardPe": 10.65,
+"forwardPe": 10.92,
 "industry": "Electronic Components",
-"marketCap": 30328481792,
+"marketCap": 31086594048,
 "name": "Jabil Inc.",
 "netMargin": 3.2,
 "opMargin": 5.2,
-"pe": 25.08,
-"ps": 0.7545,
+"pe": 24.64,
+"ps": 0.7734,
 "rating": "buy",
 "revGrowth": 51.1,
 "sector": "Technology",
@@ -21511,7 +21511,7 @@ null
 "type": "EQUITY"
 },
 "KEYS": {
-"_fetched": 1798043915.1830623,
+"_fetched": 1798129885.6473613,
 "_gate": {
 "bookValue": 40.921,
 "capexHist": [
@@ -21586,7 +21586,7 @@ null
 "methodology": null
 }
 },
-"ev": 53518159872.0,
+"ev": 53139959808.0,
 "fcf": 1285500032.0,
 "fcfHist": [
 1281000000.0,
@@ -21721,14 +21721,14 @@ null
 "earningsDate": "2027-02-23",
 "eps": 8.89,
 "exchange": "NYQ",
-"forwardPe": 17.95,
+"forwardPe": 18.04,
 "industry": "Scientific & Technical Instruments",
-"marketCap": 52861988864,
+"marketCap": 53124337664,
 "name": "Keysight Technologies Inc.",
 "netMargin": 21.1,
 "opMargin": 23.2,
-"pe": 34.9,
-"ps": 7.39,
+"pe": 35.08,
+"ps": 7.42,
 "rating": "buy",
 "revGrowth": 40.5,
 "sector": "Technology",
@@ -21736,7 +21736,7 @@ null
 "type": "EQUITY"
 },
 "KGC": {
-"_fetched": 1798043916.8138082,
+"_fetched": 1798129887.3759205,
 "_gate": {
 "bookValue": 8.464,
 "capexHist": [
@@ -21812,7 +21812,7 @@ null
 "methodology": null
 }
 },
-"ev": 19855386624.0,
+"ev": 20136978432.0,
 "fcf": 2464037376.0,
 "fcfHist": [
 2566300000.0,
@@ -21948,16 +21948,16 @@ null
 "currency": "USD",
 "dividendRate": 0.16,
 "earningsDate": "2027-02-17",
-"eps": 2.63,
+"eps": 2.64,
 "exchange": "NYQ",
-"forwardPe": 7.75,
+"forwardPe": 7.86,
 "industry": "Gold",
-"marketCap": 21705050112,
+"marketCap": 22027608064,
 "name": "Kinross Gold Corporation",
 "netMargin": 37.6,
 "opMargin": 51.0,
-"pe": 7.04,
-"ps": 2.57,
+"pe": 7.11,
+"ps": 2.61,
 "rating": "buy",
 "revGrowth": -1.5,
 "sector": "Basic Materials",
@@ -21965,7 +21965,7 @@ null
 "type": "EQUITY"
 },
 "KRMN": {
-"_fetched": 1798043918.2926962,
+"_fetched": 1798129888.897121,
 "_gate": {
 "bookValue": 3.333,
 "capexHist": [
@@ -22038,7 +22038,7 @@ null
 "methodology": null
 }
 },
-"ev": 6052705280.0,
+"ev": 6020897280.0,
 "fcf": -34481376.0,
 "fcfHist": [
 -42455000.0,
@@ -22168,14 +22168,14 @@ null
 "earningsDate": "2027-03-25",
 "eps": 0.44,
 "exchange": "NYQ",
-"forwardPe": 39.98,
+"forwardPe": 39.56,
 "industry": "Aerospace & Defense",
-"marketCap": 5148272128,
+"marketCap": 5093270528,
 "name": "Karman Holdings Inc.",
 "netMargin": 7.5,
 "opMargin": 16.6,
-"pe": 88.28,
-"ps": 7.69,
+"pe": 87.34,
+"ps": 7.61,
 "rating": "strong_buy",
 "revGrowth": 65.6,
 "sector": "Industrials",
@@ -22183,7 +22183,7 @@ null
 "type": "EQUITY"
 },
 "KTOS": {
-"_fetched": 1798043919.9260762,
+"_fetched": 1798129890.3786674,
 "_gate": {
 "bookValue": 18.385,
 "capexHist": [
@@ -22259,7 +22259,7 @@ null
 "methodology": null
 }
 },
-"ev": 5327722496.0,
+"ev": 5224172032.0,
 "fcf": -111575000.0,
 "fcfHist": [
 -137400000.0,
@@ -22397,14 +22397,14 @@ null
 "earningsDate": "2027-02-23",
 "eps": 0.12,
 "exchange": "NMS",
-"forwardPe": 30.93,
+"forwardPe": 30.37,
 "industry": "Aerospace & Defense",
-"marketCap": 6484139008,
+"marketCap": 6367409664,
 "name": "Kratos Defense & Security Solut",
 "netMargin": 1.3,
 "opMargin": 0.8,
-"pe": 287.0,
-"ps": 3.94,
+"pe": 281.83,
+"ps": 3.87,
 "rating": "strong_buy",
 "revGrowth": 35.7,
 "sector": "Industrials",
@@ -22412,7 +22412,7 @@ null
 "type": "EQUITY"
 },
 "LEU": {
-"_fetched": 1798043921.4383624,
+"_fetched": 1798129891.9008646,
 "_gate": {
 "bookValue": 54.031,
 "capexHist": [
@@ -22488,7 +22488,7 @@ null
 "methodology": null
 }
 },
-"ev": 537743296.0,
+"ev": 581660608.0,
 "fcf": -233300000.0,
 "fcfHist": [
 31300000.0,
@@ -22626,14 +22626,14 @@ null
 "earningsDate": "2027-02-10",
 "eps": 3.48,
 "exchange": "NYQ",
-"forwardPe": 17.58,
+"forwardPe": 18.14,
 "industry": "Uranium",
-"marketCap": 1603703040,
+"marketCap": 1654321408,
 "name": "Centrus Energy Corp.",
 "netMargin": 16.8,
 "opMargin": -2.8,
-"pe": 22.35,
-"ps": 3.53,
+"pe": 23.06,
+"ps": 3.64,
 "rating": "buy",
 "revGrowth": -25.9,
 "sector": "Energy",
@@ -22641,7 +22641,7 @@ null
 "type": "EQUITY"
 },
 "LHX": {
-"_fetched": 1798043922.8729613,
+"_fetched": 1798129893.6255279,
 "_gate": {
 "bookValue": 108.733,
 "capexHist": [
@@ -22717,7 +22717,7 @@ null
 "methodology": null
 }
 },
-"ev": 61116960768.0,
+"ev": 61044342784.0,
 "fcf": 3432999936.0,
 "fcfHist": [
 2682000000.0,
@@ -22853,16 +22853,16 @@ null
 "currency": "USD",
 "dividendRate": 5.0,
 "earningsDate": "2027-01-28",
-"eps": 10.84,
+"eps": 10.74,
 "exchange": "NYQ",
-"forwardPe": 20.24,
+"forwardPe": 20.11,
 "industry": "Aerospace & Defense",
-"marketCap": 51341131776,
+"marketCap": 51012485120,
 "name": "L3Harris Technologies, Inc.",
 "netMargin": 8.8,
 "opMargin": 13.3,
-"pe": 25.44,
-"ps": 2.2,
+"pe": 25.51,
+"ps": 2.19,
 "rating": "buy",
 "revGrowth": 7.1,
 "sector": "Industrials",
@@ -22870,7 +22870,7 @@ null
 "type": "EQUITY"
 },
 "LMT": {
-"_fetched": 1798043924.3294451,
+"_fetched": 1798129895.207766,
 "_gate": {
 "bookValue": 43.752,
 "capexHist": [
@@ -22946,7 +22946,7 @@ null
 "methodology": null
 }
 },
-"ev": 156545794048.0,
+"ev": 157890232320.0,
 "fcf": 5645499904.0,
 "fcfHist": [
 6908000000.0,
@@ -23082,15 +23082,15 @@ null
 "currency": "USD",
 "dividendRate": 14.4,
 "earningsDate": "2027-01-26",
-"eps": 28.39,
+"eps": 28.16,
 "exchange": "NYQ",
-"forwardPe": 18.68,
+"forwardPe": 18.72,
 "industry": "Aerospace & Defense",
-"marketCap": 143719546880,
+"marketCap": 144036020224,
 "name": "Lockheed Martin Corporation",
 "netMargin": 8.2,
 "opMargin": 10.8,
-"pe": 21.91,
+"pe": 22.14,
 "ps": 1.82,
 "rating": "buy",
 "revGrowth": 11.3,
@@ -23099,7 +23099,7 @@ null
 "type": "EQUITY"
 },
 "LUNMF": {
-"_fetched": 1798043926.0271814,
+"_fetched": 1798129896.6833587,
 "_gate": {
 "bookValue": 8.431,
 "capexHist": [
@@ -23175,7 +23175,7 @@ null
 "methodology": null
 }
 },
-"ev": 16460241920.0,
+"ev": 16658186240.0,
 "fcf": 1013712512.0,
 "fcfHist": [
 658000000.0,
@@ -23313,14 +23313,14 @@ null
 "earningsDate": "2027-02-18",
 "eps": 1.66,
 "exchange": "PNK",
-"forwardPe": 13.1,
+"forwardPe": 13.2,
 "industry": "Copper",
-"marketCap": 15158746112,
+"marketCap": 15277306880,
 "name": "Lundin Mining Corp.",
 "netMargin": 33.0,
 "opMargin": 42.1,
-"pe": 10.78,
-"ps": 3.17,
+"pe": 10.87,
+"ps": 3.19,
 "rating": "buy",
 "revGrowth": 16.3,
 "sector": "Basic Materials",
@@ -23328,7 +23328,7 @@ null
 "type": "EQUITY"
 },
 "LUNR": {
-"_fetched": 1798043927.4267774,
+"_fetched": 1798129898.0500553,
 "_gate": {
 "bookValue": 1.324,
 "capexHist": [
@@ -23404,7 +23404,7 @@ null
 "methodology": null
 }
 },
-"ev": 2690137088.0,
+"ev": 2675945472.0,
 "fcf": 1074375.0,
 "fcfHist": [
 -56015000.0,
@@ -23542,14 +23542,14 @@ null
 "earningsDate": "2027-03-25",
 "eps": -0.92,
 "exchange": "NGM",
-"forwardPe": -58.13,
+"forwardPe": -57.68,
 "industry": "Aerospace & Defense",
-"marketCap": 1821842688,
+"marketCap": 1807650944,
 "name": "Intuitive Machines, Inc.",
 "netMargin": -18.1,
 "opMargin": -15.9,
 "pe": null,
-"ps": 2.58,
+"ps": 2.56,
 "rating": "strong_buy",
 "revGrowth": 413.7,
 "sector": "Industrials",
@@ -23557,7 +23557,7 @@ null
 "type": "EQUITY"
 },
 "LYB": {
-"_fetched": 1798043929.1379387,
+"_fetched": 1798129899.472734,
 "_gate": {
 "bookValue": 34.811,
 "capexHist": [
@@ -23631,7 +23631,7 @@ null
 "methodology": null
 }
 },
-"ev": 25866137600.0,
+"ev": 25707749376.0,
 "fcf": 1778625024.0,
 "fcfHist": [
 384000000.0,
@@ -23764,14 +23764,14 @@ null
 "earningsDate": "2027-01-29",
 "eps": 4.13,
 "exchange": "NYQ",
-"forwardPe": 7.44,
+"forwardPe": 7.48,
 "industry": "Specialty Chemicals",
-"marketCap": 15147143168,
+"marketCap": 15215024128,
 "name": "LyondellBasell Industries NV",
 "netMargin": 4.1,
 "opMargin": 9.2,
-"pe": 11.35,
-"ps": 0.4739,
+"pe": 11.4,
+"ps": 0.476,
 "rating": "hold",
 "revGrowth": 10.0,
 "sector": "Basic Materials",
@@ -23779,7 +23779,7 @@ null
 "type": "EQUITY"
 },
 "META": {
-"_fetched": 1798043772.3856502,
+"_fetched": 1798129739.7304769,
 "_gate": {
 "bookValue": 106.567,
 "capexHist": [
@@ -23855,7 +23855,7 @@ null
 "methodology": null
 }
 },
-"ev": 1903663906816.0,
+"ev": 1899011506176.0,
 "fcf": 16848499712.0,
 "fcfHist": [
 46109000000.0,
@@ -23993,14 +23993,14 @@ null
 "earningsDate": "2027-01-27",
 "eps": 29.31,
 "exchange": "NMS",
-"forwardPe": 20.41,
+"forwardPe": 20.75,
 "industry": "Internet Content & Information",
-"marketCap": 1855115231232,
+"marketCap": 1886454808576,
 "name": "Meta Platforms, Inc.",
 "netMargin": 31.1,
 "opMargin": 37.8,
-"pe": 24.76,
-"ps": 7.68,
+"pe": 25.18,
+"ps": 7.81,
 "rating": "strong_buy",
 "revGrowth": 26.1,
 "sector": "Communication Services",
@@ -24008,7 +24008,7 @@ null
 "type": "EQUITY"
 },
 "MFC": {
-"_fetched": 1798043930.5548418,
+"_fetched": 1798129901.1294167,
 "_gate": {
 "bookValue": 22.2461,
 "capexHist": null,
@@ -24071,7 +24071,7 @@ null
 "methodology": null
 }
 },
-"ev": 65085980672.0,
+"ev": 65664163840.0,
 "fcf": 5045374976.0,
 "fcfHist": [
 32105000000.0,
@@ -24193,24 +24193,24 @@ null,
 "currency": "USD",
 "dividendRate": 1.35,
 "earningsDate": "2027-02-17",
-"eps": 2.52,
+"eps": 2.51,
 "exchange": "NYQ",
-"forwardPe": 11.31,
+"forwardPe": 11.49,
 "industry": "Insurance - Life",
-"marketCap": 66693832704,
+"marketCap": 67789606912,
 "name": "Manulife Financial Corporation",
 "netMargin": 19.0,
 "opMargin": 29.2,
-"pe": 16.06,
-"ps": 1.97,
+"pe": 16.39,
+"ps": 2.0,
 "rating": "none",
 "revGrowth": 7.3,
 "sector": "Financial Services",
-"targetPrice": 34.37,
+"targetPrice": 34.45,
 "type": "EQUITY"
 },
 "MNDY": {
-"_fetched": 1798043932.0590787,
+"_fetched": 1798129902.676703,
 "_gate": {
 "bookValue": 16.168,
 "capexHist": [
@@ -24246,9 +24246,9 @@ null
 ],
 "epsEst": {
 "+1y": {
-"avg": 7.5111,
+"avg": 7.4818,
 "currency": null,
-"growth": 0.1724,
+"growth": 0.1679,
 "high": 8.49,
 "low": 6.48,
 "methodology": null,
@@ -24273,7 +24273,7 @@ null
 "7daysAgo": 7.5111,
 "90daysAgo": 6.6832,
 "currency": null,
-"current": 7.5111,
+"current": 7.4818,
 "methodology": null
 },
 "0y": {
@@ -24286,7 +24286,7 @@ null
 "methodology": null
 }
 },
-"ev": 1996856448.0,
+"ev": 1917640960.0,
 "fcf": 237002496.0,
 "fcfHist": [
 309902000.0,
@@ -24424,22 +24424,22 @@ null
 "earningsDate": "2027-02-08",
 "eps": 2.91,
 "exchange": "NMS",
-"forwardPe": 8.97,
+"forwardPe": 8.89,
 "industry": "Software - Application",
-"marketCap": 2848641792,
+"marketCap": 2823488512,
 "name": "monday.com Ltd.",
 "netMargin": 10.0,
 "opMargin": 5.8,
-"pe": 23.16,
-"ps": 2.0,
+"pe": 22.95,
+"ps": 1.98,
 "rating": "buy",
 "revGrowth": 19.2,
 "sector": "Technology",
-"targetPrice": 98.55,
+"targetPrice": 97.25,
 "type": "EQUITY"
 },
 "MP": {
-"_fetched": 1798043933.639454,
+"_fetched": 1798129904.051092,
 "_gate": {
 "bookValue": 10.941,
 "capexHist": [
@@ -24515,7 +24515,7 @@ null
 "methodology": null
 }
 },
-"ev": 7337998336.0,
+"ev": 7204297728.0,
 "fcf": -410353376.0,
 "fcfHist": [
 -328130000.0,
@@ -24651,16 +24651,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-25",
-"eps": -0.23,
+"eps": -0.2,
 "exchange": "NYQ",
-"forwardPe": 161.36,
+"forwardPe": 144.66,
 "industry": "Other Industrial Metals & Mining",
-"marketCap": 7966795264,
+"marketCap": 7142305792,
 "name": "MP Materials Corp.",
 "netMargin": -7.6,
 "opMargin": -12.7,
 "pe": null,
-"ps": 15.37,
+"ps": 13.78,
 "rating": "strong_buy",
 "revGrowth": 190.9,
 "sector": "Basic Materials",
@@ -24668,7 +24668,7 @@ null
 "type": "EQUITY"
 },
 "MPC": {
-"_fetched": 1798043935.122007,
+"_fetched": 1798129905.6393523,
 "_gate": {
 "bookValue": 84.396,
 "capexHist": [
@@ -24744,7 +24744,7 @@ null
 "methodology": null
 }
 },
-"ev": 127480946688.0,
+"ev": 126797512704.0,
 "fcf": 16243250176.0,
 "fcfHist": [
 4767000000.0,
@@ -24873,16 +24873,16 @@ null
 "currency": "USD",
 "dividendRate": 4.4,
 "earningsDate": "2027-02-02",
-"eps": 51.13,
+"eps": 50.47,
 "exchange": "NYQ",
-"forwardPe": 7.2,
+"forwardPe": 7.18,
 "industry": "Oil & Gas Refining & Marketing",
-"marketCap": 100189011968,
+"marketCap": 99885391872,
 "name": "Marathon Petroleum Corporation",
 "netMargin": 8.3,
 "opMargin": 11.7,
-"pe": 7.2,
-"ps": 0.5712,
+"pe": 7.27,
+"ps": 0.5695,
 "rating": "buy",
 "revGrowth": 60.9,
 "sector": "Energy",
@@ -24890,7 +24890,7 @@ null
 "type": "EQUITY"
 },
 "MRVL": {
-"_fetched": 1798043936.842752,
+"_fetched": 1798129907.163968,
 "_gate": {
 "bookValue": 21.714,
 "capexHist": [
@@ -24966,7 +24966,7 @@ null
 "methodology": null
 }
 },
-"ev": 143229943808.0,
+"ev": 145908449280.0,
 "fcf": 1574537472.0,
 "fcfHist": [
 1391900000.0,
@@ -25104,14 +25104,14 @@ null
 "earningsDate": "2027-03-04",
 "eps": 1.6,
 "exchange": "NMS",
-"forwardPe": 18.53,
+"forwardPe": 18.78,
 "industry": "Semiconductors",
-"marketCap": 144214441984,
+"marketCap": 146161401856,
 "name": "Marvell Technology, Inc.",
 "netMargin": 13.6,
 "opMargin": 18.0,
-"pe": 100.23,
-"ps": 13.69,
+"pe": 101.58,
+"ps": 13.88,
 "rating": "strong_buy",
 "revGrowth": 52.1,
 "sector": "Technology",
@@ -25119,7 +25119,7 @@ null
 "type": "EQUITY"
 },
 "MSFT": {
-"_fetched": 1798043767.615476,
+"_fetched": 1798129734.9702356,
 "_gate": {
 "bookValue": 63.351,
 "capexHist": [
@@ -25193,7 +25193,7 @@ null
 "methodology": null
 }
 },
-"ev": 3477376860160.0,
+"ev": 3487031099392.0,
 "fcf": 2994125056.0,
 "fcfHist": [
 66987000000.0,
@@ -25321,14 +25321,14 @@ null
 "earningsDate": "2027-01-27",
 "eps": 19.16,
 "exchange": "NMS",
-"forwardPe": 18.86,
+"forwardPe": 19.15,
 "industry": "Software - Infrastructure",
-"marketCap": 3393845198848,
+"marketCap": 3445308784640,
 "name": "Microsoft Corporation",
 "netMargin": 41.2,
 "opMargin": 47.1,
-"pe": 23.85,
-"ps": 9.8,
+"pe": 24.21,
+"ps": 9.94,
 "rating": "strong_buy",
 "revGrowth": 18.8,
 "sector": "Technology",
@@ -25336,7 +25336,7 @@ null
 "type": "EQUITY"
 },
 "MSTR": {
-"_fetched": 1798043938.3982887,
+"_fetched": 1798129908.930677,
 "_gate": {
 "bookValue": 131.384,
 "capexHist": [
@@ -25412,7 +25412,7 @@ null
 "methodology": null
 }
 },
-"ev": 39905595392.0,
+"ev": 39863361536.0,
 "fcf": -3240532992.0,
 "fcfHist": [
 -22579536000.0,
@@ -25548,16 +25548,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-04",
-"eps": -55.52,
+"eps": -52.33,
 "exchange": "NMS",
-"forwardPe": 3.49,
+"forwardPe": 3.83,
 "industry": "Software - Application",
-"marketCap": 26209843200,
+"marketCap": 28773543936,
 "name": "Strategy Inc",
 "netMargin": 0.0,
 "opMargin": -1100.1,
 "pe": null,
-"ps": 52.94,
+"ps": 58.12,
 "rating": "strong_buy",
 "revGrowth": -2.5,
 "sector": "Technology",
@@ -25565,7 +25565,7 @@ null
 "type": "EQUITY"
 },
 "MU": {
-"_fetched": 1798043940.186808,
+"_fetched": 1798129910.4892015,
 "_gate": {
 "bookValue": 162.288,
 "capexHist": [
@@ -25641,7 +25641,7 @@ null
 "methodology": null
 }
 },
-"ev": 804860919808.0,
+"ev": 801598996480.0,
 "fcf": 47328374784.0,
 "fcfHist": [
 58963000000.0,
@@ -25777,16 +25777,16 @@ null
 "currency": "USD",
 "dividendRate": 0.6,
 "earningsDate": "2027-03-24",
-"eps": 107.25,
+"eps": 110.86,
 "exchange": "NMS",
-"forwardPe": 3.72,
+"forwardPe": 3.75,
 "industry": "Semiconductors",
-"marketCap": 864544161792,
+"marketCap": 871599439872,
 "name": "Micron Technology, Inc.",
 "netMargin": 69.3,
 "opMargin": 79.7,
-"pe": 7.13,
-"ps": 4.72,
+"pe": 6.95,
+"ps": 4.76,
 "rating": "strong_buy",
 "revGrowth": 366.3,
 "sector": "Technology",
@@ -25794,7 +25794,7 @@ null
 "type": "EQUITY"
 },
 "MXL": {
-"_fetched": 1798043941.6577425,
+"_fetched": 1798129912.1246843,
 "_gate": {
 "bookValue": 5.857,
 "capexHist": [
@@ -25870,7 +25870,7 @@ null
 "methodology": null
 }
 },
-"ev": 4515690496.0,
+"ev": 4602140160.0,
 "fcf": -39575752.0,
 "fcfHist": [
 -176000.0,
@@ -26008,14 +26008,14 @@ null
 "earningsDate": "2027-01-28",
 "eps": -0.3,
 "exchange": "NMS",
-"forwardPe": 11.28,
+"forwardPe": 11.3,
 "industry": "Semiconductors",
-"marketCap": 4411680256,
+"marketCap": 4422600192,
 "name": "MaxLinear, Inc",
 "netMargin": -4.4,
 "opMargin": -0.8,
 "pe": null,
-"ps": 6.68,
+"ps": 6.7,
 "rating": "buy",
 "revGrowth": 72.4,
 "sector": "Technology",
@@ -26023,7 +26023,7 @@ null
 "type": "EQUITY"
 },
 "MYRG": {
-"_fetched": 1798044032.8357682,
+"_fetched": 1798130004.1906729,
 "_gate": {
 "bookValue": 52.6,
 "capexHist": [
@@ -26099,7 +26099,7 @@ null
 "methodology": null
 }
 },
-"ev": 5072619008.0,
+"ev": 5197179392.0,
 "fcf": 48959124.0,
 "fcfHist": [
 232195000.0,
@@ -26230,16 +26230,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-24",
-"eps": 12.08,
+"eps": 12.3,
 "exchange": "NMS",
-"forwardPe": 19.7,
+"forwardPe": 20.45,
 "industry": "Engineering & Construction",
-"marketCap": 4844296704,
+"marketCap": 5028178432,
 "name": "MYR Group, Inc.",
 "netMargin": 4.5,
 "opMargin": 6.1,
-"pe": 25.76,
-"ps": 1.12,
+"pe": 26.26,
+"ps": 1.17,
 "rating": "none",
 "revGrowth": 32.5,
 "sector": "Industrials",
@@ -26247,7 +26247,7 @@ null
 "type": "EQUITY"
 },
 "NBIS": {
-"_fetched": 1798043943.1250453,
+"_fetched": 1798129913.5793471,
 "_gate": {
 "bookValue": 41.987,
 "capexHist": [
@@ -26323,7 +26323,7 @@ null
 "methodology": null
 }
 },
-"ev": 35920711680.0,
+"ev": 36588527616.0,
 "fcf": -20390912000.0,
 "fcfHist": [
 -3681200000.0,
@@ -26456,14 +26456,14 @@ null
 "earningsDate": "2027-02-11",
 "eps": -0.28,
 "exchange": "NMS",
-"forwardPe": -32.09,
+"forwardPe": -33.22,
 "industry": "Internet Content & Information",
-"marketCap": 27319005184,
+"marketCap": 28283271168,
 "name": "Nebius Group N.V.",
 "netMargin": 5.7,
 "opMargin": -18.7,
 "pe": null,
-"ps": 12.48,
+"ps": 12.92,
 "rating": "buy",
 "revGrowth": 571.3,
 "sector": "Communication Services",
@@ -26471,7 +26471,7 @@ null
 "type": "EQUITY"
 },
 "NBIX": {
-"_fetched": 1798043944.4679844,
+"_fetched": 1798129915.1030807,
 "_gate": {
 "bookValue": 38.289,
 "capexHist": [
@@ -26546,7 +26546,7 @@ null
 "methodology": null
 }
 },
-"ev": 16095125504.0,
+"ev": 16454451200.0,
 "fcf": 1018237504.0,
 "fcfHist": [
 748700000.0,
@@ -26682,16 +26682,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-11",
-"eps": 6.7,
+"eps": 6.74,
 "exchange": "NMS",
-"forwardPe": 13.26,
+"forwardPe": 13.4,
 "industry": "Drug Manufacturers - Specialty & Generic",
-"marketCap": 16507747328,
+"marketCap": 16677795840,
 "name": "Neurocrine Biosciences, Inc.",
 "netMargin": 19.0,
 "opMargin": 26.6,
-"pe": 24.34,
-"ps": 4.46,
+"pe": 24.45,
+"ps": 4.51,
 "rating": "strong_buy",
 "revGrowth": 41.2,
 "sector": "Healthcare",
@@ -26699,7 +26699,7 @@ null
 "type": "EQUITY"
 },
 "NEM": {
-"_fetched": 1798043945.827544,
+"_fetched": 1798129916.4578733,
 "_gate": {
 "bookValue": 34.204,
 "capexHist": [
@@ -26775,7 +26775,7 @@ null
 "methodology": null
 }
 },
-"ev": 107616468992.0,
+"ev": 108957024256.0,
 "fcf": 9154124800.0,
 "fcfHist": [
 7299000000.0,
@@ -26912,14 +26912,14 @@ null
 "earningsDate": "2027-02-18",
 "eps": 8.62,
 "exchange": "NYQ",
-"forwardPe": 10.73,
+"forwardPe": 10.93,
 "industry": "Gold",
-"marketCap": 110798782464,
+"marketCap": 112903143424,
 "name": "Newmont Corporation",
 "netMargin": 34.7,
 "opMargin": 55.6,
-"pe": 12.37,
-"ps": 4.16,
+"pe": 12.6,
+"ps": 4.24,
 "rating": "buy",
 "revGrowth": 15.2,
 "sector": "Basic Materials",
@@ -26927,7 +26927,7 @@ null
 "type": "EQUITY"
 },
 "NEXA": {
-"_fetched": 1798043947.3709662,
+"_fetched": 1798129918.3080087,
 "_gate": {
 "bookValue": 8.613,
 "capexHist": [
@@ -27003,7 +27003,7 @@ null
 "methodology": null
 }
 },
-"ev": 3098092544.0,
+"ev": 3141797120.0,
 "fcf": 351015360.0,
 "fcfHist": [
 11094000.0,
@@ -27134,14 +27134,14 @@ null
 "earningsDate": "2027-02-25",
 "eps": 1.1,
 "exchange": "NYQ",
-"forwardPe": 3.52,
+"forwardPe": 3.6,
 "industry": "Other Industrial Metals & Mining",
-"marketCap": 1336305536,
+"marketCap": 1368090752,
 "name": "Nexa Resources S.A.",
 "netMargin": 4.0,
 "opMargin": 20.7,
-"pe": 9.17,
-"ps": 0.3675,
+"pe": 9.39,
+"ps": 0.3762,
 "rating": "hold",
 "revGrowth": 22.7,
 "sector": "Basic Materials",
@@ -27149,7 +27149,7 @@ null
 "type": "EQUITY"
 },
 "NFLX": {
-"_fetched": 1798043777.0289273,
+"_fetched": 1798129744.3699188,
 "_gate": {
 "bookValue": 7.132,
 "capexHist": [
@@ -27225,7 +27225,7 @@ null
 "methodology": null
 }
 },
-"ev": 268826640384.0,
+"ev": 275191431168.0,
 "fcf": 25475807232.0,
 "fcfHist": [
 9461053000.0,
@@ -27356,16 +27356,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-01-21",
-"eps": 3.47,
+"eps": 3.46,
 "exchange": "NMS",
-"forwardPe": 17.15,
+"forwardPe": 17.46,
 "industry": "Entertainment",
-"marketCap": 264665858048,
+"marketCap": 269498564608,
 "name": "Netflix, Inc.",
 "netMargin": 29.7,
 "opMargin": 31.3,
-"pe": 18.57,
-"ps": 5.32,
+"pe": 18.97,
+"ps": 5.42,
 "rating": "buy",
 "revGrowth": 11.8,
 "sector": "Communication Services",
@@ -27373,7 +27373,7 @@ null
 "type": "EQUITY"
 },
 "NNN": {
-"_fetched": 1798043948.9051971,
+"_fetched": 1798129919.8818445,
 "_gate": {
 "bookValue": 23.467,
 "capexHist": null,
@@ -27442,7 +27442,7 @@ null
 "methodology": null
 }
 },
-"ev": 12981915648.0,
+"ev": 13003249664.0,
 "fcf": -1345597568.0,
 "fcfHist": [
 667131000.0,
@@ -27577,16 +27577,16 @@ null,
 "currency": "USD",
 "dividendRate": 2.48,
 "earningsDate": "2027-02-11",
-"eps": 2.11,
+"eps": 2.09,
 "exchange": "NYQ",
-"forwardPe": 19.7,
+"forwardPe": 19.79,
 "industry": "REIT - Retail",
-"marketCap": 8012847616,
+"marketCap": 8048922112,
 "name": "NNN REIT, Inc.",
 "netMargin": 40.9,
 "opMargin": 61.5,
-"pe": 19.58,
-"ps": 8.24,
+"pe": 19.86,
+"ps": 8.27,
 "rating": "hold",
 "revGrowth": 8.5,
 "sector": "Real Estate",
@@ -27594,7 +27594,7 @@ null,
 "type": "EQUITY"
 },
 "NOW": {
-"_fetched": 1798043950.41112,
+"_fetched": 1798129921.4934587,
 "_gate": {
 "bookValue": 12.618,
 "capexHist": [
@@ -27670,7 +27670,7 @@ null
 "methodology": null
 }
 },
-"ev": 85699649536.0,
+"ev": 84848558080.0,
 "fcf": 5754250240.0,
 "fcfHist": [
 4533000000.0,
@@ -27803,14 +27803,14 @@ null
 "earningsDate": "2027-01-27",
 "eps": 1.39,
 "exchange": "NYQ",
-"forwardPe": 16.35,
+"forwardPe": 16.75,
 "industry": "Software - Application",
-"marketCap": 81227382784,
+"marketCap": 83226099712,
 "name": "ServiceNow, Inc.",
 "netMargin": 9.4,
 "opMargin": 12.8,
-"pe": 56.3,
-"ps": 5.26,
+"pe": 57.69,
+"ps": 5.39,
 "rating": "strong_buy",
 "revGrowth": 20.5,
 "sector": "Technology",
@@ -27818,7 +27818,7 @@ null
 "type": "EQUITY"
 },
 "NRG": {
-"_fetched": 1798043951.9623508,
+"_fetched": 1798129922.8362792,
 "_gate": {
 "bookValue": 22.011,
 "capexHist": [
@@ -27894,7 +27894,7 @@ null
 "methodology": null
 }
 },
-"ev": 46270492672.0,
+"ev": 46474215424.0,
 "fcf": 1384625024.0,
 "fcfHist": [
 765000000.0,
@@ -28032,14 +28032,14 @@ null
 "earningsDate": "2027-02-24",
 "eps": 5.72,
 "exchange": "NYQ",
-"forwardPe": 11.29,
+"forwardPe": 11.43,
 "industry": "Utilities - Independent Power Producers",
-"marketCap": 22724302848,
+"marketCap": 23000479744,
 "name": "NRG Energy, Inc.",
 "netMargin": 3.6,
 "opMargin": 7.9,
-"pe": 18.92,
-"ps": 0.6501,
+"pe": 19.15,
+"ps": 0.658,
 "rating": "strong_buy",
 "revGrowth": 24.0,
 "sector": "Utilities",
@@ -28047,7 +28047,7 @@ null
 "type": "EQUITY"
 },
 "NVDA": {
-"_fetched": 1798043769.224601,
+"_fetched": 1798129736.4873767,
 "_gate": {
 "bookValue": 11.082,
 "capexHist": [
@@ -28123,7 +28123,7 @@ null
 "methodology": null
 }
 },
-"ev": 3200301924352.0,
+"ev": 3341421903872.0,
 "fcf": 77337624576.0,
 "fcfHist": [
 96676000000.0,
@@ -28133,7 +28133,7 @@ null
 null
 ],
 "fcfTtm": 127006000000.0,
-"forwardEps": 16.6224,
+"forwardEps": 16.6406,
 "grossMargin": 0.7492,
 "interest": [
 259000000.0,
@@ -28207,21 +28207,21 @@ null
 ],
 "revEst": {
 "+1y": {
-"avg": 725818778320.0,
+"avg": 726856036310.0,
 "currency": null,
-"growth": 0.715,
-"high": 778471000000.0,
+"growth": 0.7168,
+"high": 787017000000.0,
 "low": 546002000000.0,
-"numberOfAnalysts": 58.0,
-"yearAgoRevenue": 423218221840.0
+"numberOfAnalysts": 59.0,
+"yearAgoRevenue": 423366603910.0
 },
 "0y": {
-"avg": 423218221840.0,
+"avg": 423366603910.0,
 "currency": null,
-"growth": 0.9599,
+"growth": 0.9606,
 "high": 431684000000.0,
 "low": 400640698590.0,
-"numberOfAnalysts": 56.0,
+"numberOfAnalysts": 57.0,
 "yearAgoRevenue": 215938000000.0
 }
 },
@@ -28254,29 +28254,29 @@ null
 "2022-01-31"
 ]
 },
-"analysts": 58,
+"analysts": 59,
 "beta": 2.32,
 "currency": "USD",
 "dividendRate": 1.0,
 "earningsDate": "2027-02-24",
-"eps": 8.88,
+"eps": 9.31,
 "exchange": "NMS",
-"forwardPe": 8.17,
+"forwardPe": 8.61,
 "industry": "Semiconductors",
-"marketCap": 3259920023552,
+"marketCap": 3438840119296,
 "name": "NVIDIA Corporation",
 "netMargin": 62.5,
 "opMargin": 66.1,
-"pe": 15.3,
-"ps": 9.01,
+"pe": 15.39,
+"ps": 9.5,
 "rating": "buy",
 "revGrowth": 103.2,
 "sector": "Technology",
-"targetPrice": 231.21,
+"targetPrice": 233.39,
 "type": "EQUITY"
 },
 "NVT": {
-"_fetched": 1798043953.4502504,
+"_fetched": 1798129924.6203806,
 "_gate": {
 "bookValue": 25.449,
 "capexHist": [
@@ -28352,7 +28352,7 @@ null
 "methodology": null
 }
 },
-"ev": 20371853312.0,
+"ev": 20842104832.0,
 "fcf": 503687488.0,
 "fcfHist": [
 371900000.0,
@@ -28490,14 +28490,14 @@ null
 "earningsDate": "2027-02-05",
 "eps": 4.12,
 "exchange": "NYQ",
-"forwardPe": 16.77,
+"forwardPe": 17.31,
 "industry": "Electrical Equipment & Parts",
-"marketCap": 19055642624,
+"marketCap": 19672948736,
 "name": "nVent Electric plc",
 "netMargin": 12.8,
 "opMargin": 17.7,
-"pe": 28.62,
-"ps": 3.6,
+"pe": 29.55,
+"ps": 3.72,
 "rating": "strong_buy",
 "revGrowth": 43.7,
 "sector": "Industrials",
@@ -28505,7 +28505,7 @@ null
 "type": "EQUITY"
 },
 "OKTA": {
-"_fetched": 1798043955.2282126,
+"_fetched": 1798129926.130699,
 "_gate": {
 "bookValue": 40.349,
 "capexHist": [
@@ -28581,7 +28581,7 @@ null
 "methodology": null
 }
 },
-"ev": 37333282816.0,
+"ev": 38229102592.0,
 "fcf": 1035249984.0,
 "fcfHist": [
 863000000.0,
@@ -28719,14 +28719,14 @@ null
 "earningsDate": "2027-03-03",
 "eps": 1.84,
 "exchange": "NMS",
-"forwardPe": 51.36,
+"forwardPe": 51.81,
 "industry": "Software - Infrastructure",
-"marketCap": 40030179328,
+"marketCap": 40383610880,
 "name": "Okta, Inc.",
 "netMargin": 11.8,
 "opMargin": 10.0,
-"pe": 124.34,
-"ps": 12.65,
+"pe": 125.44,
+"ps": 12.76,
 "rating": "buy",
 "revGrowth": 12.4,
 "sector": "Technology",
@@ -28734,7 +28734,7 @@ null
 "type": "EQUITY"
 },
 "ONDS": {
-"_fetched": 1798043956.8603888,
+"_fetched": 1798129927.7813244,
 "_gate": {
 "bookValue": 4.011,
 "capexHist": [
@@ -28810,7 +28810,7 @@ null
 "methodology": null
 }
 },
-"ev": 2063069952.0,
+"ev": 2057155584.0,
 "fcf": -150322320.0,
 "fcfHist": [
 -40885000.0,
@@ -28948,14 +28948,14 @@ null
 "earningsDate": "2027-03-22",
 "eps": -0.14,
 "exchange": "NCM",
-"forwardPe": -31.23,
+"forwardPe": -32.78,
 "industry": "Communication Equipment",
-"marketCap": 2895584256,
+"marketCap": 3040064256,
 "name": "Ondas Inc",
 "netMargin": 33.9,
 "opMargin": -107.2,
 "pe": null,
-"ps": 8.73,
+"ps": 9.17,
 "rating": "strong_buy",
 "revGrowth": 1558.6,
 "sector": "Technology",
@@ -28963,7 +28963,7 @@ null
 "type": "EQUITY"
 },
 "ORCL": {
-"_fetched": 1798043781.7359145,
+"_fetched": 1798129748.8895273,
 "_gate": {
 "bookValue": 24.301,
 "capexHist": [
@@ -29039,7 +29039,7 @@ null
 "methodology": null
 }
 },
-"ev": 529191108608.0,
+"ev": 528437641216.0,
 "fcf": -53859749888.0,
 "fcfHist": [
 -23686000000.0,
@@ -29175,16 +29175,16 @@ null
 "currency": "USD",
 "dividendRate": 2.0,
 "earningsDate": "2027-03-11",
-"eps": 5.72,
+"eps": 5.86,
 "exchange": "NYQ",
-"forwardPe": 10.78,
+"forwardPe": 11.05,
 "industry": "Software - Infrastructure",
-"marketCap": 367707750400,
+"marketCap": 377110396928,
 "name": "Oracle Corporation",
 "netMargin": 22.8,
 "opMargin": 35.3,
-"pe": 20.48,
-"ps": 4.73,
+"pe": 20.5,
+"ps": 4.85,
 "rating": "strong_buy",
 "revGrowth": 37.6,
 "sector": "Technology",
@@ -29192,7 +29192,7 @@ null
 "type": "EQUITY"
 },
 "OSCR": {
-"_fetched": 1798043958.391302,
+"_fetched": 1798129929.4922795,
 "_gate": {
 "bookValue": 7.163,
 "capexHist": [
@@ -29262,7 +29262,7 @@ null
 "methodology": null
 }
 },
-"ev": 1186991744.0,
+"ev": 1090776704.0,
 "fcf": 1733762688.0,
 "fcfHist": [
 1058482000.0,
@@ -29385,16 +29385,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-10",
-"eps": 2.26,
+"eps": 2.25,
 "exchange": "NYQ",
-"forwardPe": 10.22,
+"forwardPe": 10.2,
 "industry": "Healthcare Plans",
-"marketCap": 8214538240,
+"marketCap": 8195896832,
 "name": "Oscar Health, Inc.",
 "netMargin": 4.9,
 "opMargin": 5.4,
-"pe": 11.7,
-"ps": 0.4702,
+"pe": 11.72,
+"ps": 0.4691,
 "rating": "none",
 "revGrowth": 72.1,
 "sector": "Healthcare",
@@ -29402,7 +29402,7 @@ null
 "type": "EQUITY"
 },
 "PARR": {
-"_fetched": 1798043960.047836,
+"_fetched": 1798129931.130106,
 "_gate": {
 "bookValue": 47.325,
 "capexHist": [
@@ -29478,7 +29478,7 @@ null
 "methodology": null
 }
 },
-"ev": 3422575616.0,
+"ev": 3397537280.0,
 "fcf": 771166976.0,
 "fcfHist": [
 296464000.0,
@@ -29616,14 +29616,14 @@ null
 "earningsDate": "2027-02-23",
 "eps": 19.08,
 "exchange": "NYQ",
-"forwardPe": 4.73,
+"forwardPe": 4.74,
 "industry": "Oil & Gas Refining & Marketing",
-"marketCap": 3236974592,
+"marketCap": 3241481728,
 "name": "Par Pacific Holdings, Inc. Comm",
 "netMargin": 9.8,
 "opMargin": 13.1,
 "pe": 3.39,
-"ps": 0.3351,
+"ps": 0.3356,
 "rating": "buy",
 "revGrowth": 51.6,
 "sector": "Energy",
@@ -29631,7 +29631,7 @@ null
 "type": "EQUITY"
 },
 "PBF": {
-"_fetched": 1798043961.5523164,
+"_fetched": 1798129932.6842604,
 "_gate": {
 "bookValue": 65.576,
 "capexHist": [
@@ -29707,7 +29707,7 @@ null
 "methodology": null
 }
 },
-"ev": 7851217408.0,
+"ev": 7816032768.0,
 "fcf": 1743037440.0,
 "fcfHist": [
 -783200000.0,
@@ -29717,7 +29717,7 @@ null
 null
 ],
 "fcfTtm": 2624900000.0,
-"forwardEps": 14.8604,
+"forwardEps": 14.6733,
 "grossMargin": 0.0993,
 "interest": [
 205900000.0,
@@ -29843,16 +29843,16 @@ null
 "currency": "USD",
 "dividendRate": 1.3,
 "earningsDate": "2027-02-11",
-"eps": 23.17,
+"eps": 22.51,
 "exchange": "NYQ",
-"forwardPe": 4.19,
+"forwardPe": 4.17,
 "industry": "Oil & Gas Refining & Marketing",
-"marketCap": 7553702912,
+"marketCap": 7425098240,
 "name": "PBF Energy Inc.",
 "netMargin": 7.0,
 "opMargin": 7.1,
-"pe": 2.69,
-"ps": 0.1944,
+"pe": 2.72,
+"ps": 0.1911,
 "rating": "hold",
 "revGrowth": 58.6,
 "sector": "Energy",
@@ -29860,7 +29860,7 @@ null
 "type": "EQUITY"
 },
 "PGY": {
-"_fetched": 1798043963.1388829,
+"_fetched": 1798129934.298763,
 "_gate": {
 "bookValue": 7.416,
 "capexHist": [
@@ -29936,7 +29936,7 @@ null
 "methodology": null
 }
 },
-"ev": 956154752.0,
+"ev": 948592256.0,
 "fcf": 218913872.0,
 "fcfHist": [
 224718000.0,
@@ -30066,16 +30066,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-01-28",
-"eps": 1.66,
+"eps": 1.68,
 "exchange": "NCM",
-"forwardPe": 3.53,
+"forwardPe": 3.68,
 "industry": "Software - Infrastructure",
-"marketCap": 1225963904,
+"marketCap": 1278061056,
 "name": "Pagaya Technologies Ltd.",
 "netMargin": 10.8,
 "opMargin": 26.4,
-"pe": 8.79,
-"ps": 0.8571,
+"pe": 9.05,
+"ps": 0.8936,
 "rating": "none",
 "revGrowth": 11.5,
 "sector": "Technology",
@@ -30083,7 +30083,7 @@ null
 "type": "EQUITY"
 },
 "PL": {
-"_fetched": 1798043964.6104228,
+"_fetched": 1798129935.930656,
 "_gate": {
 "bookValue": 1.528,
 "capexHist": [
@@ -30159,7 +30159,7 @@ null
 "methodology": null
 }
 },
-"ev": 4499847168.0,
+"ev": 4419084288.0,
 "fcf": -16798500.0,
 "fcfHist": [
 51414000.0,
@@ -30295,16 +30295,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-03-18",
-"eps": -0.95,
+"eps": -0.97,
 "exchange": "NYQ",
-"forwardPe": 518.4,
+"forwardPe": 509.55,
 "industry": "Aerospace & Defense",
-"marketCap": 4757666816,
+"marketCap": 4676426240,
 "name": "Planet Labs PBC",
 "netMargin": -78.6,
 "opMargin": -21.7,
 "pe": null,
-"ps": 11.77,
+"ps": 11.57,
 "rating": "buy",
 "revGrowth": 31.8,
 "sector": "Industrials",
@@ -30312,7 +30312,7 @@ null
 "type": "EQUITY"
 },
 "PLD": {
-"_fetched": 1798043966.219889,
+"_fetched": 1798129937.623277,
 "_gate": {
 "bookValue": 58.76,
 "capexHist": null,
@@ -30381,7 +30381,7 @@ null
 "methodology": null
 }
 },
-"ev": 163083239424.0,
+"ev": 164879712256.0,
 "fcf": 5681334784.0,
 "fcfHist": [
 5008434000.0,
@@ -30517,16 +30517,16 @@ null
 "currency": "USD",
 "dividendRate": 4.28,
 "earningsDate": "2027-01-21",
-"eps": 4.58,
+"eps": 4.54,
 "exchange": "NYQ",
-"forwardPe": 36.35,
+"forwardPe": 36.94,
 "industry": "REIT - Industrial",
-"marketCap": 127216795648,
+"marketCap": 129292591104,
 "name": "Prologis, Inc.",
 "netMargin": 43.1,
 "opMargin": 41.5,
-"pe": 28.57,
-"ps": 12.86,
+"pe": 29.29,
+"ps": 13.07,
 "rating": "buy",
 "revGrowth": 10.2,
 "sector": "Real Estate",
@@ -30534,7 +30534,7 @@ null
 "type": "EQUITY"
 },
 "PLPC": {
-"_fetched": 1798043967.72203,
+"_fetched": 1798129939.1392195,
 "_gate": {
 "bookValue": 105.026,
 "capexHist": [
@@ -30610,7 +30610,7 @@ null
 "methodology": null
 }
 },
-"ev": 1236457472.0,
+"ev": 1259445504.0,
 "fcf": 22348500.0,
 "fcfHist": [
 33335000.0,
@@ -30745,12 +30745,12 @@ null
 "exchange": "NMS",
 "forwardPe": null,
 "industry": "Electrical Equipment & Parts",
-"marketCap": 1259755136,
+"marketCap": 1288209536,
 "name": "Preformed Line Products Company",
 "netMargin": 7.6,
 "opMargin": 10.2,
-"pe": 22.66,
-"ps": 1.63,
+"pe": 23.17,
+"ps": 1.67,
 "rating": "none",
 "revGrowth": 17.6,
 "sector": "Industrials",
@@ -30758,7 +30758,7 @@ null
 "type": "EQUITY"
 },
 "PLTR": {
-"_fetched": 1798043783.2986066,
+"_fetched": 1798129750.7059567,
 "_gate": {
 "bookValue": 4.661,
 "capexHist": [
@@ -30834,7 +30834,7 @@ null
 "methodology": null
 }
 },
-"ev": 485534957568.0,
+"ev": 490546724864.0,
 "fcf": 2652487680.0,
 "fcfHist": [
 2100591000.0,
@@ -30967,9 +30967,9 @@ null
 "earningsDate": "2027-02-01",
 "eps": 1.49,
 "exchange": "NMS",
-"forwardPe": 81.78,
+"forwardPe": 81.79,
 "industry": "Software - Infrastructure",
-"marketCap": 501496938496,
+"marketCap": 501512830976,
 "name": "Palantir Technologies Inc.",
 "netMargin": 50.3,
 "opMargin": 45.6,
@@ -30982,7 +30982,7 @@ null
 "type": "EQUITY"
 },
 "POWL": {
-"_fetched": 1798043969.2528956,
+"_fetched": 1798129940.5146663,
 "_gate": {
 "bookValue": 22.972,
 "capexHist": [
@@ -31058,7 +31058,7 @@ null
 "methodology": null
 }
 },
-"ev": 5185826816.0,
+"ev": 5309056512.0,
 "fcf": 344341504.0,
 "fcfHist": [
 415229000.0,
@@ -31188,16 +31188,16 @@ null
 "currency": "USD",
 "dividendRate": 0.36,
 "earningsDate": "2027-02-02",
-"eps": 5.95,
+"eps": 6.04,
 "exchange": "NMS",
-"forwardPe": 17.11,
+"forwardPe": 17.36,
 "industry": "Electrical Equipment & Parts",
-"marketCap": 6052470784,
+"marketCap": 6142523392,
 "name": "Powell Industries, Inc.",
 "netMargin": 17.6,
 "opMargin": 21.1,
-"pe": 27.9,
-"ps": 4.82,
+"pe": 27.89,
+"ps": 4.89,
 "rating": "buy",
 "revGrowth": 33.1,
 "sector": "Industrials",
@@ -31205,7 +31205,7 @@ null
 "type": "EQUITY"
 },
 "QQQM": {
-"_fetched": 1798043760.085801,
+"_fetched": 1798129727.2955213,
 "_gate": {},
 "analysts": null,
 "beta": null,
@@ -31220,7 +31220,7 @@ null
 "name": "Invesco NASDAQ 100 ETF",
 "netMargin": null,
 "opMargin": null,
-"pe": 27.69,
+"pe": 28.13,
 "ps": null,
 "rating": null,
 "revGrowth": null,
@@ -31229,7 +31229,7 @@ null
 "type": "ETF"
 },
 "RCL": {
-"_fetched": 1798043970.9128637,
+"_fetched": 1798129941.9545197,
 "_gate": {
 "bookValue": 43.792,
 "capexHist": [
@@ -31305,7 +31305,7 @@ null
 "methodology": null
 }
 },
-"ev": 105116696576.0,
+"ev": 105330671616.0,
 "fcf": -50000000.0,
 "fcfHist": [
 1236000000.0,
@@ -31443,14 +31443,14 @@ null
 "earningsDate": "2027-01-26",
 "eps": 16.9,
 "exchange": "NYQ",
-"forwardPe": 15.02,
+"forwardPe": 15.21,
 "industry": "Travel Services",
-"marketCap": 82391744512,
+"marketCap": 83432202240,
 "name": "Royal Caribbean Cruises Ltd.",
 "netMargin": 23.8,
 "opMargin": 27.6,
-"pe": 18.23,
-"ps": 4.31,
+"pe": 18.46,
+"ps": 4.36,
 "rating": "buy",
 "revGrowth": 8.8,
 "sector": "Consumer Cyclical",
@@ -31458,7 +31458,7 @@ null
 "type": "EQUITY"
 },
 "RDDT": {
-"_fetched": 1798043972.45349,
+"_fetched": 1798129943.423014,
 "_gate": {
 "bookValue": 18.547,
 "capexHist": [
@@ -31532,7 +31532,7 @@ null
 "methodology": null
 }
 },
-"ev": 19055073280.0,
+"ev": 19292579840.0,
 "fcf": 811615232.0,
 "fcfHist": [
 684169000.0,
@@ -31655,14 +31655,14 @@ null
 "earningsDate": "2027-02-04",
 "eps": 4.9,
 "exchange": "NYQ",
-"forwardPe": 12.74,
+"forwardPe": 12.7,
 "industry": "Internet Content & Information",
-"marketCap": 22380527616,
+"marketCap": 22323566592,
 "name": "Reddit, Inc.",
 "netMargin": 32.1,
 "opMargin": 29.4,
-"pe": 23.65,
-"ps": 7.25,
+"pe": 23.59,
+"ps": 7.23,
 "rating": "buy",
 "revGrowth": 53.0,
 "sector": "Communication Services",
@@ -31670,7 +31670,7 @@ null
 "type": "EQUITY"
 },
 "RGA": {
-"_fetched": 1798043973.9455252,
+"_fetched": 1798129944.924615,
 "_gate": {
 "bookValue": 178.897,
 "capexHist": [
@@ -31739,7 +31739,7 @@ null
 "methodology": null
 }
 },
-"ev": 16369083392.0,
+"ev": 16506339328.0,
 "fcf": 3983500032.0,
 "fcfHist": [
 4091000000.0,
@@ -31853,14 +31853,14 @@ null
 "earningsDate": "2027-02-11",
 "eps": 25.82,
 "exchange": "NYQ",
-"forwardPe": 8.03,
+"forwardPe": 8.14,
 "industry": "Insurance - Reinsurance",
-"marketCap": 16075052032,
+"marketCap": 16282214400,
 "name": "Reinsurance Group of America, I",
 "netMargin": 6.3,
 "opMargin": 9.4,
-"pe": 9.57,
-"ps": 0.5885,
+"pe": 9.7,
+"ps": 0.5961,
 "rating": "buy",
 "revGrowth": 21.7,
 "sector": "Financial Services",
@@ -31868,7 +31868,7 @@ null
 "type": "EQUITY"
 },
 "RKLB": {
-"_fetched": 1798043975.6420743,
+"_fetched": 1798129946.5379674,
 "_gate": {
 "bookValue": 9.078,
 "capexHist": [
@@ -31944,7 +31944,7 @@ null
 "methodology": null
 }
 },
-"ev": 31057188864.0,
+"ev": 31787173888.0,
 "fcf": -221815376.0,
 "fcfHist": [
 -321806000.0,
@@ -32082,14 +32082,14 @@ null
 "earningsDate": "2027-02-25",
 "eps": -0.37,
 "exchange": "NMS",
-"forwardPe": 794.11,
+"forwardPe": 795.19,
 "industry": "Aerospace & Defense",
-"marketCap": 38253555712,
+"marketCap": 38305574912,
 "name": "Rocket Lab Corporation",
 "netMargin": -25.7,
 "opMargin": -27.6,
 "pe": null,
-"ps": 43.38,
+"ps": 43.44,
 "rating": "buy",
 "revGrowth": 72.7,
 "sector": "Industrials",
@@ -32097,7 +32097,7 @@ null
 "type": "EQUITY"
 },
 "RNR": {
-"_fetched": 1798043977.5070984,
+"_fetched": 1798129947.9013183,
 "_gate": {
 "bookValue": 259.602,
 "capexHist": null,
@@ -32130,9 +32130,9 @@ null
 "yearAgoEps": 27.9559
 },
 "0y": {
-"avg": 49.9259,
+"avg": 49.9182,
 "currency": null,
-"growth": 0.2769,
+"growth": 0.2767,
 "high": 52.97,
 "low": 46.6833,
 "methodology": null,
@@ -32152,15 +32152,15 @@ null
 },
 "0y": {
 "30daysAgo": 49.6912,
-"60daysAgo": 46.6241,
-"7daysAgo": 49.6912,
-"90daysAgo": 43.3914,
+"60daysAgo": 46.878,
+"7daysAgo": 49.9259,
+"90daysAgo": 43.6347,
 "currency": null,
-"current": 49.9259,
+"current": 49.9182,
 "methodology": null
 }
 },
-"ev": -6653099008.0,
+"ev": -6548843008.0,
 "fcf": 2405187072.0,
 "fcfHist": [
 3693107000.0,
@@ -32274,14 +32274,14 @@ null
 "earningsDate": "2027-02-02",
 "eps": 34.96,
 "exchange": "NYQ",
-"forwardPe": 7.72,
+"forwardPe": 7.79,
 "industry": "Insurance - Reinsurance",
-"marketCap": 13220687872,
+"marketCap": 13341510656,
 "name": "RenaissanceRe Holdings Ltd.",
 "netMargin": 16.2,
 "opMargin": 31.6,
-"pe": 9.36,
-"ps": 1.37,
+"pe": 9.44,
+"ps": 1.38,
 "rating": "hold",
 "revGrowth": -47.1,
 "sector": "Financial Services",
@@ -32289,7 +32289,7 @@ null
 "type": "EQUITY"
 },
 "RTX": {
-"_fetched": 1798043978.9880016,
+"_fetched": 1798129949.4440994,
 "_gate": {
 "bookValue": 51.318,
 "capexHist": [
@@ -32365,7 +32365,7 @@ null
 "methodology": null
 }
 },
-"ev": 310561275904.0,
+"ev": 314002341888.0,
 "fcf": 8301749760.0,
 "fcfHist": [
 7448000000.0,
@@ -32503,14 +32503,14 @@ null
 "earningsDate": "2027-01-26",
 "eps": 6.31,
 "exchange": "NYQ",
-"forwardPe": 25.72,
+"forwardPe": 26.08,
 "industry": "Aerospace & Defense",
-"marketCap": 280967020544,
+"marketCap": 284920872960,
 "name": "RTX Corporation",
 "netMargin": 8.8,
 "opMargin": 13.1,
-"pe": 33.0,
-"ps": 2.93,
+"pe": 33.46,
+"ps": 2.97,
 "rating": "buy",
 "revGrowth": 11.1,
 "sector": "Industrials",
@@ -32518,7 +32518,7 @@ null
 "type": "EQUITY"
 },
 "S": {
-"_fetched": 1798043980.6214075,
+"_fetched": 1798129950.9403398,
 "_gate": {
 "bookValue": 4.186,
 "capexHist": [
@@ -32594,7 +32594,7 @@ null
 "methodology": null
 }
 },
-"ev": 11573099520.0,
+"ev": 11677174784.0,
 "fcf": 300426752.0,
 "fcfHist": [
 51686000.0,
@@ -32732,14 +32732,14 @@ null
 "earningsDate": "2027-03-11",
 "eps": -1.01,
 "exchange": "NYQ",
-"forwardPe": 74.81,
+"forwardPe": 75.28,
 "industry": "Software - Infrastructure",
-"marketCap": 11961858048,
+"marketCap": 12036341760,
 "name": "SentinelOne, Inc.",
 "netMargin": -27.8,
 "opMargin": -22.3,
 "pe": null,
-"ps": 10.36,
+"ps": 10.43,
 "rating": "buy",
 "revGrowth": 21.5,
 "sector": "Technology",
@@ -32747,7 +32747,7 @@ null
 "type": "EQUITY"
 },
 "SANM": {
-"_fetched": 1798043982.1741977,
+"_fetched": 1798129952.340315,
 "_gate": {
 "bookValue": 48.962,
 "capexHist": [
@@ -32823,7 +32823,7 @@ null
 "methodology": null
 }
 },
-"ev": 10210051072.0,
+"ev": 10274446336.0,
 "fcf": -285216000.0,
 "fcfHist": [
 540402000.0,
@@ -32959,16 +32959,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-01",
-"eps": 6.62,
+"eps": 6.85,
 "exchange": "NMS",
-"forwardPe": 8.9,
+"forwardPe": 9.01,
 "industry": "Electronic Components",
-"marketCap": 9219554304,
+"marketCap": 9332509696,
 "name": "Sanmina Corporation",
 "netMargin": 2.6,
 "opMargin": 6.3,
-"pe": 26.39,
-"ps": 0.6347,
+"pe": 25.81,
+"ps": 0.6425,
 "rating": "none",
 "revGrowth": 84.0,
 "sector": "Technology",
@@ -32976,7 +32976,7 @@ null
 "type": "EQUITY"
 },
 "SCHD": {
-"_fetched": 1798043760.6436312,
+"_fetched": 1798129727.8340504,
 "_gate": {},
 "analysts": null,
 "beta": null,
@@ -32991,7 +32991,7 @@ null
 "name": "Schwab US Dividend Equity ETF",
 "netMargin": null,
 "opMargin": null,
-"pe": 18.55,
+"pe": 18.71,
 "ps": null,
 "rating": null,
 "revGrowth": null,
@@ -33000,7 +33000,7 @@ null
 "type": "ETF"
 },
 "SCHG": {
-"_fetched": 1798043761.1720448,
+"_fetched": 1798129728.3745656,
 "_gate": {},
 "analysts": null,
 "beta": null,
@@ -33015,7 +33015,7 @@ null
 "name": "Schwab U.S. Large-Cap Growth ET",
 "netMargin": null,
 "opMargin": null,
-"pe": 27.78,
+"pe": 28.26,
 "ps": null,
 "rating": null,
 "revGrowth": null,
@@ -33024,7 +33024,7 @@ null
 "type": "ETF"
 },
 "SEZL": {
-"_fetched": 1798043983.6570594,
+"_fetched": 1798129953.8921626,
 "_gate": {
 "bookValue": 8.219,
 "capexHist": [
@@ -33100,7 +33100,7 @@ null
 "methodology": null
 }
 },
-"ev": 5060936704.0,
+"ev": 4862627840.0,
 "fcf": 91929624.0,
 "fcfHist": [
 207212000.0,
@@ -33238,14 +33238,14 @@ null
 "earningsDate": "2027-02-24",
 "eps": 5.19,
 "exchange": "NCM",
-"forwardPe": 19.56,
+"forwardPe": 20.58,
 "industry": "Credit Services",
-"marketCap": 4709405696,
+"marketCap": 4956531200,
 "name": "Sezzle Inc.",
 "netMargin": 31.4,
 "opMargin": 60.0,
-"pe": 26.86,
-"ps": 8.1,
+"pe": 28.27,
+"ps": 8.52,
 "rating": "buy",
 "revGrowth": 42.6,
 "sector": "Financial Services",
@@ -33253,7 +33253,7 @@ null
 "type": "EQUITY"
 },
 "SHOP": {
-"_fetched": 1798043985.0412476,
+"_fetched": 1798129955.663268,
 "_gate": {
 "bookValue": 9.911,
 "capexHist": [
@@ -33312,7 +33312,7 @@ null
 "epsTrend": {
 "+1y": {
 "30daysAgo": 2.4599,
-"60daysAgo": 2.4554,
+"60daysAgo": 2.4564,
 "7daysAgo": 2.4659,
 "90daysAgo": 2.4504,
 "currency": null,
@@ -33321,7 +33321,7 @@ null
 },
 "0y": {
 "30daysAgo": 1.9057,
-"60daysAgo": 1.911,
+"60daysAgo": 1.9109,
 "7daysAgo": 1.9038,
 "90daysAgo": 1.9107,
 "currency": null,
@@ -33329,7 +33329,7 @@ null
 "methodology": null
 }
 },
-"ev": 221901733888.0,
+"ev": 225079443456.0,
 "fcf": 1640999936.0,
 "fcfHist": [
 2007000000.0,
@@ -33413,16 +33413,16 @@ null
 ],
 "revEst": {
 "+1y": {
-"avg": 19385411630.0,
+"avg": 19385407670.0,
 "currency": null,
 "growth": 0.2661,
 "high": 21263000000.0,
 "low": 18051000000.0,
 "numberOfAnalysts": 53.0,
-"yearAgoRevenue": 15311614870.0
+"yearAgoRevenue": 15311612320.0
 },
 "0y": {
-"avg": 15311614870.0,
+"avg": 15311612320.0,
 "currency": null,
 "growth": 0.325,
 "high": 15392000000.0,
@@ -33465,16 +33465,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-10",
-"eps": 1.65,
+"eps": 1.63,
 "exchange": "NMS",
-"forwardPe": 71.91,
+"forwardPe": 73.83,
 "industry": "Software - Application",
-"marketCap": 228113203200,
+"marketCap": 234224189440,
 "name": "Shopify Inc.",
 "netMargin": 15.0,
 "opMargin": 18.1,
-"pe": 107.46,
-"ps": 16.1,
+"pe": 111.69,
+"ps": 16.53,
 "rating": "buy",
 "revGrowth": 31.6,
 "sector": "Technology",
@@ -33482,7 +33482,7 @@ null
 "type": "EQUITY"
 },
 "SKHY": {
-"_fetched": 1798043986.724135,
+"_fetched": 1798129957.178998,
 "_gate": {
 "bookValue": 32.6665,
 "capexHist": [
@@ -33556,7 +33556,7 @@ null
 "methodology": null
 }
 },
-"ev": -94853237047296.0,
+"ev": -94837944614912.0,
 "fcf": null,
 "fcfHist": [
 24793783000000.0,
@@ -33686,15 +33686,15 @@ null,
 "currency": "USD",
 "dividendRate": 0.11,
 "earningsDate": "2027-01-27",
-"eps": 17.24,
+"eps": 18.07,
 "exchange": "NMS",
-"forwardPe": 3.13,
+"forwardPe": 3.18,
 "industry": "Semiconductors",
-"marketCap": 878575419392,
+"marketCap": 890774880256,
 "name": "SK hynix Inc.",
 "netMargin": 70.1,
 "opMargin": 74.5,
-"pe": 7.23,
+"pe": 6.99,
 "ps": 0.0033,
 "rating": "strong_buy",
 "revGrowth": 327.9,
@@ -33703,7 +33703,7 @@ null,
 "type": "EQUITY"
 },
 "SNEX": {
-"_fetched": 1798043988.1954799,
+"_fetched": 1798129958.5961797,
 "_gate": {
 "bookValue": 24.242,
 "capexHist": [
@@ -33778,7 +33778,7 @@ null
 "methodology": null
 }
 },
-"ev": -11294011392.0,
+"ev": -11241738240.0,
 "fcf": null,
 "fcfHist": [
 4322900000.0,
@@ -33907,14 +33907,14 @@ null
 "earningsDate": "2027-02-03",
 "eps": 4.15,
 "exchange": "NMS",
-"forwardPe": 8.76,
+"forwardPe": 8.77,
 "industry": "Capital Markets",
-"marketCap": 4527083008,
+"marketCap": 4533161472,
 "name": "StoneX Group Inc.",
 "netMargin": 0.3,
 "opMargin": 0.4,
-"pe": 8.97,
-"ps": 0.0282,
+"pe": 8.99,
+"ps": 0.0283,
 "rating": "none",
 "revGrowth": 14.3,
 "sector": "Financial Services",
@@ -33922,7 +33922,7 @@ null
 "type": "EQUITY"
 },
 "SNPS": {
-"_fetched": 1798043990.219292,
+"_fetched": 1798129960.1677504,
 "_gate": {
 "bookValue": 160.664,
 "capexHist": [
@@ -33982,7 +33982,7 @@ null
 "30daysAgo": 23.1442,
 "60daysAgo": 22.9146,
 "7daysAgo": 23.5163,
-"90daysAgo": 20.5937,
+"90daysAgo": 20.7131,
 "currency": null,
 "current": 23.5211,
 "methodology": null
@@ -33991,13 +33991,13 @@ null
 "30daysAgo": 18.6902,
 "60daysAgo": 18.7328,
 "7daysAgo": 19.2,
-"90daysAgo": 17.5457,
+"90daysAgo": 17.588,
 "currency": null,
 "current": 19.1954,
 "methodology": null
 }
 },
-"ev": 87543193600.0,
+"ev": 87602184192.0,
 "fcf": 3470326016.0,
 "fcfHist": [
 1349154000.0,
@@ -34130,16 +34130,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-24",
-"eps": 3.67,
+"eps": 4.11,
 "exchange": "NMS",
-"forwardPe": 17.9,
+"forwardPe": 18.15,
 "industry": "Software - Infrastructure",
-"marketCap": 80130605056,
+"marketCap": 81250443264,
 "name": "Synopsys, Inc.",
 "netMargin": 8.1,
 "opMargin": 14.5,
-"pe": 114.74,
-"ps": 8.2,
+"pe": 103.89,
+"ps": 8.31,
 "rating": "strong_buy",
 "revGrowth": 15.9,
 "sector": "Technology",
@@ -34147,7 +34147,7 @@ null
 "type": "EQUITY"
 },
 "SPAXX": {
-"_fetched": 1798043761.7821767,
+"_fetched": 1798129728.9225895,
 "_gate": {},
 "analysts": null,
 "beta": null,
@@ -34171,7 +34171,7 @@ null
 "type": "MONEYMARKET"
 },
 "SPMO": {
-"_fetched": 1798043762.318347,
+"_fetched": 1798129729.479703,
 "_gate": {},
 "analysts": null,
 "beta": null,
@@ -34186,7 +34186,7 @@ null
 "name": "Invesco S&P 500 Momentum ETF",
 "netMargin": null,
 "opMargin": null,
-"pe": 22.86,
+"pe": 23.17,
 "ps": null,
 "rating": null,
 "revGrowth": null,
@@ -34195,7 +34195,7 @@ null
 "type": "ETF"
 },
 "SPYM": {
-"_fetched": 1798043762.8679626,
+"_fetched": 1798129730.102655,
 "_gate": {},
 "analysts": null,
 "beta": null,
@@ -34210,7 +34210,7 @@ null
 "name": "State Street SPDR Portfolio S&P",
 "netMargin": null,
 "opMargin": null,
-"pe": 22.13,
+"pe": 22.45,
 "ps": null,
 "rating": null,
 "revGrowth": null,
@@ -34219,7 +34219,7 @@ null
 "type": "ETF"
 },
 "SSRM": {
-"_fetched": 1798043991.9403079,
+"_fetched": 1798129961.7815955,
 "_gate": {
 "bookValue": 16.332,
 "capexHist": [
@@ -34265,13 +34265,13 @@ null
 "yearAgoEps": 1.5878
 },
 "0y": {
-"avg": 3.5171,
+"avg": 3.7746,
 "currency": null,
-"growth": 0.7498,
-"high": 3.79,
+"growth": 0.8779,
+"high": 5.5772,
 "low": 3.37,
 "methodology": null,
-"numberOfAnalysts": 7.0,
+"numberOfAnalysts": 8.0,
 "yearAgoEps": 2.01
 }
 },
@@ -34287,15 +34287,15 @@ null
 },
 "0y": {
 "30daysAgo": 3.6894,
-"60daysAgo": 3.852,
+"60daysAgo": 3.8005,
 "7daysAgo": 3.5528,
 "90daysAgo": 4.0865,
 "currency": null,
-"current": 3.5171,
+"current": 3.7746,
 "methodology": null
 }
 },
-"ev": 3162892288.0,
+"ev": 3236730880.0,
 "fcf": 332291616.0,
 "fcfHist": [
 241649000.0,
@@ -34305,7 +34305,7 @@ null
 null
 ],
 "fcfTtm": 341680000.0,
-"forwardEps": 2.9235,
+"forwardEps": 3.1293,
 "grossMargin": 0.5529,
 "interest": [
 14575000.0,
@@ -34426,29 +34426,29 @@ null
 "2021-12-31"
 ]
 },
-"analysts": 4,
+"analysts": 5,
 "beta": 1.05,
 "currency": "USD",
 "dividendRate": 0.06,
 "earningsDate": "2027-02-16",
-"eps": 3.11,
+"eps": 3.15,
 "exchange": "NMS",
-"forwardPe": 8.2,
+"forwardPe": 7.72,
 "industry": "Gold",
-"marketCap": 4785545216,
+"marketCap": 4823462912,
 "name": "SSR Mining Inc.",
 "netMargin": 12.6,
 "opMargin": 36.7,
-"pe": 7.71,
-"ps": 2.4,
+"pe": 7.67,
+"ps": 2.42,
 "rating": "strong_buy",
 "revGrowth": 16.0,
 "sector": "Basic Materials",
-"targetPrice": 36.0,
+"targetPrice": 38.8,
 "type": "EQUITY"
 },
 "STLD": {
-"_fetched": 1798043993.486067,
+"_fetched": 1798129964.0656343,
 "_gate": {
 "bookValue": 69.092,
 "capexHist": [
@@ -34524,7 +34524,7 @@ null
 "methodology": null
 }
 },
-"ev": 34545647616.0,
+"ev": 35049099264.0,
 "fcf": 429926752.0,
 "fcfHist": [
 501509000.0,
@@ -34662,14 +34662,14 @@ null
 "earningsDate": "2027-01-27",
 "eps": 13.48,
 "exchange": "NMS",
-"forwardPe": 8.92,
+"forwardPe": 9.06,
 "industry": "Steel",
-"marketCap": 31243759616,
+"marketCap": 31742943232,
 "name": "Steel Dynamics, Inc.",
 "netMargin": 8.8,
 "opMargin": 11.5,
-"pe": 16.3,
-"ps": 1.41,
+"pe": 16.56,
+"ps": 1.43,
 "rating": "buy",
 "revGrowth": 34.8,
 "sector": "Basic Materials",
@@ -34677,7 +34677,7 @@ null
 "type": "EQUITY"
 },
 "STRL": {
-"_fetched": 1798043994.9998763,
+"_fetched": 1798129965.6410668,
 "_gate": {
 "bookValue": 49.279,
 "capexHist": [
@@ -34753,7 +34753,7 @@ null
 "methodology": null
 }
 },
-"ev": 9000827904.0,
+"ev": 9093251072.0,
 "fcf": 352616640.0,
 "fcfHist": [
 362676000.0,
@@ -34886,14 +34886,14 @@ null
 "earningsDate": "2027-02-24",
 "eps": 17.83,
 "exchange": "NMS",
-"forwardPe": 10.47,
+"forwardPe": 10.6,
 "industry": "Engineering & Construction",
-"marketCap": 8910095360,
+"marketCap": 9019599872,
 "name": "Sterling Infrastructure, Inc.",
 "netMargin": 12.9,
 "opMargin": 18.6,
-"pe": 16.38,
-"ps": 2.07,
+"pe": 16.58,
+"ps": 2.09,
 "rating": "strong_buy",
 "revGrowth": 127.0,
 "sector": "Industrials",
@@ -34901,7 +34901,7 @@ null
 "type": "EQUITY"
 },
 "SUNB": {
-"_fetched": 1798043996.751134,
+"_fetched": 1798129967.2905512,
 "_gate": {
 "bookValue": 19.125,
 "capexHist": [
@@ -34977,7 +34977,7 @@ null
 "methodology": null
 }
 },
-"ev": 44910460928.0,
+"ev": 45405970432.0,
 "fcf": 1221074944.0,
 "fcfHist": [
 1584000000.0,
@@ -35112,16 +35112,16 @@ null
 "currency": "USD",
 "dividendRate": 1.05,
 "earningsDate": "2027-03-10",
-"eps": 3.51,
+"eps": 3.53,
 "exchange": "NYQ",
-"forwardPe": 16.12,
+"forwardPe": 16.45,
 "industry": "Rental & Leasing Services",
-"marketCap": 33184811008,
+"marketCap": 33862971392,
 "name": "Sunbelt Rentals Holdings, Inc.",
 "netMargin": 12.3,
 "opMargin": 21.5,
-"pe": 23.07,
-"ps": 2.8,
+"pe": 23.41,
+"ps": 2.86,
 "rating": "buy",
 "revGrowth": 12.8,
 "sector": "Industrials",
@@ -35129,7 +35129,7 @@ null
 "type": "EQUITY"
 },
 "SYF": {
-"_fetched": 1798043998.460743,
+"_fetched": 1798129968.929243,
 "_gate": {
 "bookValue": 47.7,
 "capexHist": null,
@@ -35191,7 +35191,7 @@ null
 "methodology": null
 }
 },
-"ev": 22361970688.0,
+"ev": 22611093504.0,
 "fcf": null,
 "fcfHist": [
 9851000000.0,
@@ -35305,14 +35305,14 @@ null
 "earningsDate": "2027-01-26",
 "eps": 9.58,
 "exchange": "NYQ",
-"forwardPe": 6.02,
+"forwardPe": 6.12,
 "industry": "Credit Services",
-"marketCap": 19624734720,
+"marketCap": 19973507072,
 "name": "Synchrony Financial",
 "netMargin": 34.1,
 "opMargin": 48.0,
-"pe": 6.58,
-"ps": 2.01,
+"pe": 6.7,
+"ps": 2.04,
 "rating": "buy",
 "revGrowth": -4.7,
 "sector": "Financial Services",
@@ -35320,7 +35320,7 @@ null
 "type": "EQUITY"
 },
 "TEM": {
-"_fetched": 1798043999.9997606,
+"_fetched": 1798129970.4870074,
 "_gate": {
 "bookValue": 2.749,
 "capexHist": [
@@ -35396,7 +35396,7 @@ null
 "methodology": null
 }
 },
-"ev": 13247117312.0,
+"ev": 13048299520.0,
 "fcf": 41290500.0,
 "fcfHist": [
 -245355000.0,
@@ -35532,16 +35532,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-23",
-"eps": -1.02,
+"eps": -1.06,
 "exchange": "NMS",
-"forwardPe": 7049.46,
+"forwardPe": 7218.96,
 "industry": "Health Information Services",
-"marketCap": 13109444608,
+"marketCap": 13424643072,
 "name": "Tempus AI, Inc.",
 "netMargin": -12.5,
 "opMargin": -18.5,
 "pe": null,
-"ps": 8.69,
+"ps": 8.89,
 "rating": "buy",
 "revGrowth": 23.1,
 "sector": "Healthcare",
@@ -35549,7 +35549,7 @@ null
 "type": "EQUITY"
 },
 "TIGO": {
-"_fetched": 1798044001.7340293,
+"_fetched": 1798129972.0598054,
 "_gate": {
 "bookValue": 13.344,
 "capexHist": [
@@ -35625,7 +35625,7 @@ null
 "methodology": null
 }
 },
-"ev": 26026727424.0,
+"ev": 26073688064.0,
 "fcf": 1983000064.0,
 "fcfHist": [
 920000000.0,
@@ -35763,14 +35763,14 @@ null
 "earningsDate": "2027-02-26",
 "eps": 3.37,
 "exchange": "NMS",
-"forwardPe": 11.85,
+"forwardPe": 11.93,
 "industry": "Telecom Services",
-"marketCap": 14774412288,
+"marketCap": 14872522752,
 "name": "Millicom International Cellular",
 "netMargin": 7.0,
 "opMargin": 24.0,
-"pe": 26.14,
-"ps": 1.82,
+"pe": 26.31,
+"ps": 1.83,
 "rating": "buy",
 "revGrowth": 60.8,
 "sector": "Communication Services",
@@ -35778,7 +35778,7 @@ null
 "type": "EQUITY"
 },
 "TMO": {
-"_fetched": 1798044003.4804106,
+"_fetched": 1798129973.5436869,
 "_gate": {
 "bookValue": 147.797,
 "capexHist": [
@@ -35852,7 +35852,7 @@ null
 "methodology": null
 }
 },
-"ev": 301491912704.0,
+"ev": 302132920320.0,
 "fcf": 6441625088.0,
 "fcfHist": [
 6293000000.0,
@@ -35980,14 +35980,14 @@ null
 "earningsDate": "2027-01-28",
 "eps": 18.96,
 "exchange": "NYQ",
-"forwardPe": 25.79,
+"forwardPe": 26.13,
 "industry": "Diagnostics & Research",
-"marketCap": 265513517056,
+"marketCap": 268996378624,
 "name": "Thermo Fisher Scientific Inc",
 "netMargin": 14.9,
 "opMargin": 19.1,
-"pe": 37.8,
-"ps": 5.61,
+"pe": 38.29,
+"ps": 5.68,
 "rating": "strong_buy",
 "revGrowth": 9.1,
 "sector": "Healthcare",
@@ -35995,7 +35995,7 @@ null
 "type": "EQUITY"
 },
 "TMUS": {
-"_fetched": 1798044005.013801,
+"_fetched": 1798129975.166109,
 "_gate": {
 "bookValue": 52.978,
 "capexHist": [
@@ -36070,7 +36070,7 @@ null
 "methodology": null
 }
 },
-"ev": 292432740352.0,
+"ev": 292893523968.0,
 "fcf": 16360999936.0,
 "fcfHist": [
 15427000000.0,
@@ -36203,14 +36203,14 @@ null
 "earningsDate": "2027-01-28",
 "eps": 10.15,
 "exchange": "NMS",
-"forwardPe": 11.77,
+"forwardPe": 12.02,
 "industry": "Telecom Services",
-"marketCap": 179234226176,
+"marketCap": 182968139776,
 "name": "T-Mobile US, Inc.",
 "netMargin": 12.0,
 "opMargin": 22.7,
-"pe": 16.67,
-"ps": 1.91,
+"pe": 17.02,
+"ps": 1.95,
 "rating": "buy",
 "revGrowth": 7.4,
 "sector": "Communication Services",
@@ -36218,7 +36218,7 @@ null
 "type": "EQUITY"
 },
 "TOST": {
-"_fetched": 1798044006.5348575,
+"_fetched": 1798129976.8855672,
 "_gate": {
 "bookValue": 3.943,
 "capexHist": [
@@ -36294,7 +36294,7 @@ null
 "methodology": null
 }
 },
-"ev": 17410009088.0,
+"ev": 17898049536.0,
 "fcf": 481875008.0,
 "fcfHist": [
 608000000.0,
@@ -36432,14 +36432,14 @@ null
 "earningsDate": "2027-02-11",
 "eps": 0.9,
 "exchange": "NYQ",
-"forwardPe": 19.0,
+"forwardPe": 19.54,
 "industry": "Software - Infrastructure",
-"marketCap": 19396683776,
+"marketCap": 19951540224,
 "name": "Toast, Inc.",
 "netMargin": 7.7,
 "opMargin": 7.3,
-"pe": 37.09,
-"ps": 2.71,
+"pe": 38.16,
+"ps": 2.79,
 "rating": "buy",
 "revGrowth": 21.3,
 "sector": "Technology",
@@ -36447,7 +36447,7 @@ null
 "type": "EQUITY"
 },
 "TRXB": {
-"_fetched": 1798044008.0892813,
+"_fetched": 1798129978.6205018,
 "_gate": {
 "bookValue": -97.381,
 "capexHist": [
@@ -36504,7 +36504,7 @@ null
 "methodology": null
 }
 },
-"ev": 738881088.0,
+"ev": 745187136.0,
 "fcf": null,
 "fcfHist": [
 -41426000.0,
@@ -36595,11 +36595,11 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-02-25",
-"eps": -2.87,
+"eps": -2.72,
 "exchange": "NMS",
-"forwardPe": -11.28,
+"forwardPe": -11.51,
 "industry": "Biotechnology",
-"marketCap": 592470528,
+"marketCap": 604417792,
 "name": "TRex Bio, Inc.",
 "netMargin": 0.0,
 "opMargin": 0.0,
@@ -36612,7 +36612,7 @@ null
 "type": "EQUITY"
 },
 "TTMI": {
-"_fetched": 1798044010.792708,
+"_fetched": 1798129980.346913,
 "_gate": {
 "bookValue": 19.383,
 "capexHist": [
@@ -36688,7 +36688,7 @@ null
 "methodology": null
 }
 },
-"ev": 8236039680.0,
+"ev": 8226555904.0,
 "fcf": 27334624.0,
 "fcfHist": [
 -683000.0,
@@ -36821,14 +36821,14 @@ null
 "earningsDate": "2027-02-03",
 "eps": 2.5,
 "exchange": "NMS",
-"forwardPe": 8.22,
+"forwardPe": 8.37,
 "industry": "Electronic Components",
-"marketCap": 7216642560,
+"marketCap": 7348888576,
 "name": "TTM Technologies, Inc.",
 "netMargin": 7.0,
 "opMargin": 11.1,
-"pe": 27.39,
-"ps": 1.89,
+"pe": 27.9,
+"ps": 1.92,
 "rating": "none",
 "revGrowth": 59.9,
 "sector": "Technology",
@@ -36836,7 +36836,7 @@ null
 "type": "EQUITY"
 },
 "TTWO": {
-"_fetched": 1798044012.225755,
+"_fetched": 1798129981.9963217,
 "_gate": {
 "bookValue": 19.624,
 "capexHist": [
@@ -36912,7 +36912,7 @@ null
 "methodology": null
 }
 },
-"ev": 40962629632.0,
+"ev": 40796008448.0,
 "fcf": 787574976.0,
 "fcfHist": [
 461500000.0,
@@ -37050,14 +37050,14 @@ null
 "earningsDate": "2027-02-09",
 "eps": -1.29,
 "exchange": "NMS",
-"forwardPe": 20.06,
+"forwardPe": 20.26,
 "industry": "Electronic Gaming & Multimedia",
-"marketCap": 39221227520,
+"marketCap": 39616245760,
 "name": "Take-Two Interactive Software, ",
 "netMargin": -3.8,
 "opMargin": -1.8,
 "pe": null,
-"ps": 6.12,
+"ps": 6.18,
 "rating": "strong_buy",
 "revGrowth": -15.6,
 "sector": "Communication Services",
@@ -37065,7 +37065,7 @@ null
 "type": "EQUITY"
 },
 "TWLO": {
-"_fetched": 1798044013.8093343,
+"_fetched": 1798129983.5806723,
 "_gate": {
 "bookValue": 59.261,
 "capexHist": [
@@ -37139,7 +37139,7 @@ null
 "methodology": null
 }
 },
-"ev": 25264099328.0,
+"ev": 25135671296.0,
 "fcf": 1077864576.0,
 "fcfHist": [
 945427000.0,
@@ -37267,14 +37267,14 @@ null
 "earningsDate": "2027-02-11",
 "eps": 8.3,
 "exchange": "NYQ",
-"forwardPe": 25.36,
+"forwardPe": 25.66,
 "industry": "Software - Infrastructure",
-"marketCap": 26948478976,
+"marketCap": 27270326272,
 "name": "Twilio Inc.",
 "netMargin": 21.8,
 "opMargin": 7.7,
-"pe": 20.98,
-"ps": 4.62,
+"pe": 21.23,
+"ps": 4.68,
 "rating": "buy",
 "revGrowth": 19.9,
 "sector": "Technology",
@@ -37282,7 +37282,7 @@ null
 "type": "EQUITY"
 },
 "UHS": {
-"_fetched": 1798044015.3719401,
+"_fetched": 1798129985.422603,
 "_gate": {
 "bookValue": 131.771,
 "capexHist": [
@@ -37356,7 +37356,7 @@ null
 "methodology": null
 }
 },
-"ev": 17268115456.0,
+"ev": 17422622720.0,
 "fcf": 745047616.0,
 "fcfHist": [
 824550000.0,
@@ -37489,14 +37489,14 @@ null
 "earningsDate": "2027-02-24",
 "eps": 24.23,
 "exchange": "NYQ",
-"forwardPe": 8.62,
+"forwardPe": 8.77,
 "industry": "Medical Care Facilities",
-"marketCap": 11331234816,
+"marketCap": 11527828480,
 "name": "Universal Health Services, Inc.",
 "netMargin": 8.0,
 "opMargin": 10.8,
-"pe": 8.11,
-"ps": 0.6174,
+"pe": 8.25,
+"ps": 0.6281,
 "rating": "buy",
 "revGrowth": 5.3,
 "sector": "Healthcare",
@@ -37504,7 +37504,7 @@ null
 "type": "EQUITY"
 },
 "UNFI": {
-"_fetched": 1798044017.160766,
+"_fetched": 1798129986.920587,
 "_gate": {
 "bookValue": 27.953,
 "capexHist": [
@@ -37580,7 +37580,7 @@ null
 "methodology": null
 }
 },
-"ev": 6229341184.0,
+"ev": 6246156288.0,
 "fcf": 454000000.0,
 "fcfHist": [
 323000000.0,
@@ -37716,16 +37716,16 @@ null
 "currency": "USD",
 "dividendRate": 0.0,
 "earningsDate": "2027-03-11",
-"eps": 2.16,
+"eps": 2.21,
 "exchange": "NYQ",
-"forwardPe": 13.34,
+"forwardPe": 13.25,
 "industry": "Food Distribution",
-"marketCap": 3318579712,
+"marketCap": 3295158784,
 "name": "United Natural Foods, Inc.",
 "netMargin": 0.4,
 "opMargin": 1.1,
-"pe": 25.58,
-"ps": 0.1067,
+"pe": 24.83,
+"ps": 0.106,
 "rating": "buy",
 "revGrowth": -0.8,
 "sector": "Consumer Defensive",
@@ -37733,7 +37733,7 @@ null
 "type": "EQUITY"
 },
 "VG": {
-"_fetched": 1798044018.7291777,
+"_fetched": 1798129988.6669295,
 "_gate": {
 "bookValue": 4.396,
 "capexHist": [
@@ -37809,7 +37809,7 @@ null
 "methodology": null
 }
 },
-"ev": 74927022080.0,
+"ev": 74473848832.0,
 "fcf": -8146874880.0,
 "fcfHist": [
 -6799000000.0,
@@ -37945,16 +37945,16 @@ null
 "currency": "USD",
 "dividendRate": 0.16,
 "earningsDate": "2027-03-01",
-"eps": 2.14,
+"eps": 2.07,
 "exchange": "NYQ",
-"forwardPe": 6.7,
+"forwardPe": 6.79,
 "industry": "Oil & Gas Midstream",
-"marketCap": 28537552896,
+"marketCap": 28940376064,
 "name": "Venture Global, Inc.",
 "netMargin": 31.6,
 "opMargin": 40.0,
-"pe": 5.3,
-"ps": 1.55,
+"pe": 5.55,
+"ps": 1.57,
 "rating": "buy",
 "revGrowth": 42.9,
 "sector": "Energy",
@@ -37962,7 +37962,7 @@ null
 "type": "EQUITY"
 },
 "VOO": {
-"_fetched": 1798043763.4092093,
+"_fetched": 1798129730.6574805,
 "_gate": {},
 "analysts": null,
 "beta": null,
@@ -37977,7 +37977,7 @@ null
 "name": "Vanguard S&P 500 ETF",
 "netMargin": null,
 "opMargin": null,
-"pe": 22.14,
+"pe": 22.46,
 "ps": null,
 "rating": null,
 "revGrowth": null,
@@ -37986,7 +37986,7 @@ null
 "type": "ETF"
 },
 "VRT": {
-"_fetched": 1798044020.2374692,
+"_fetched": 1798129991.565508,
 "_gate": {
 "bookValue": 14.29,
 "capexHist": [
@@ -38062,7 +38062,7 @@ null
 "methodology": null
 }
 },
-"ev": 69614526464.0,
+"ev": 71639949312.0,
 "fcf": 2962249984.0,
 "fcfHist": [
 1887400000.0,
@@ -38200,14 +38200,14 @@ null
 "earningsDate": "2027-02-10",
 "eps": 5.35,
 "exchange": "NYQ",
-"forwardPe": 18.39,
+"forwardPe": 18.91,
 "industry": "Electrical Equipment & Parts",
-"marketCap": 69930819584,
+"marketCap": 71879188480,
 "name": "Vertiv Holdings, LLC",
 "netMargin": 16.0,
 "opMargin": 21.1,
-"pe": 33.95,
-"ps": 5.33,
+"pe": 34.89,
+"ps": 5.48,
 "rating": "strong_buy",
 "revGrowth": 61.2,
 "sector": "Industrials",
@@ -38215,7 +38215,7 @@ null
 "type": "EQUITY"
 },
 "VST": {
-"_fetched": 1798044021.6803586,
+"_fetched": 1798129993.1346557,
 "_gate": {
 "bookValue": 11.441,
 "capexHist": [
@@ -38291,7 +38291,7 @@ null
 "methodology": null
 }
 },
-"ev": 71962083328.0,
+"ev": 71860264960.0,
 "fcf": 904124992.0,
 "fcfHist": [
 1318000000.0,
@@ -38427,16 +38427,16 @@ null
 "currency": "USD",
 "dividendRate": 0.92,
 "earningsDate": "2027-02-25",
-"eps": 7.37,
+"eps": 7.4,
 "exchange": "NYQ",
-"forwardPe": 15.12,
+"forwardPe": 15.19,
 "industry": "Utilities - Independent Power Producers",
-"marketCap": 50467651584,
+"marketCap": 50705563648,
 "name": "Vistra Corp.",
 "netMargin": 13.1,
 "opMargin": 23.0,
-"pe": 20.18,
-"ps": 2.45,
+"pe": 20.19,
+"ps": 2.46,
 "rating": "strong_buy",
 "revGrowth": 27.7,
 "sector": "Utilities",
@@ -38444,7 +38444,7 @@ null
 "type": "EQUITY"
 },
 "VXF": {
-"_fetched": 1798043763.948195,
+"_fetched": 1798129731.260833,
 "_gate": {},
 "analysts": null,
 "beta": null,
@@ -38459,7 +38459,7 @@ null
 "name": "Vanguard Extended Market ETF",
 "netMargin": null,
 "opMargin": null,
-"pe": 16.96,
+"pe": 17.16,
 "ps": null,
 "rating": null,
 "revGrowth": null,
@@ -38468,7 +38468,7 @@ null
 "type": "ETF"
 },
 "W": {
-"_fetched": 1798044023.0929255,
+"_fetched": 1798129994.755153,
 "_gate": {
 "bookValue": -20.56,
 "capexHist": [
@@ -38544,7 +38544,7 @@ null
 "methodology": null
 }
 },
-"ev": 15939735552.0,
+"ev": 15884999680.0,
 "fcf": 501124992.0,
 "fcfHist": [
 329000000.0,
@@ -38682,14 +38682,14 @@ null
 "earningsDate": "2027-02-18",
 "eps": -1.26,
 "exchange": "NYQ",
-"forwardPe": 23.3,
+"forwardPe": 23.63,
 "industry": "Internet Retail",
-"marketCap": 13198211072,
+"marketCap": 13383629824,
 "name": "Wayfair Inc.",
 "netMargin": -1.2,
 "opMargin": 2.5,
 "pe": null,
-"ps": 0.9993,
+"ps": 1.01,
 "rating": "buy",
 "revGrowth": 9.7,
 "sector": "Consumer Cyclical",
@@ -38697,7 +38697,7 @@ null
 "type": "EQUITY"
 },
 "WAB": {
-"_fetched": 1798044024.5028014,
+"_fetched": 1798129996.181008,
 "_gate": {
 "bookValue": 67.458,
 "capexHist": [
@@ -38773,7 +38773,7 @@ null
 "methodology": null
 }
 },
-"ev": 54165782528.0,
+"ev": 54907469824.0,
 "fcf": 1239250048.0,
 "fcfHist": [
 1499000000.0,
@@ -38909,16 +38909,16 @@ null
 "currency": "USD",
 "dividendRate": 1.24,
 "earningsDate": "2027-02-10",
-"eps": 8.08,
+"eps": 8.05,
 "exchange": "NYQ",
-"forwardPe": 22.68,
+"forwardPe": 23.11,
 "industry": "Railroads",
-"marketCap": 47954563072,
+"marketCap": 48862375936,
 "name": "Westinghouse Air Brake Technolo",
 "netMargin": 11.2,
 "opMargin": 18.4,
-"pe": 35.37,
-"ps": 3.93,
+"pe": 36.17,
+"ps": 4.0,
 "rating": "buy",
 "revGrowth": 8.1,
 "sector": "Industrials",
@@ -38926,7 +38926,7 @@ null
 "type": "EQUITY"
 },
 "WQTM": {
-"_fetched": 1798043764.5078957,
+"_fetched": 1798129731.8038635,
 "_gate": {},
 "analysts": null,
 "beta": null,
@@ -38941,7 +38941,7 @@ null
 "name": "WisdomTree Quantum Computing Fu",
 "netMargin": null,
 "opMargin": null,
-"pe": 24.65,
+"pe": 25.1,
 "ps": null,
 "rating": null,
 "revGrowth": null,
@@ -38950,7 +38950,7 @@ null
 "type": "ETF"
 },
 "ZS": {
-"_fetched": 1798044026.4351308,
+"_fetched": 1798129997.935145,
 "_gate": {
 "bookValue": 17.02,
 "capexHist": [
@@ -39026,7 +39026,7 @@ null
 "methodology": null
 }
 },
-"ev": 44378656768.0,
+"ev": 45117235200.0,
 "fcf": 1077319808.0,
 "fcfHist": [
 779143000.0,
@@ -39164,14 +39164,14 @@ null
 "earningsDate": "2027-02-25",
 "eps": -0.49,
 "exchange": "NMS",
-"forwardPe": 50.54,
+"forwardPe": 51.16,
 "industry": "Software - Infrastructure",
-"marketCap": 47185719296,
+"marketCap": 47761453056,
 "name": "Zscaler, Inc.",
 "netMargin": -2.2,
 "opMargin": -2.9,
 "pe": null,
-"ps": 13.43,
+"ps": 13.59,
 "rating": "buy",
 "revGrowth": 20.5,
 "sector": "Technology",
