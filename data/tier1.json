@@ -783,7 +783,7 @@
     "note": "REBUILT Dec 24 from repo (Yahoo) data, Dec 23 price: company type STANDARD; G uses the one forward year available (17.5%); EV/EBITDA left out: industry multiple not verified; PEG $410.63 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
    "entry": "RSI(14, Dec 23 data) 57.4 (neutral); price above the 50-day average and below the 200-day average; 19.41% above the 52-week low; volume 0.45x the 30-day average; next earnings 2027-02-25 (71 days)",
-   "upgrade": "price $691.94 is 3.6% above the buy price $667.91 (needs a 3.6% fall); no failed gate or blocker",
+   "upgrade": "price $691.94 is 3.6% above the buy price $667.91 (needs a 3.5% fall); no failed gate or blocker",
    "tech": {
     "rsi": 57.4,
     "rsiWeekly": null,
@@ -897,7 +897,7 @@
     "note": "REBUILT Dec 24 from repo (Yahoo) data, Dec 23 price: company type STANDARD; G uses the one forward year available (16.1%); EV/EBITDA left out: industry multiple not verified; PEG $9.37 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
    "entry": "RSI(14, Dec 23 data) 61.2 (neutral); price above the 50-day average and above the 200-day average; 88.35% above the 52-week low; volume 0.72x the 30-day average; next earnings 2027-02-24 (70 days)",
-   "upgrade": "price $13.58 is 38.9% above the buy price $9.78 (needs a 38.9% fall); no failed gate or blocker",
+   "upgrade": "price $13.58 is 38.9% above the buy price $9.78 (needs a 28.0% fall); no failed gate or blocker",
    "tech": {
     "rsi": 61.2,
     "rsiWeekly": null,
@@ -1011,7 +1011,7 @@
     "note": "REBUILT Dec 24 from repo (Yahoo) data, Dec 23 price: company type CYCLICAL; G uses the one forward year available (12.7%); EV/EBITDA left out: industry multiple not verified; PEG $84.85 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
    "entry": "RSI(14, Dec 23 data) 63.1 (neutral); price above the 50-day average and above the 200-day average; 20.38% above the 52-week low; volume 1.01x the 30-day average; next earnings 2027-02-11 (57 days)",
-   "upgrade": "price $88.82 is 13.3% above the buy price $78.38 (needs a 13.3% fall)",
+   "upgrade": "price $88.82 is 45.5% above the buy price $61.05 (needs a 31.3% fall)",
    "tech": {
     "rsi": 63.1,
     "rsiWeekly": null,
