@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-29",
- "asOf": "2026-12-28",
+ "updated": "2026-12-30",
+ "asOf": "2026-12-29",
  "summary": {
   "screened": 174,
   "strict": 6,
   "approaching": 6,
-  "note": "Dec 28 closes. 6 Strict (DLO, NVDA, IESC, STRL, FIX, EXEL) and 6 Approaching. All 12 fair values rebuilt (Dec 21-24) from repo data and recomputed daily; not yet checked against filings. IESC estimate history missing (unverified). NVDA is Strict under Seth's Dec 18 rulings; caveats on its card."
+  "note": "Dec 29 closes. 6 Strict (DLO, NVDA, IESC, STRL, FIX, EXEL) and 6 Approaching. All 12 fair values rebuilt (Dec 21-24) from repo data and recomputed daily; not yet checked against filings. IESC estimate history missing (unverified). NVDA is Strict under Seth's Dec 18 rulings; caveats on its card."
  },
  "names": [
   {
    "symbol": "DLO",
    "rank": 1,
    "class": "strict",
-   "price": 12.82,
-   "priceDate": "2026-12-28",
+   "price": 12.68,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "pass",
@@ -29,7 +29,7 @@
     },
     "marginPs": {
      "result": "pass",
-     "detail": "P/S 2.49 (market value $3.7B / TTM revenue $1.47B) at a 17.4% TTM operating margin = 2.15, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 2.48 (market value $3.7B / TTM revenue $1.47B) at a 17.4% TTM operating margin = 2.14, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "pass",
@@ -40,16 +40,16 @@
      "detail": "none found: Q3 revenue $398.0M vs $282.5M; Q3 operating margin 19.1% vs 19.7%; guidance updated at Q2, not cut at Q3; shares falling (buybacks $120M); no leadership 6-K since August; the 20-F lists only private class actions (not counted); no US government action found. The Nov 17 drop of 6.6% has no cause in the sources I could reach."
     }
    },
-   "reason": "dLocal: payments platform for emerging markets (Uruguay-based foreign filer, IFRS, reported in USD); valued as a software company by its Yahoo industry. Revenue +31.2% next yr (10 analysts); net cash; P/S 2.43 at a 17.4% margin = 2.10. Strict by the rules, with caveats: the stock fell 6.6% on Nov 17 on 3.4x its usual volume and no cause was found; TTM free cash flow is inflated by merchant payables (rule applied literally); only 4 analysts cover next-year EPS. Added to the watchlist by the Nov 18 sweep; its numbers come from the Q3 6-K, checked by the sweep session, and I re-checked the price only. Check before acting. Rebuilt Dec 29: fair value $35.99, buy at or below $24.94 (carried figures were from Nov 17-18).",
+   "reason": "dLocal: payments platform for emerging markets (Uruguay-based foreign filer, IFRS, reported in USD); valued as a software company by its Yahoo industry. Revenue +31.2% next yr (10 analysts); net cash; P/S 2.43 at a 17.4% margin = 2.10. Strict by the rules, with caveats: the stock fell 6.6% on Nov 17 on 3.4x its usual volume and no cause was found; TTM free cash flow is inflated by merchant payables (rule applied literally); only 4 analysts cover next-year EPS. Added to the watchlist by the Nov 18 sweep; its numbers come from the Q3 6-K, checked by the sweep session, and I re-checked the price only. Check before acting. Rebuilt Dec 30: fair value $35.82, buy at or below $24.76 (carried figures were from Nov 17-18).",
    "revGrowth": 31.0,
    "fwdPE": 11.1,
    "fcfYield": 13.1,
    "roic": null,
-   "fairValue": 35.99,
-   "buyBelow": 24.94,
-   "discountPct": 64.4,
+   "fairValue": 35.82,
+   "buyBelow": 24.76,
+   "discountPct": 64.6,
    "rewardRisk": null,
-   "impliedReturnPct": 41.1,
+   "impliedReturnPct": 41.4,
    "spreadPct": 79.9,
    "strictChecks": {
     "allMethods": true
@@ -65,22 +65,22 @@
      },
      {
       "name": "FCF yield",
-      "assumption": "4%-6% rule: yield 4.00% on forward SBC-adjusted FCF $2.06/share (TTM FCF less SBC $1.57/share x (1 + F of 31.0%)); shares 286M (market cap / price)",
-      "value": 51.4,
+      "assumption": "4%-6% rule: yield 4.00% on forward SBC-adjusted FCF $2.04/share (TTM FCF less SBC $1.56/share x (1 + F of 31.0%)); shares 288M (market cap / price)",
+      "value": 51.03,
       "weight": 0,
       "trimmed": true
      },
      {
       "name": "DCF",
-      "assumption": "year 1 $2.06/share, grown 16.3%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
-      "value": 44.87,
+      "assumption": "year 1 $2.04/share, grown 16.3%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
+      "value": 44.54,
       "weight": 41.7,
       "trimmed": false
      },
      {
       "name": "Forward P/S",
-      "assumption": "3.48x (3 x 17.4% TTM margin / 15; no consensus margin) on next-year revenue $7.17/share",
-      "value": 24.94,
+      "assumption": "3.48x (3 x 17.4% TTM margin / 15; no consensus margin) on next-year revenue $7.11/share",
+      "value": 24.76,
       "weight": 16.7,
       "trimmed": false
      },
@@ -92,23 +92,23 @@
       "trimmed": true
      }
     ],
-    "composite": 35.99,
+    "composite": 35.82,
     "spreadPct": 79.9,
     "low": 18.17,
-    "high": 51.4,
+    "high": 51.03,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type SOFTWARE; G uses the one forward year available (32.6%); EV/EBITDA left out: industry multiple not verified; PEG $18.17 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type SOFTWARE; G uses the one forward year available (32.6%); EV/EBITDA left out: industry multiple not verified; PEG $18.17 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 50.6 (neutral); price below the 50-day average and below the 200-day average; 22.56% above the 52-week low; volume 0.57x the 30-day average; next earnings 2027-03-17 (78 days)",
+   "entry": "RSI(14, Dec 29 data) 48.3 (neutral); price below the 50-day average and below the 200-day average; 21.22% above the 52-week low; volume 0.68x the 30-day average; next earnings 2027-03-17 (77 days)",
    "upgrade": "Nothing required under the rules: no failed gate, no failed blocker, and the price is at or below the buy price. Only 4 analysts cover next-year EPS; free cash flow includes merchant payables.",
    "tech": {
-    "rsi": 50.6,
+    "rsi": 48.3,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 22.56,
-    "volVsAvg": 0.57,
+    "fromLowPct": 21.22,
+    "volVsAvg": 0.68,
     "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
    },
    "sources": [
@@ -134,8 +134,8 @@
    "symbol": "NVDA",
    "rank": 2,
    "class": "strict",
-   "price": 141.85,
-   "priceDate": "2026-12-28",
+   "price": 140.11,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "pass",
@@ -151,7 +151,7 @@
     },
     "marginPs": {
      "result": "pass",
-     "detail": "P/S 9.40 (market value $3,401.0B / TTM revenue $361.81B) at a 66.1% TTM operating margin = 2.13, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 9.30 (market value $3,364.1B / TTM revenue $361.81B) at a 66.1% TTM operating margin = 2.11, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "pass",
@@ -162,16 +162,16 @@
      "detail": "Seth's rulings of Dec 18: (1) a reinstated CEO clears red flag 7 (news reports Huang reinstated as President and CEO; not verified from an 8-K); (2) a late 10-Q no longer stands for 12 months once it is filed (10-Q due Dec 4 reported filed Dec 9). Not red flags under the rules as written: material weaknesses in internal control disclosed in the 10-Q (no restatement), a December 2025 DOJ grand jury subpoena about Megaspeed and reported SEC/DOJ/Commerce investigations of export compliance (not stated as accounting investigations), private securities class actions. Check these before acting."
     }
    },
-   "reason": "AI and graphics chips. revenue 67% next yr, 57 analysts; P/S 12.4 at 65.2% margin = 2.9. Red flag 7 (CEO resigned Nov 12) is kept literally, because the rule asks for a named successor; news reports of Nov 23 say the board reinstated Jensen Huang effective immediately, which the rule does not cover. RULE GAP: capped at Approaching until Seth rules. Closed $137.77 on Dec 17 (+11.8% on the day, +3.4% the day before, after a Dec 15 52-week low of $118.25). Strict under Seth's Dec 18 rulings, with caveats: reinstatement of the CEO and the filing date of the late 10-Q come from news reports; Q3 revenue not verified from the filing; fair value and buy price carried from Nov 17-18 (stale). Rebuilt Dec 29: fair value $310.29, buy at or below $242.45 (carried figures were from Nov 17-18).",
+   "reason": "AI and graphics chips. revenue 67% next yr, 57 analysts; P/S 12.4 at 65.2% margin = 2.9. Red flag 7 (CEO resigned Nov 12) is kept literally, because the rule asks for a named successor; news reports of Nov 23 say the board reinstated Jensen Huang effective immediately, which the rule does not cover. RULE GAP: capped at Approaching until Seth rules. Closed $137.77 on Dec 17 (+11.8% on the day, +3.4% the day before, after a Dec 15 52-week low of $118.25). Strict under Seth's Dec 18 rulings, with caveats: reinstatement of the CEO and the filing date of the late 10-Q come from news reports; Q3 revenue not verified from the filing; fair value and buy price carried from Nov 17-18 (stale). Rebuilt Dec 30: fair value $309.93, buy at or below $242.11 (carried figures were from Nov 17-18).",
    "revGrowth": 71.7,
    "fwdPE": 9.86,
    "fcfYield": 3.4,
    "roic": null,
-   "fairValue": 310.29,
-   "buyBelow": 242.45,
-   "discountPct": 54.3,
+   "fairValue": 309.93,
+   "buyBelow": 242.11,
+   "discountPct": 54.8,
    "rewardRisk": null,
-   "impliedReturnPct": 29.8,
+   "impliedReturnPct": 30.3,
    "spreadPct": 65.3,
    "strictChecks": {
     "allMethods": true
@@ -187,22 +187,22 @@
      },
      {
       "name": "FCF yield",
-      "assumption": "4%-6% rule: yield 4.00% on forward SBC-adjusted FCF $8.58/share (TTM FCF less SBC $5.00/share x (1 + F of 71.7%)); shares 23,976M (market cap / price)",
-      "value": 214.39,
+      "assumption": "4%-6% rule: yield 4.00% on forward SBC-adjusted FCF $8.56/share (TTM FCF less SBC $4.99/share x (1 + F of 71.7%)); shares 24,010M (market cap / price)",
+      "value": 214.09,
       "weight": 0,
       "trimmed": true
      },
      {
       "name": "DCF",
-      "assumption": "year 1 $8.58/share, grown 25.0%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
-      "value": 242.45,
+      "assumption": "year 1 $8.56/share, grown 25.0%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
+      "value": 242.11,
       "weight": 50.0,
       "trimmed": false
      },
      {
       "name": "Forward P/S",
-      "assumption": "13.22x (3 x 66.1% TTM margin / 15; no consensus margin) on next-year revenue $30.32/share",
-      "value": 400.78,
+      "assumption": "13.22x (3 x 66.1% TTM margin / 15; no consensus margin) on next-year revenue $30.27/share",
+      "value": 400.21,
       "weight": 33.3,
       "trimmed": false
      },
@@ -214,23 +214,23 @@
       "trimmed": false
      }
     ],
-    "composite": 310.29,
+    "composite": 309.93,
     "spreadPct": 65.3,
-    "low": 214.39,
+    "low": 214.09,
     "high": 499.22,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type STANDARD; G uses the one forward year available (72.4%); EV/EBITDA left out: industry multiple not verified; PEG $332.81 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type STANDARD; G uses the one forward year available (72.4%); EV/EBITDA left out: industry multiple not verified; PEG $332.81 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 47.5 (neutral); price below the 50-day average and below the 200-day average; 19.96% above the 52-week low; volume 0.53x the 30-day average; next earnings 2027-02-24 (57 days)",
+   "entry": "RSI(14, Dec 29 data) 46.2 (neutral); price below the 50-day average and below the 200-day average; 18.49% above the 52-week low; volume 0.52x the 30-day average; next earnings 2027-02-24 (56 days)",
    "upgrade": "Nothing required under the rules: no failed gate, no failed blocker, and the price is at or below the buy price. Caveats: the CEO reinstatement, the Dec 9 filing date and the Q3 filing are not verified from filings; material weaknesses, the Megaspeed DOJ subpoena and export-compliance investigations are disclosed but are not red flags as written.",
    "tech": {
-    "rsi": 47.5,
+    "rsi": 46.2,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 19.96,
-    "volVsAvg": 0.53,
+    "fromLowPct": 18.49,
+    "volVsAvg": 0.52,
     "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
    },
    "sources": [
@@ -252,8 +252,8 @@
    "symbol": "IESC",
    "rank": 3,
    "class": "strict",
-   "price": 175.27,
-   "priceDate": "2026-12-28",
+   "price": 172.72,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "unverified",
@@ -269,7 +269,7 @@
     },
     "marginPs": {
      "result": "pass",
-     "detail": "P/S 1.57 (market value $7.0B / TTM revenue $4.48B) at a 13.5% TTM operating margin = 1.74, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 1.54 (market value $6.9B / TTM revenue $4.48B) at a 13.5% TTM operating margin = 1.71, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "unverified",
@@ -280,17 +280,17 @@
      "detail": "none found (Nov 17 check). Fiscal Q3 report Jul 31: revenue +40%; next report about Nov 20. Aug 10 agreement to acquire DBM Global (~$650M): IES is the buyer, so rule 5 is not triggered. No government suit found. Quarterly operating margin 14.4% vs 12.6% a year ago."
     }
    },
-   "reason": "electrical contractor and data-center infrastructure. revenue 48% next yr; fewer than 3 analysts (1.0); P/S 1.8 at 12.4% margin = 2.1. Gates 1 and 2 UNVERIFIED: only 1 analyst on the revenue estimate (needs 3). Second source (stockanalysis.com) shows next fiscal year revenue +14.9% and EPS +15.3% but does not state the analyst count (1 price target). It stays eligible under the rules; check before acting. Dec 28 close $175.27, at or below the buy price $335.56 (47.8% below). Rebuilt Dec 29: fair value $361.25, buy at or below $335.56 (carried figures were from Nov 17-18).",
+   "reason": "electrical contractor and data-center infrastructure. revenue 48% next yr; fewer than 3 analysts (1.0); P/S 1.8 at 12.4% margin = 2.1. Gates 1 and 2 UNVERIFIED: only 1 analyst on the revenue estimate (needs 3). Second source (stockanalysis.com) shows next fiscal year revenue +14.9% and EPS +15.3% but does not state the analyst count (1 price target). It stays eligible under the rules; check before acting. Dec 29 close $172.72, at or below the buy price $335.56 (48.5% below). Rebuilt Dec 30: fair value $362.01, buy at or below $335.56 (carried figures were from Nov 17-18).",
    "revGrowth": 10.8,
    "fwdPE": null,
    "fcfYield": null,
    "roic": null,
-   "fairValue": 361.25,
+   "fairValue": 362.01,
    "buyBelow": 335.56,
-   "discountPct": 51.5,
+   "discountPct": 52.3,
    "rewardRisk": null,
-   "impliedReturnPct": 27.3,
-   "spreadPct": 232.3,
+   "impliedReturnPct": 28.0,
+   "spreadPct": 234.1,
    "strictChecks": {
     "allMethods": true
    },
@@ -305,8 +305,8 @@
      },
      {
       "name": "Forward P/S",
-      "assumption": "2.70x (3 x 13.5% TTM margin / 15; no consensus margin) on next-year revenue $195.12/share",
-      "value": 526.83,
+      "assumption": "2.70x (3 x 13.5% TTM margin / 15; no consensus margin) on next-year revenue $196.23/share",
+      "value": 529.83,
       "weight": 25.0,
       "trimmed": false
      },
@@ -318,23 +318,23 @@
       "trimmed": false
      }
     ],
-    "composite": 361.25,
-    "spreadPct": 232.3,
+    "composite": 362.01,
+    "spreadPct": 234.1,
     "low": 158.56,
-    "high": 526.83,
+    "high": 529.83,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type STANDARD; G uses the one forward year available (21.5%); EV/EBITDA left out: industry multiple not verified; PEG $158.56 does not set the buy price; only 3 methods apply (FCF yield and DCF unverified: no free cash flow in the data), all kept; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type STANDARD; G uses the one forward year available (21.5%); EV/EBITDA left out: industry multiple not verified; PEG $158.56 does not set the buy price; only 3 methods apply (FCF yield and DCF unverified: no free cash flow in the data), all kept; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 43.6 (neutral); price below the 50-day average and below the 200-day average; 22.86% above the 52-week low; volume 0.44x the 30-day average; next earnings 2027-01-29 (31 days)",
+   "entry": "RSI(14, Dec 29 data) 42.0 (neutral); price below the 50-day average and below the 200-day average; 21.07% above the 52-week low; volume 0.51x the 30-day average; next earnings 2027-01-29 (30 days)",
    "upgrade": "Nothing required under the rules: no failed gate, no failed blocker, and the price is at or below the buy price. Gates 1 and 2 and the estimates check are UNVERIFIED (revenue consensus from 2 analysts, EPS from 1; 90-day history missing): check them before acting. The rebuilt fair value rests on only 3 methods and a one-analyst EPS estimate.",
    "tech": {
-    "rsi": 43.6,
+    "rsi": 42.0,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 22.86,
-    "volVsAvg": 0.44,
+    "fromLowPct": 21.07,
+    "volVsAvg": 0.51,
     "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
    },
    "sources": [
@@ -352,8 +352,8 @@
    "symbol": "STRL",
    "rank": 4,
    "class": "strict",
-   "price": 290.32,
-   "priceDate": "2026-12-28",
+   "price": 282.55,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "pass",
@@ -369,7 +369,7 @@
     },
     "marginPs": {
      "result": "pass",
-     "detail": "P/S 2.05 (market value $8.9B / TTM revenue $4.31B) at a 18.6% TTM operating margin = 1.66, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 2.00 (market value $8.6B / TTM revenue $4.31B) at a 18.6% TTM operating margin = 1.62, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "pass",
@@ -380,16 +380,16 @@
      "detail": "none found (Nov 17 check). Q3 report early Nov: 2026 revenue guidance raised to $4.63-4.73B from $4.0-4.15B and adjusted EPS guidance to $21.70-21.96. No government suit, no CEO/CFO change found. Quarterly operating margin 19.9% vs 19.2% a year ago."
     }
    },
-   "reason": "builds data-center sites, roads and electrical systems. revenue 26% next yr, 8 analysts; P/S 1.9 at 18.6% margin = 1.6. Analysis only, no new capital. Rebuilt Dec 29: fair value $547.06, buy at or below $438.83 (carried figures were from Nov 17-18).",
+   "reason": "builds data-center sites, roads and electrical systems. revenue 26% next yr, 8 analysts; P/S 1.9 at 18.6% margin = 1.6. Analysis only, no new capital. Rebuilt Dec 30: fair value $546.68, buy at or below $437.99 (carried figures were from Nov 17-18).",
    "revGrowth": 22.2,
    "fwdPE": 9.86,
    "fcfYield": 5.6,
    "roic": null,
-   "fairValue": 547.06,
-   "buyBelow": 438.83,
-   "discountPct": 46.9,
+   "fairValue": 546.68,
+   "buyBelow": 437.99,
+   "discountPct": 48.3,
    "rewardRisk": null,
-   "impliedReturnPct": 23.5,
+   "impliedReturnPct": 24.6,
    "spreadPct": 91.5,
    "strictChecks": {
     "allMethods": true
@@ -405,22 +405,22 @@
      },
      {
       "name": "FCF yield",
-      "assumption": "4%-6% rule: yield 4.00% on forward SBC-adjusted FCF $17.55/share (TTM FCF less SBC $14.37/share x (1 + F of 22.2%)); shares 31M (market cap / price)",
-      "value": 438.83,
+      "assumption": "4%-6% rule: yield 4.00% on forward SBC-adjusted FCF $17.52/share (TTM FCF less SBC $14.34/share x (1 + F of 22.2%)); shares 31M (market cap / price)",
+      "value": 437.99,
       "weight": 45.5,
       "trimmed": false
      },
      {
       "name": "DCF",
-      "assumption": "year 1 $17.55/share, grown 13.1%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
-      "value": 347.04,
+      "assumption": "year 1 $17.52/share, grown 13.1%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
+      "value": 346.38,
       "weight": 0,
       "trimmed": true
      },
      {
       "name": "Forward P/S",
-      "assumption": "3.72x (3 x 18.6% TTM margin / 15; no consensus margin) on next-year revenue $187.79/share",
-      "value": 698.58,
+      "assumption": "3.72x (3 x 18.6% TTM margin / 15; no consensus margin) on next-year revenue $187.43/share",
+      "value": 697.25,
       "weight": 0,
       "trimmed": true
      },
@@ -432,23 +432,23 @@
       "trimmed": false
      }
     ],
-    "composite": 547.06,
+    "composite": 546.68,
     "spreadPct": 91.5,
-    "low": 347.04,
-    "high": 698.58,
+    "low": 346.38,
+    "high": 697.25,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type STANDARD; G uses the one forward year available (26.2%); EV/EBITDA left out: industry multiple not verified; PEG $361.62 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type STANDARD; G uses the one forward year available (26.2%); EV/EBITDA left out: industry multiple not verified; PEG $361.62 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 46.0 (neutral); price below the 50-day average and below the 200-day average; 23.02% above the 52-week low; volume 0.77x the 30-day average; next earnings 2027-02-24 (57 days)",
+   "entry": "RSI(14, Dec 29 data) 43.6 (neutral); price below the 50-day average and below the 200-day average; 19.72% above the 52-week low; volume 0.72x the 30-day average; next earnings 2027-02-24 (56 days)",
    "upgrade": "Nothing required under the rules: no failed gate, no failed blocker, and the price is at or below the buy price.",
    "tech": {
-    "rsi": 46.0,
+    "rsi": 43.6,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 23.02,
-    "volVsAvg": 0.77,
+    "fromLowPct": 19.72,
+    "volVsAvg": 0.72,
     "staging": "Analysis only, no new capital."
    },
    "sources": [
@@ -466,8 +466,8 @@
    "symbol": "FIX",
    "rank": 5,
    "class": "strict",
-   "price": 1186.03,
-   "priceDate": "2026-12-28",
+   "price": 1183.71,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "pass",
@@ -483,7 +483,7 @@
     },
     "marginPs": {
      "result": "pass",
-     "detail": "P/S 3.31 (market value $41.5B / TTM revenue $12.54B) at a 16.8% TTM operating margin = 2.95, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 3.28 (market value $41.1B / TTM revenue $12.54B) at a 16.8% TTM operating margin = 2.93, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "pass",
@@ -494,17 +494,17 @@
      "detail": "none found (Nov 17 check). Q3 report Oct 22: revenue +54% to $3.77B, record $17.8B backlog, guidance raised. CFO Bill George retires after the 2026 annual report; successor already named, so rule 7 is not triggered. No government suit found. Quarterly operating margin 16.5% vs 15.4% a year ago."
     }
    },
-   "reason": "installs heating, cooling and electrical systems, mostly for data centers and factories. revenue 27% next yr, 12 analysts; P/S 3.0 at 16.8% margin = 2.6. Dec 28 close $1186.03, at or below the buy price $1673.4 (29.1% below). Rebuilt Dec 29: fair value $1,848.15, buy at or below $1,673.40 (carried figures were from Nov 17-18).",
+   "reason": "installs heating, cooling and electrical systems, mostly for data centers and factories. revenue 27% next yr, 12 analysts; P/S 3.0 at 16.8% margin = 2.6. Dec 29 close $1183.71, at or below the buy price $1684.05 (29.7% below). Rebuilt Dec 30: fair value $1,853.89, buy at or below $1,684.05 (carried figures were from Nov 17-18).",
    "revGrowth": 26.8,
    "fwdPE": 15.75,
    "fcfYield": 6.6,
    "roic": null,
-   "fairValue": 1848.15,
-   "buyBelow": 1673.4,
-   "discountPct": 35.8,
+   "fairValue": 1853.89,
+   "buyBelow": 1684.05,
+   "discountPct": 36.1,
    "rewardRisk": null,
-   "impliedReturnPct": 15.9,
-   "spreadPct": 13.1,
+   "impliedReturnPct": 16.1,
+   "spreadPct": 13.0,
    "strictChecks": {
     "allMethods": true
    },
@@ -519,22 +519,22 @@
      },
      {
       "name": "FCF yield",
-      "assumption": "4%-6% rule: yield 4.00% on forward SBC-adjusted FCF $87.18/share (TTM FCF less SBC $68.74/share x (1 + F of 26.8%)); shares 35M (market cap / price)",
-      "value": 2179.46,
+      "assumption": "4%-6% rule: yield 4.00% on forward SBC-adjusted FCF $87.73/share (TTM FCF less SBC $69.18/share x (1 + F of 26.8%)); shares 35M (market cap / price)",
+      "value": 2193.33,
       "weight": 0,
       "trimmed": true
      },
      {
       "name": "DCF",
-      "assumption": "year 1 $87.18/share, grown 16.1%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
-      "value": 1890.74,
+      "assumption": "year 1 $87.73/share, grown 16.1%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
+      "value": 1902.77,
       "weight": 30.0,
       "trimmed": false
      },
      {
       "name": "Forward P/S",
-      "assumption": "3.36x (3 x 16.8% TTM margin / 15; no consensus margin) on next-year revenue $498.04/share",
-      "value": 1673.4,
+      "assumption": "3.36x (3 x 16.8% TTM margin / 15; no consensus margin) on next-year revenue $501.20/share",
+      "value": 1684.05,
       "weight": 20.0,
       "trimmed": false
      },
@@ -546,23 +546,23 @@
       "trimmed": true
      }
     ],
-    "composite": 1848.15,
-    "spreadPct": 13.1,
+    "composite": 1853.89,
+    "spreadPct": 13.0,
     "low": 1084.75,
-    "high": 2179.46,
+    "high": 2193.33,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type STANDARD; G uses the one forward year available (32.2%); EV/EBITDA left out: industry multiple not verified; PEG $1,084.75 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type STANDARD; G uses the one forward year available (32.2%); EV/EBITDA left out: industry multiple not verified; PEG $1,084.75 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 50.9 (neutral); price above the 50-day average and below the 200-day average; 27.5% above the 52-week low; volume 0.51x the 30-day average; next earnings 2027-02-18 (51 days)",
+   "entry": "RSI(14, Dec 29 data) 50.6 (neutral); price above the 50-day average and below the 200-day average; 27.25% above the 52-week low; volume 0.55x the 30-day average; next earnings 2027-02-18 (50 days)",
    "upgrade": "Nothing required under the rules: no failed gate, no failed blocker, and the price is at or below the buy price.",
    "tech": {
-    "rsi": 50.9,
+    "rsi": 50.6,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 27.5,
-    "volVsAvg": 0.51,
+    "fromLowPct": 27.25,
+    "volVsAvg": 0.55,
     "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
    },
    "sources": [
@@ -580,8 +580,8 @@
    "symbol": "EXEL",
    "rank": 6,
    "class": "strict",
-   "price": 67.4,
-   "priceDate": "2026-12-28",
+   "price": 67.35,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "pass",
@@ -597,7 +597,7 @@
     },
     "marginPs": {
      "result": "pass",
-     "detail": "P/S 6.59 (market value $16.5B / TTM revenue $2.50B) at a 40.2% TTM operating margin = 2.46, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 6.56 (market value $16.4B / TTM revenue $2.50B) at a 40.2% TTM operating margin = 2.45, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "pass",
@@ -608,16 +608,16 @@
      "detail": "none found (Nov 17 check). Q3 report Oct 29: 2026 revenue guidance kept (the cut was at the Q2 report, not the latest). FDA decision on zanzalintinib due Dec 3, 2026. Law-firm investigations and the CABOMETYX patent case are private and do not count. No government suit found. Quarterly operating margin 40.8% vs 42.9% a year ago."
     }
    },
-   "reason": "cancer drug maker (CABOMETYX). revenue 13% next yr, 15 analysts; P/S 6.6 at 40.2% margin = 2.5. Rebuilt Dec 29: fair value $83.67, buy at or below $78.23 (carried figures were from Nov 17-18).",
+   "reason": "cancer drug maker (CABOMETYX). revenue 13% next yr, 15 analysts; P/S 6.6 at 40.2% margin = 2.5. Rebuilt Dec 30: fair value $83.82, buy at or below $78.51 (carried figures were from Nov 17-18).",
    "revGrowth": 12.7,
    "fwdPE": 15.7,
    "fcfYield": 6.9,
    "roic": null,
-   "fairValue": 83.67,
-   "buyBelow": 78.23,
-   "discountPct": 19.4,
+   "fairValue": 83.82,
+   "buyBelow": 78.51,
+   "discountPct": 19.7,
    "rewardRisk": null,
-   "impliedReturnPct": 7.5,
+   "impliedReturnPct": 7.6,
    "spreadPct": 21.2,
    "strictChecks": {
     "allMethods": true
@@ -633,22 +633,22 @@
      },
      {
       "name": "FCF yield",
-      "assumption": "4%-6% rule: yield 4.56% on forward SBC-adjusted FCF $4.77/share (TTM FCF less SBC $4.23/share x (1 + F of 12.7%)); shares 244M (market cap / price)",
-      "value": 104.72,
+      "assumption": "4%-6% rule: yield 4.56% on forward SBC-adjusted FCF $4.79/share (TTM FCF less SBC $4.25/share x (1 + F of 12.7%)); shares 243M (market cap / price)",
+      "value": 105.09,
       "weight": 0,
       "trimmed": true
      },
      {
       "name": "DCF",
-      "assumption": "year 1 $4.77/share, grown 7.2%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
-      "value": 78.23,
+      "assumption": "year 1 $4.79/share, grown 7.2%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
+      "value": 78.51,
       "weight": 30.0,
       "trimmed": false
      },
      {
       "name": "Forward P/S",
-      "assumption": "8.04x (3 x 40.2% TTM margin / 15; no consensus margin) on next-year revenue $11.79/share",
-      "value": 94.82,
+      "assumption": "8.04x (3 x 40.2% TTM margin / 15; no consensus margin) on next-year revenue $11.84/share",
+      "value": 95.15,
       "weight": 20.0,
       "trimmed": false
      },
@@ -660,23 +660,23 @@
       "trimmed": true
      }
     ],
-    "composite": 83.67,
+    "composite": 83.82,
     "spreadPct": 21.2,
     "low": 42.92,
-    "high": 104.72,
+    "high": 105.09,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type STANDARD; G uses the one forward year available (14.4%); EV/EBITDA left out: industry multiple not verified; PEG $42.92 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type STANDARD; G uses the one forward year available (14.4%); EV/EBITDA left out: industry multiple not verified; PEG $42.92 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 48.9 (neutral); price below the 50-day average and above the 200-day average; 69.73% above the 52-week low; volume 0.57x the 30-day average; next earnings 2027-02-09 (42 days)",
+   "entry": "RSI(14, Dec 29 data) 48.6 (neutral); price below the 50-day average and above the 200-day average; 69.6% above the 52-week low; volume 0.5x the 30-day average; next earnings 2027-02-09 (41 days)",
    "upgrade": "Nothing required under the rules: no failed gate, no failed blocker, and the price is at or below the buy price.",
    "tech": {
-    "rsi": 48.9,
+    "rsi": 48.6,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 69.73,
-    "volVsAvg": 0.57,
+    "fromLowPct": 69.6,
+    "volVsAvg": 0.5,
     "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
    },
    "sources": [
@@ -694,8 +694,8 @@
    "symbol": "EME",
    "rank": 7,
    "class": "approaching",
-   "price": 692.28,
-   "priceDate": "2026-12-28",
+   "price": 688.13,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "pass",
@@ -711,7 +711,7 @@
     },
     "marginPs": {
      "result": "pass",
-     "detail": "P/S 1.52 (market value $30.2B / TTM revenue $19.84B) at a 9.9% TTM operating margin = 2.31, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 1.51 (market value $30.0B / TTM revenue $19.84B) at a 9.9% TTM operating margin = 2.29, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "pass",
@@ -722,16 +722,16 @@
      "detail": "none found (Nov 17 check). Q3 report Oct 29: revenue up, 2026 guidance raised, buyback raised $500M; recent stock weakness reported as data-center-cycle worries, not company news. No government suit, investigation or executive departure found. Quarterly operating margin 10.5% vs 9.4% a year ago."
     }
    },
-   "reason": "electrical and mechanical construction and building services. revenue 14% next yr, 12 analysts; P/S 1.4 at 9.9% margin = 2.1. Dec 28 close $692.28, above the buy price $656.04 (5.5% above). Rebuilt Dec 29: fair value $824.25, buy at or below $656.04 (carried figures were from Nov 17-18).",
+   "reason": "electrical and mechanical construction and building services. revenue 14% next yr, 12 analysts; P/S 1.4 at 9.9% margin = 2.1. Dec 29 close $688.13, above the buy price $656.65 (4.8% above). Rebuilt Dec 30: fair value $824.72, buy at or below $656.65 (carried figures were from Nov 17-18).",
    "revGrowth": 14.0,
    "fwdPE": 15.61,
    "fcfYield": 5.3,
    "roic": null,
-   "fairValue": 824.25,
-   "buyBelow": 656.04,
-   "discountPct": 16.0,
+   "fairValue": 824.72,
+   "buyBelow": 656.65,
+   "discountPct": 16.6,
    "rewardRisk": null,
-   "impliedReturnPct": 6.0,
+   "impliedReturnPct": 6.2,
    "spreadPct": 36.7,
    "strictChecks": {
     "allMethods": false
@@ -747,22 +747,22 @@
      },
      {
       "name": "FCF yield",
-      "assumption": "4%-6% rule: yield 4.25% on forward SBC-adjusted FCF $38.07/share (TTM FCF less SBC $33.40/share x (1 + F of 14.0%)); shares 44M (market cap / price)",
-      "value": 896.56,
+      "assumption": "4%-6% rule: yield 4.25% on forward SBC-adjusted FCF $38.10/share (TTM FCF less SBC $33.43/share x (1 + F of 14.0%)); shares 44M (market cap / price)",
+      "value": 897.41,
       "weight": 38.5,
       "trimmed": false
      },
      {
       "name": "DCF",
-      "assumption": "year 1 $38.07/share, grown 8.8%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
-      "value": 656.04,
+      "assumption": "year 1 $38.10/share, grown 8.8%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
+      "value": 656.65,
       "weight": 23.1,
       "trimmed": false
      },
      {
       "name": "Forward P/S",
-      "assumption": "1.98x (3 x 9.9% TTM margin / 15; no consensus margin) on next-year revenue $545.79/share",
-      "value": 1080.65,
+      "assumption": "1.98x (3 x 9.9% TTM margin / 15; no consensus margin) on next-year revenue $546.30/share",
+      "value": 1081.67,
       "weight": 0,
       "trimmed": true
      },
@@ -774,23 +774,23 @@
       "trimmed": true
      }
     ],
-    "composite": 824.25,
+    "composite": 824.72,
     "spreadPct": 36.7,
     "low": 410.63,
-    "high": 1080.65,
+    "high": 1081.67,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type STANDARD; G uses the one forward year available (17.5%); EV/EBITDA left out: industry multiple not verified; PEG $410.63 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type STANDARD; G uses the one forward year available (17.5%); EV/EBITDA left out: industry multiple not verified; PEG $410.63 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 57.3 (neutral); price above the 50-day average and below the 200-day average; 19.47% above the 52-week low; volume 0.48x the 30-day average; next earnings 2027-02-25 (58 days)",
-   "upgrade": "price $692.28 is 5.5% above the buy price $656.04 (needs a 5.2% fall); no failed gate or blocker",
+   "entry": "RSI(14, Dec 29 data) 55.9 (neutral); price above the 50-day average and below the 200-day average; 18.75% above the 52-week low; volume 0.54x the 30-day average; next earnings 2027-02-25 (57 days)",
+   "upgrade": "price $688.13 is 4.8% above the buy price $656.65 (needs a 4.6% fall); no failed gate or blocker",
    "tech": {
-    "rsi": 57.3,
+    "rsi": 55.9,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 19.47,
-    "volVsAvg": 0.48,
+    "fromLowPct": 18.75,
+    "volVsAvg": 0.54,
     "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
    },
    "sources": [
@@ -808,8 +808,8 @@
    "symbol": "ADMA",
    "rank": 8,
    "class": "approaching",
-   "price": 13.45,
-   "priceDate": "2026-12-28",
+   "price": 13.54,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "pass",
@@ -825,7 +825,7 @@
     },
     "marginPs": {
      "result": "pass",
-     "detail": "P/S 5.76 (market value $3.0B / TTM revenue $0.52B) at a 44.9% TTM operating margin = 1.93, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 5.76 (market value $3.0B / TTM revenue $0.52B) at a 44.9% TTM operating margin = 1.93, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "pass",
@@ -836,17 +836,17 @@
      "detail": "none found (Nov 17 check). Q3 report Nov 4: revenue $141.1M, +5%; full-year revenue guidance kept at $530M or more and adjusted EBITDA floor raised to $275M. No government suit found (private class action and short-seller claims only). Quarterly operating margin 48.0% vs 38.0% a year ago."
     }
    },
-   "reason": "plasma-derived immune globulin drugs (ASCENIV, BIVIGAM). revenue 15% next yr, 4 analysts; P/S 5.8 at 44.9% margin = 1.9. Dec 28 close $13.45, above the buy price $9.45 (42.3% above). The rebuild lowered the buy price from $12.62 (Dec 18) to $9.78; estimates check is within 0.4 points of failing. Rebuilt Dec 29: fair value $14.32, buy at or below $9.45 (carried figures were from Nov 17-18).",
+   "reason": "plasma-derived immune globulin drugs (ASCENIV, BIVIGAM). revenue 15% next yr, 4 analysts; P/S 5.8 at 44.9% margin = 1.9. Dec 29 close $13.54, above the buy price $9.51 (42.4% above). The rebuild lowered the buy price from $12.62 (Dec 18) to $9.78; estimates check is within 0.4 points of failing. Rebuilt Dec 30: fair value $14.37, buy at or below $9.51 (carried figures were from Nov 17-18).",
    "revGrowth": 14.9,
    "fwdPE": 14.38,
    "fcfYield": 4.4,
    "roic": null,
-   "fairValue": 14.32,
-   "buyBelow": 9.45,
-   "discountPct": 6.1,
+   "fairValue": 14.37,
+   "buyBelow": 9.51,
+   "discountPct": 5.8,
    "rewardRisk": null,
-   "impliedReturnPct": 2.1,
-   "spreadPct": 98.9,
+   "impliedReturnPct": 2.0,
+   "spreadPct": 97.7,
    "strictChecks": {
     "allMethods": false
    },
@@ -861,22 +861,22 @@
      },
      {
       "name": "FCF yield",
-      "assumption": "4%-6% rule: yield 4.39% on forward SBC-adjusted FCF $0.56/share (TTM FCF less SBC $0.49/share x (1 + F of 14.9%)); shares 222M (market cap / price)",
-      "value": 12.78,
+      "assumption": "4%-6% rule: yield 4.39% on forward SBC-adjusted FCF $0.56/share (TTM FCF less SBC $0.49/share x (1 + F of 14.9%)); shares 221M (market cap / price)",
+      "value": 12.86,
       "weight": 38.5,
       "trimmed": false
      },
      {
       "name": "DCF",
       "assumption": "year 1 $0.56/share, grown 8.1%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
-      "value": 9.45,
+      "value": 9.51,
       "weight": 23.1,
       "trimmed": false
      },
      {
       "name": "Forward P/S",
-      "assumption": "8.98x (3 x 44.9% TTM margin / 15; no consensus margin) on next-year revenue $2.75/share",
-      "value": 24.73,
+      "assumption": "8.98x (3 x 44.9% TTM margin / 15; no consensus margin) on next-year revenue $2.77/share",
+      "value": 24.89,
       "weight": 0,
       "trimmed": true
      },
@@ -888,23 +888,23 @@
       "trimmed": true
      }
     ],
-    "composite": 14.32,
-    "spreadPct": 98.9,
+    "composite": 14.37,
+    "spreadPct": 97.7,
     "low": 9.37,
-    "high": 24.73,
+    "high": 24.89,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type STANDARD; G uses the one forward year available (16.1%); EV/EBITDA left out: industry multiple not verified; PEG $9.37 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type STANDARD; G uses the one forward year available (16.1%); EV/EBITDA left out: industry multiple not verified; PEG $9.37 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 58.6 (neutral); price above the 50-day average and above the 200-day average; 86.55% above the 52-week low; volume 0.76x the 30-day average; next earnings 2027-02-24 (57 days)",
-   "upgrade": "price $13.45 is 42.3% above the buy price $9.45 (needs a 29.7% fall); no failed gate or blocker",
+   "entry": "RSI(14, Dec 29 data) 59.8 (neutral); price above the 50-day average and above the 200-day average; 87.79% above the 52-week low; volume 0.49x the 30-day average; next earnings 2027-02-24 (56 days)",
+   "upgrade": "price $13.54 is 42.4% above the buy price $9.51 (needs a 29.8% fall); no failed gate or blocker",
    "tech": {
-    "rsi": 58.6,
+    "rsi": 59.8,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 86.55,
-    "volVsAvg": 0.76,
+    "fromLowPct": 87.79,
+    "volVsAvg": 0.49,
     "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
    },
    "sources": [
@@ -922,8 +922,8 @@
    "symbol": "HCC",
    "rank": 9,
    "class": "approaching",
-   "price": 88.45,
-   "priceDate": "2026-12-28",
+   "price": 88.72,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "pass",
@@ -939,7 +939,7 @@
     },
     "marginPs": {
      "result": "pass",
-     "detail": "P/S 2.51 (market value $4.7B / TTM revenue $1.86B) at a 25.3% 4-year average operating margin = 1.49, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 2.49 (market value $4.6B / TTM revenue $1.86B) at a 25.3% 4-year average operating margin = 1.48, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "pass",
@@ -950,17 +950,17 @@
      "detail": "none found: Q3 revenue $507.9M vs $328.6M; Q3 operating margin 10.0% vs 6.3%; guidance reaffirmed Nov 4; diluted shares 52.88M vs 52.65M; TTM operating margin 13.9% vs 0.6% the year before; no CEO/CFO 8-K since Apr 21; 10-Q Note 8 shows no government action; no late filings, going-concern or restatement"
     }
    },
-   "reason": "Warrior Met Coal: steelmaking (metallurgical) coal producer, valued as a cyclical. Revenue +12.4% next yr (6 analysts); net cash; P/S 2.24 at the 5-year average margin of 24.3% = 1.38. Dec 28 close $88.45, above the buy price $60.98 (45.0% above). Rebuilt Dec 29: fair value $110.70, buy at or below $60.98 (carried figures were from Nov 17-18).",
+   "reason": "Warrior Met Coal: steelmaking (metallurgical) coal producer, valued as a cyclical. Revenue +12.4% next yr (6 analysts); net cash; P/S 2.24 at the 5-year average margin of 24.3% = 1.38. Dec 29 close $88.72, above the buy price $61.71 (43.8% above). Rebuilt Dec 30: fair value $111.55, buy at or below $61.71 (carried figures were from Nov 17-18).",
    "revGrowth": 12.7,
    "fwdPE": 10.1,
    "fcfYield": 3.2,
    "roic": null,
-   "fairValue": 110.7,
-   "buyBelow": 60.98,
-   "discountPct": 20.1,
+   "fairValue": 111.55,
+   "buyBelow": 61.71,
+   "discountPct": 20.5,
    "rewardRisk": null,
-   "impliedReturnPct": 7.8,
-   "spreadPct": 155.3,
+   "impliedReturnPct": 7.9,
+   "spreadPct": 153.9,
    "strictChecks": {
     "allMethods": false
    },
@@ -968,57 +968,57 @@
     "methods": [
      {
       "name": "Forward P/E",
-      "assumption": "18.4x (12 + 0.5 x G of 12.7, G = next-year consensus revenue growth, the only forward year) on blended EPS $8.48 (average of mid-cycle $9.21 = forward revenue x 21.6% average net margin / shares, and consensus $7.75); averages use 4 fiscal years",
-      "value": 155.65,
+      "assumption": "18.4x (12 + 0.5 x G of 12.7, G = next-year consensus revenue growth, the only forward year) on blended EPS $8.54 (average of mid-cycle $9.32 = forward revenue x 21.6% average net margin / shares, and consensus $7.75); averages use 4 fiscal years",
+      "value": 156.66,
       "weight": 50.0,
       "trimmed": false
      },
      {
       "name": "FCF yield",
-      "assumption": "yield 4.73% on blended forward SBC-adjusted FCF $2.88/share (average of mid-cycle $3.39 at a 8.8% average FCF margin and forward $2.38 = TTM FCF less SBC x (1 + F of 12.7%)); shares 53M (market cap / price)",
-      "value": 60.98,
+      "assumption": "yield 4.73% on blended forward SBC-adjusted FCF $2.92/share (average of mid-cycle $3.43 at a 8.8% average FCF margin and forward $2.41 = TTM FCF less SBC x (1 + F of 12.7%)); shares 52M (market cap / price)",
+      "value": 61.71,
       "weight": 40.0,
       "trimmed": false
      },
      {
       "name": "DCF",
-      "assumption": "year 1 $2.88/share (blended), grown 6.4%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
-      "value": 45.98,
+      "assumption": "year 1 $2.92/share (blended), grown 6.4%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
+      "value": 46.53,
       "weight": 0,
       "trimmed": true
      },
      {
       "name": "Forward P/S",
-      "assumption": "3.92x (3 x blended margin 19.6% / 15; average of the 25.3% 4-year average operating margin and the 13.9% TTM margin) on next-year revenue $42.74/share",
-      "value": 167.5,
+      "assumption": "3.92x (3 x blended margin 19.6% / 15; average of the 25.3% 4-year average operating margin and the 13.9% TTM margin) on next-year revenue $43.25/share",
+      "value": 169.51,
       "weight": 0,
       "trimmed": true
      },
      {
       "name": "PEG",
-      "assumption": "10.0x (0.5 x G of 12.7, floored at 10x, capped at 20x) on blended EPS $8.48",
-      "value": 84.8,
+      "assumption": "10.0x (0.5 x G of 12.7, floored at 10x, capped at 20x) on blended EPS $8.54",
+      "value": 85.35,
       "weight": 10.0,
       "trimmed": false
      }
     ],
-    "composite": 110.7,
-    "spreadPct": 155.3,
-    "low": 45.98,
-    "high": 167.5,
+    "composite": 111.55,
+    "spreadPct": 153.9,
+    "low": 46.53,
+    "high": 169.51,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type CYCLICAL; G uses the one forward year available (12.7%); EV/EBITDA left out: industry multiple not verified; PEG $84.80 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type CYCLICAL; G uses the one forward year available (12.7%); EV/EBITDA left out: industry multiple not verified; PEG $85.35 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 61.6 (neutral); price above the 50-day average and above the 200-day average; 19.88% above the 52-week low; volume 0.57x the 30-day average; next earnings 2027-02-11 (44 days)",
-   "upgrade": "price $88.45 is 45.0% above the buy price $60.98 (needs a 31.1% fall); no failed gate or blocker",
+   "entry": "RSI(14, Dec 29 data) 62.1 (neutral); price above the 50-day average and above the 200-day average; 20.25% above the 52-week low; volume 0.74x the 30-day average; next earnings 2027-02-11 (43 days)",
+   "upgrade": "price $88.72 is 43.8% above the buy price $61.71 (needs a 30.4% fall); no failed gate or blocker",
    "tech": {
-    "rsi": 61.6,
+    "rsi": 62.1,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 19.88,
-    "volVsAvg": 0.57,
+    "fromLowPct": 20.25,
+    "volVsAvg": 0.74,
     "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
    },
    "sources": [
@@ -1044,8 +1044,8 @@
    "symbol": "DAVE",
    "rank": 10,
    "class": "approaching",
-   "price": 222.27,
-   "priceDate": "2026-12-28",
+   "price": 217.25,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "pass",
@@ -1061,7 +1061,7 @@
     },
     "marginPs": {
      "result": "pass",
-     "detail": "P/S 4.13 (market value $2.9B / TTM revenue $0.69B) at a 34.1% TTM operating margin = 1.82, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 4.03 (market value $2.8B / TTM revenue $0.69B) at a 34.1% TTM operating margin = 1.77, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "pass",
@@ -1072,17 +1072,17 @@
      "detail": "(8) government lawsuit open: FTC complaint filed Nov 2024, taken over by the Justice Department Dec 2024, over ExtraCash fees and marketing; listed as pending. Baltimore also sued in Dec 2025. (9) quarterly operating margin 24.3% vs 30.5% a year earlier, down 6.2 points. Q3 report Nov 4: revenue +31%, 2026 guidance raised Nov 16 check (no newer news found Nov 17) (no newer news found Nov 17) (no newer news found Nov 17): Q3 adjusted EPS $4.39 missed the $4.45 consensus by 5.6% but guidance was raised again (adjusted EBITDA outlook $327-330M); DOJ case still listed as pending; no new government action found."
     }
    },
-   "reason": "banking app offering small cash advances (ExtraCash). revenue 39% 3-yr / 24% next yr; P/S 5.1 at 32.5% margin (TTM) = 2.4. Valued as a lender; an open Justice Department case and a drop in quarterly margin block a Strict buy. Rebuilt Dec 29: fair value $459.75, buy at or below $484.17 (carried figures were from Nov 17-18).",
+   "reason": "banking app offering small cash advances (ExtraCash). revenue 39% 3-yr / 24% next yr; P/S 5.1 at 32.5% margin (TTM) = 2.4. Valued as a lender; an open Justice Department case and a drop in quarterly margin block a Strict buy. Rebuilt Dec 30: fair value $459.77, buy at or below $484.12 (carried figures were from Nov 17-18).",
    "revGrowth": 25.1,
    "fwdPE": 12.05,
    "fcfYield": 9.3,
    "roic": null,
-   "fairValue": 459.75,
-   "buyBelow": 484.17,
-   "discountPct": 51.7,
+   "fairValue": 459.77,
+   "buyBelow": 484.12,
+   "discountPct": 52.7,
    "rewardRisk": null,
-   "impliedReturnPct": 27.4,
-   "spreadPct": 89.5,
+   "impliedReturnPct": 28.4,
+   "spreadPct": 89.6,
    "strictChecks": {
     "allMethods": true
    },
@@ -1091,42 +1091,42 @@
      {
       "name": "Forward P/E",
       "assumption": "26.2x (12 + 0.5 x G of 28.4; capped at 30x) on FY27 consensus EPS $18.48 (15 analysts); stock-pay adjusted: published $22.56 less SBC $4.08/share (SBC 7.6% of revenue; default that consensus excludes SBC)",
-      "value": 484.17,
+      "value": 484.12,
       "weight": 62.5,
       "trimmed": false
      },
      {
       "name": "Forward P/S",
-      "assumption": "6.82x (3 x 34.1% TTM margin / 15; no consensus margin) on next-year revenue $72.93/share",
-      "value": 497.38,
+      "assumption": "6.82x (3 x 34.1% TTM margin / 15; no consensus margin) on next-year revenue $72.96/share",
+      "value": 497.6,
       "weight": 25.0,
       "trimmed": false
      },
      {
       "name": "PEG",
       "assumption": "14.2x (0.5 x G of 28.4, floored at 10x, capped at 20x) on EPS $18.48",
-      "value": 262.41,
+      "value": 262.39,
       "weight": 12.5,
       "trimmed": false
      }
     ],
-    "composite": 459.75,
-    "spreadPct": 89.5,
-    "low": 262.41,
-    "high": 497.38,
+    "composite": 459.77,
+    "spreadPct": 89.6,
+    "low": 262.39,
+    "high": 497.6,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type LENDER; G uses the one forward year available (28.4%); EV/EBITDA left out: industry multiple not verified; PEG $262.41 does not set the buy price; LENDER type: only forward P/E, forward P/S and PEG apply (FCF yield, DCF and EV/EBITDA are not used), all kept; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type LENDER; G uses the one forward year available (28.4%); EV/EBITDA left out: industry multiple not verified; PEG $262.39 does not set the buy price; LENDER type: only forward P/E, forward P/S and PEG apply (FCF yield, DCF and EV/EBITDA are not used), all kept; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 38.8 (neutral); price below the 50-day average and below the 200-day average; 46.03% above the 52-week low; volume 1.12x the 30-day average; next earnings 2027-03-02 (63 days)",
+   "entry": "RSI(14, Dec 29 data) 37.0 (neutral); price below the 50-day average and below the 200-day average; 42.73% above the 52-week low; volume 1.56x the 30-day average; next earnings 2027-03-02 (62 days)",
    "upgrade": "red flag 8: open Justice Department/FTC case over ExtraCash (filed Nov 2024; listed pending) must be resolved; red flag 9: quarterly operating margin 24.3% vs 30.5% a year earlier (down 6.2 points) must be back within 5.0 points; price is already at or below the buy price",
    "tech": {
-    "rsi": 38.8,
+    "rsi": 37.0,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 46.03,
-    "volVsAvg": 1.12,
+    "fromLowPct": 42.73,
+    "volVsAvg": 1.56,
     "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
    },
    "sources": [
@@ -1140,8 +1140,8 @@
    "symbol": "B",
    "rank": 11,
    "class": "approaching",
-   "price": 35.55,
-   "priceDate": "2026-12-28",
+   "price": 35.01,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "pass",
@@ -1157,7 +1157,7 @@
     },
     "marginPs": {
      "result": "pass",
-     "detail": "P/S 2.68 (market value $57.8B / TTM revenue $21.58B) at a 32.9% 4-year average operating margin = 1.22, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 2.66 (market value $57.4B / TTM revenue $21.58B) at a 32.9% 4-year average operating margin = 1.21, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "fail",
@@ -1168,17 +1168,17 @@
      "detail": "none found (Nov 17 check). Q3 report Nov 9: revenue $5.07B, +22% a year; 2026 gold and copper production guidance kept. Nov 10: filed for an IPO of American Barrick (its North American gold assets), a partial listing of a subsidiary, not an agreement for Barrick to be acquired (rule 5 not triggered). No government suit found. Quarterly operating margin 50.0% vs 50.3% a year ago."
     }
    },
-   "reason": "gold and copper miner. revenue 14% next yr, 15 analysts; P/S about 1.4 at 32.9% margin. Not Strict: the falling-estimates check FAILS (next-year EPS $4.12 vs $4.39 90 days ago, down 6.1%, more than the 5% cut allowed). Dec 28 close $35.55, at or below the buy price $36.95 (3.8% below). Rebuilt Dec 29: fair value $50.31, buy at or below $36.95 (carried figures were from Nov 17-18).",
+   "reason": "gold and copper miner. revenue 14% next yr, 15 analysts; P/S about 1.4 at 32.9% margin. Not Strict: the falling-estimates check FAILS (next-year EPS $4.12 vs $4.39 90 days ago, down 6.1%, more than the 5% cut allowed). Dec 29 close $35.01, at or below the buy price $36.7 (4.6% below). Rebuilt Dec 30: fair value $50.07, buy at or below $36.70 (carried figures were from Nov 17-18).",
    "revGrowth": 13.5,
    "fwdPE": 8.72,
    "fcfYield": 8.1,
    "roic": null,
-   "fairValue": 50.31,
-   "buyBelow": 36.95,
-   "discountPct": 29.3,
+   "fairValue": 50.07,
+   "buyBelow": 36.7,
+   "discountPct": 30.1,
    "rewardRisk": null,
-   "impliedReturnPct": 12.3,
-   "spreadPct": 60.2,
+   "impliedReturnPct": 12.7,
+   "spreadPct": 60.9,
    "strictChecks": {
     "allMethods": true
    },
@@ -1186,57 +1186,57 @@
     "methods": [
      {
       "name": "Forward P/E",
-      "assumption": "18.8x (12 + 0.5 x G of 13.5, G = next-year consensus revenue growth, the only forward year) on blended EPS $3.15 (average of mid-cycle $2.19 = forward revenue x 15.3% average net margin / shares, and consensus $4.12); averages use 4 fiscal years",
-      "value": 59.19,
+      "assumption": "18.8x (12 + 0.5 x G of 13.5, G = next-year consensus revenue growth, the only forward year) on blended EPS $3.15 (average of mid-cycle $2.17 = forward revenue x 15.3% average net margin / shares, and consensus $4.12); averages use 4 fiscal years",
+      "value": 59.05,
       "weight": 41.7,
       "trimmed": false
      },
      {
       "name": "FCF yield",
-      "assumption": "yield 4.65% on blended forward SBC-adjusted FCF $2.29/share (average of mid-cycle $1.36 at a 10.6% average FCF margin and forward $3.21 = TTM FCF less SBC x (1 + F of 13.5%)); SBC from the latest fiscal year (TTM not available); shares 1,627M (market cap / price)",
-      "value": 49.22,
+      "assumption": "yield 4.65% on blended forward SBC-adjusted FCF $2.27/share (average of mid-cycle $1.35 at a 10.6% average FCF margin and forward $3.19 = TTM FCF less SBC x (1 + F of 13.5%)); SBC from the latest fiscal year (TTM not available); shares 1,639M (market cap / price)",
+      "value": 48.88,
       "weight": 33.3,
       "trimmed": false
      },
      {
       "name": "DCF",
-      "assumption": "year 1 $2.29/share (blended), grown 6.8%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
-      "value": 36.95,
+      "assumption": "year 1 $2.27/share (blended), grown 6.8%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
+      "value": 36.7,
       "weight": 25.0,
       "trimmed": false
      },
      {
       "name": "Forward P/S",
-      "assumption": "8.49x (3 x blended margin 42.5% / 15; average of the 32.9% 4-year average operating margin and the 52.0% TTM margin) on next-year revenue $14.33/share",
-      "value": 121.67,
+      "assumption": "8.49x (3 x blended margin 42.5% / 15; average of the 32.9% 4-year average operating margin and the 52.0% TTM margin) on next-year revenue $14.23/share",
+      "value": 120.84,
       "weight": 0,
       "trimmed": true
      },
      {
       "name": "PEG",
       "assumption": "10.0x (0.5 x G of 13.5, floored at 10x, capped at 20x) on blended EPS $3.15",
-      "value": 31.54,
+      "value": 31.46,
       "weight": 0,
       "trimmed": true
      }
     ],
-    "composite": 50.31,
-    "spreadPct": 60.2,
-    "low": 31.54,
-    "high": 121.67,
+    "composite": 50.07,
+    "spreadPct": 60.9,
+    "low": 31.46,
+    "high": 120.84,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type CYCLICAL; G uses the one forward year available (13.5%); EV/EBITDA left out: industry multiple not verified; PEG $31.54 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type CYCLICAL; G uses the one forward year available (13.5%); EV/EBITDA left out: industry multiple not verified; PEG $31.46 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 49.4 (neutral); price below the 50-day average and below the 200-day average; 13.94% above the 52-week low; volume 0.38x the 30-day average; next earnings 2027-02-04 (37 days)",
+   "entry": "RSI(14, Dec 29 data) 46.4 (neutral); price below the 50-day average and below the 200-day average; 12.21% above the 52-week low; volume 0.68x the 30-day average; next earnings 2027-02-04 (36 days)",
    "upgrade": "falling estimates: next-year EPS $4.12 vs $4.39 90 days ago (down 6.1%; must be cut by no more than 5%); price is already at or below the buy price",
    "tech": {
-    "rsi": 49.4,
+    "rsi": 46.4,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 13.94,
-    "volVsAvg": 0.38,
+    "fromLowPct": 12.21,
+    "volVsAvg": 0.68,
     "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
    },
    "sources": [
@@ -1262,8 +1262,8 @@
    "symbol": "RDDT",
    "rank": 12,
    "class": "approaching",
-   "price": 112.08,
-   "priceDate": "2026-12-28",
+   "price": 107.67,
+   "priceDate": "2026-12-29",
    "gates": {
     "revenueGrowth": {
      "result": "pass",
@@ -1279,7 +1279,7 @@
     },
     "marginPs": {
      "result": "fail",
-     "detail": "P/S 6.99 (market value $21.6B / TTM revenue $3.09B) at a 29.4% TTM operating margin = 3.57, limit 3.0; computed directly from the repo's trailing figures at the Dec 28 close (replaces the carried rescaled figure)"
+     "detail": "P/S 6.79 (market value $21.0B / TTM revenue $3.09B) at a 29.4% TTM operating margin = 3.47, limit 3.0; computed directly from the repo's trailing figures at the Dec 29 close (replaces the carried rescaled figure)"
     },
     "estimates": {
      "result": "pass",
@@ -1290,16 +1290,16 @@
      "detail": "none found under the rules (Nov 17 check). The UK Information Commissioner's Office fine (GBP 14.47M / $19.5M, Feb 2026; Reddit appealed Apr 1, 2026) is a foreign regulator's action: under Seth's Nov 17 ruling, rule 8 covers US federal and state bodies only, so it does not count. Q3 report Oct 29: revenue +53% to $895M; Q4 revenue guidance $1.00-1.03B came in below analyst estimates, but Reddit guides one quarter at a time, so no earlier guidance was lowered (rule 2 not triggered). FTC non-public inquiry (Mar 2024) is an information request, and the securities class action (N.D. Cal., June 2025) is private: neither counts. No CEO/CFO departure found. Quarterly operating margin 29.2% vs 23.7% a year ago."
     }
    },
-   "reason": "online discussion platform (Reddit); about 95% of revenue is advertising. revenue 28% next yr, 31 analysts; P/S 7.2 at 29.4% margin = 3.57 (Gate 4 fails). Dec 28 close $112.08, above the buy price $99.92 (12.2% above). Rebuilt Dec 29: fair value $111.01, buy at or below $99.92 (carried figures were from Nov 17-18).",
+   "reason": "online discussion platform (Reddit); about 95% of revenue is advertising. revenue 28% next yr, 31 analysts; P/S 6.8 at 29.4% margin = 3.47 (Gate 4 fails). Dec 29 close $107.67, above the buy price $98.8 (9.0% above). Rebuilt Dec 30: fair value $110.64, buy at or below $98.80 (carried figures were from Nov 17-18).",
    "revGrowth": 27.3,
    "fwdPE": 10.21,
    "fcfYield": 6.7,
    "roic": null,
-   "fairValue": 111.01,
-   "buyBelow": 99.92,
-   "discountPct": -1.0,
+   "fairValue": 110.64,
+   "buyBelow": 98.8,
+   "discountPct": 2.7,
    "rewardRisk": null,
-   "impliedReturnPct": -0.3,
+   "impliedReturnPct": 0.9,
    "spreadPct": 31.7,
    "strictChecks": {
     "allMethods": false
@@ -1308,57 +1308,57 @@
     "methods": [
      {
       "name": "Forward P/E",
-      "assumption": "23.2x (12 + 0.5 x G of 22.4; capped at 30x) on FY27 consensus EPS $4.72 (28 analysts); stock-pay adjusted: published $6.72 less SBC $2.00/share (SBC 12.5% of revenue; default that consensus excludes SBC)",
-      "value": 109.43,
+      "assumption": "23.2x (12 + 0.5 x G of 22.4; capped at 30x) on FY27 consensus EPS $4.74 (28 analysts); stock-pay adjusted: published $6.72 less SBC $1.98/share (SBC 12.5% of revenue; default that consensus excludes SBC)",
+      "value": 109.96,
       "weight": 50.0,
       "trimmed": false
      },
      {
       "name": "FCF yield",
-      "assumption": "4%-6% rule: yield 4.00% on forward SBC-adjusted FCF $5.37/share (TTM FCF less SBC $4.22/share x (1 + F of 27.3%)); shares 193M (market cap / price)",
-      "value": 134.19,
+      "assumption": "4%-6% rule: yield 4.00% on forward SBC-adjusted FCF $5.31/share (TTM FCF less SBC $4.17/share x (1 + F of 27.3%)); shares 195M (market cap / price)",
+      "value": 132.68,
       "weight": 0,
       "trimmed": true
      },
      {
       "name": "DCF",
-      "assumption": "year 1 $5.37/share, grown 11.2%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
-      "value": 99.92,
+      "assumption": "year 1 $5.31/share, grown 11.2%/yr (50% of G, capped 25%), 10% discount, 3% terminal",
+      "value": 98.8,
       "weight": 30.0,
       "trimmed": false
      },
      {
       "name": "Forward P/S",
-      "assumption": "5.88x (3 x 29.4% TTM margin / 15; no consensus margin) on next-year revenue $22.38/share",
-      "value": 131.61,
+      "assumption": "5.88x (3 x 29.4% TTM margin / 15; no consensus margin) on next-year revenue $22.13/share",
+      "value": 130.13,
       "weight": 20.0,
       "trimmed": false
      },
      {
       "name": "PEG",
-      "assumption": "11.2x (0.5 x G of 22.4, floored at 10x, capped at 20x) on EPS $4.72",
-      "value": 52.83,
+      "assumption": "11.2x (0.5 x G of 22.4, floored at 10x, capped at 20x) on EPS $4.74",
+      "value": 53.08,
       "weight": 0,
       "trimmed": true
      }
     ],
-    "composite": 111.01,
+    "composite": 110.64,
     "spreadPct": 31.7,
-    "low": 52.83,
-    "high": 134.19,
+    "low": 53.08,
+    "high": 132.68,
     "bear": null,
     "bull": null,
-    "note": "REBUILT Dec 29 from repo (Yahoo) data, Dec 28 price: company type STANDARD; G uses the one forward year available (22.4%); EV/EBITDA left out: industry multiple not verified; PEG $52.83 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
+    "note": "REBUILT Dec 30 from repo (Yahoo) data, Dec 29 price: company type STANDARD; G uses the one forward year available (22.4%); EV/EBITDA left out: industry multiple not verified; PEG $53.08 does not set the buy price; highest and lowest methods trimmed; not yet verified against filings."
    },
-   "entry": "RSI(14, Dec 28 data) 61.2 (neutral); price above the 50-day average and below the 200-day average; 32.48% above the 52-week low; volume 1.05x the 30-day average; next earnings 2027-02-04 (37 days)",
-   "upgrade": "Gate 4: margin-adjusted P/S 3.57 vs 3.0 (price must fall to about $94.2); price is also 12.2% above the buy price $99.92 (needs a 10.8% fall)",
+   "entry": "RSI(14, Dec 29 data) 53.9 (neutral); price above the 50-day average and below the 200-day average; 27.27% above the 52-week low; volume 1.21x the 30-day average; next earnings 2027-02-04 (36 days)",
+   "upgrade": "Gate 4: margin-adjusted P/S 3.47 vs 3.0 (price must fall to about $93.1); price is also 9.0% above the buy price $98.80 (needs a 8.2% fall)",
    "tech": {
-    "rsi": 61.2,
+    "rsi": 53.9,
     "rsiWeekly": null,
     "macd": null,
     "atrPct": null,
-    "fromLowPct": 32.48,
-    "volVsAvg": 1.05,
+    "fromLowPct": 27.27,
+    "volVsAvg": 1.21,
     "staging": "Sizing rule: 5-9% of the stock portfolio, never above 10%."
    },
    "sources": [
@@ -1416,5 +1416,5 @@
   ],
   "removes": []
  },
- "reportUrl": "https://claude.ai/artifact/65Qsaj189F6Z7Nxii7d17n"
+ "reportUrl": "https://claude.ai/artifact/SbBoPaCguY64QmRtaQV3MW"
 }
